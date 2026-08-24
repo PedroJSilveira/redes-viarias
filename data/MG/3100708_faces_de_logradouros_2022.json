@@ -1,0 +1,6521 @@
+{
+	"type" : "FeatureCollection",
+	"name" : "3100708_faces_de_logradouros_2022",
+	"features" : [
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1081694849, -20.0580658722 ],
+					[ -48.1083977283, -20.0574663045 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "001",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "AVENIDA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E SETE",
+				"TOT_RES" : "4",
+				"TOT_GERAL" : "5"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1089813937, -20.0583671105 ],
+					[ -48.1081694849, -20.0580658722 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "001",
+				"CD_FACE" : "002",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E SEIS",
+				"TOT_RES" : "4",
+				"TOT_GERAL" : "4"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1092049641, -20.0577602321 ],
+					[ -48.1089813937, -20.0583671105 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "001",
+				"CD_FACE" : "003",
+				"NM_TIP_LOG" : "AVENIDA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E CINCO",
+				"TOT_RES" : "2",
+				"TOT_GERAL" : "3"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1092049641, -20.0577602321 ],
+					[ -48.1083977283, -20.0574663045 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "001",
+				"CD_FACE" : "004",
+				"NM_TIP_LOG" : "PRACA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "CAROLINA DE ALMEIDA",
+				"TOT_RES" : "2",
+				"TOT_GERAL" : "5"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1078739846, -20.0587716304 ],
+					[ -48.1080977616, -20.0581863675 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "002",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "AVENIDA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E SETE",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "0"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1078739846, -20.0587716304 ],
+					[ -48.1086686797, -20.0590642618 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "002",
+				"CD_FACE" : "002",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E OITO",
+				"TOT_RES" : "2",
+				"TOT_GERAL" : "3"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1086686797, -20.0590642618 ],
+					[ -48.1088981946, -20.0584847368 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "002",
+				"CD_FACE" : "003",
+				"NM_TIP_LOG" : "AVENIDA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E CINCO",
+				"TOT_RES" : "1",
+				"TOT_GERAL" : "2"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1088981946, -20.0584847368 ],
+					[ -48.1080977616, -20.0581863675 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "002",
+				"CD_FACE" : "004",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E SEIS",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "2"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1069042844, -20.0584216203 ],
+					[ -48.107142406, -20.057810537 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "003",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "AVENIDA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E NOVE",
+				"TOT_RES" : "1",
+				"TOT_GERAL" : "4"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.107721931, -20.0587314653 ],
+					[ -48.1069042844, -20.0584216203 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "003",
+				"CD_FACE" : "002",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E OITO",
+				"TOT_RES" : "8",
+				"TOT_GERAL" : "9"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.107721931, -20.0587314653 ],
+					[ -48.1079715284, -20.0581261199 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "003",
+				"CD_FACE" : "003",
+				"NM_TIP_LOG" : "AVENIDA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E SETE",
+				"TOT_RES" : "3",
+				"TOT_GERAL" : "5"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1079715284, -20.0581261199 ],
+					[ -48.107142406, -20.057810537 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "003",
+				"CD_FACE" : "004",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E SEIS",
+				"TOT_RES" : "7",
+				"TOT_GERAL" : "7"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1061067203, -20.0581261199 ],
+					[ -48.1063563177, -20.057500692 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "004",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "AVENIDA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "TRINTA E UM",
+				"TOT_RES" : "5",
+				"TOT_GERAL" : "5"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1067780512, -20.0583757173 ],
+					[ -48.1061067203, -20.0581261199 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "004",
+				"CD_FACE" : "002",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E OITO",
+				"TOT_RES" : "5",
+				"TOT_GERAL" : "6"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1070190418, -20.0577474204 ],
+					[ -48.1067780512, -20.0583757173 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "004",
+				"CD_FACE" : "003",
+				"NM_TIP_LOG" : "AVENIDA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E NOVE",
+				"TOT_RES" : "6",
+				"TOT_GERAL" : "6"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1063563177, -20.057500692 ],
+					[ -48.1070190418, -20.0577474204 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "004",
+				"CD_FACE" : "004",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E SEIS",
+				"TOT_RES" : "5",
+				"TOT_GERAL" : "5"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1058238205, -20.0573280778 ],
+					[ -48.1055641969, -20.0579302357 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "005",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "AVENIDA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "TRINTA E TRES",
+				"TOT_RES" : "4",
+				"TOT_GERAL" : "4"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1059977008, -20.0580830859 ],
+					[ -48.1055641969, -20.0579302357 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "005",
+				"CD_FACE" : "002",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E OITO",
+				"TOT_RES" : "8",
+				"TOT_GERAL" : "8"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1062444292, -20.0574748715 ],
+					[ -48.1059977008, -20.0580830859 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "005",
+				"CD_FACE" : "003",
+				"NM_TIP_LOG" : "AVENIDA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "TRINTA E UM",
+				"TOT_RES" : "6",
+				"TOT_GERAL" : "7"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1062444292, -20.0574748715 ],
+					[ -48.1058238205, -20.0573280778 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "005",
+				"CD_FACE" : "004",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E SEIS",
+				"TOT_RES" : "3",
+				"TOT_GERAL" : "3"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1062260344, -20.0597493884 ],
+					[ -48.1061329365, -20.0599637003 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "006",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "AVENIDA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E NOVE",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "0"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1054503651, -20.0594731365 ],
+					[ -48.1049445981, -20.0592806092 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "006",
+				"CD_FACE" : "002",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "TRINTA E DOIS",
+				"TOT_RES" : "2",
+				"TOT_GERAL" : "4"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1057529961, -20.0572057553 ],
+					[ -48.1049445981, -20.0592806092 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "006",
+				"CD_FACE" : "003",
+				"NM_TIP_LOG" : "AVENIDA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "TRINTA E TRES",
+				"TOT_RES" : "10",
+				"TOT_GERAL" : "13"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1054503651, -20.0594731365 ],
+					[ -48.1051920245, -20.060093252 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "006",
+				"CD_FACE" : "004",
+				"NM_TIP_LOG" : "AVENIDA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "TRINTA E UM",
+				"TOT_RES" : "1",
+				"TOT_GERAL" : "1"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1051920245, -20.060093252 ],
+					[ -48.1047774813, -20.0599355453 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "006",
+				"CD_FACE" : "005",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "SEM DENOMINACAO",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "0"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1047774813, -20.0599355453 ],
+					[ -48.1049081525, -20.0596291439 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "006",
+				"CD_FACE" : "006",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "SEM DENOMINACAO",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "0"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1080159615, -20.0606755533 ],
+					[ -48.1081112517, -20.060468596 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "007",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "AVENIDA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E CINCO",
+				"TOT_RES" : "1",
+				"TOT_GERAL" : "1"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1081112517, -20.060468596 ],
+					[ -48.1072694125, -20.0601553608 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "007",
+				"CD_FACE" : "002",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "TRINTA E DOIS",
+				"TOT_RES" : "4",
+				"TOT_GERAL" : "5"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1063337079, -20.0598026006 ],
+					[ -48.1062335276, -20.0600106445 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "007",
+				"CD_FACE" : "003",
+				"NM_TIP_LOG" : "AVENIDA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E NOVE",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "0"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1072694125, -20.0601553608 ],
+					[ -48.10718773, -20.0603623431 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "007",
+				"CD_FACE" : "004",
+				"NM_TIP_LOG" : "AVENIDA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E SETE",
+				"TOT_RES" : "1",
+				"TOT_GERAL" : "2"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1071415263, -20.0601024472 ],
+					[ -48.1070664453, -20.0603132517 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "007",
+				"CD_FACE" : "005",
+				"NM_TIP_LOG" : "AVENIDA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E SETE",
+				"TOT_RES" : "1",
+				"TOT_GERAL" : "2"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1063337079, -20.0598026006 ],
+					[ -48.1071415263, -20.0601024472 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "007",
+				"CD_FACE" : "006",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "TRINTA E DOIS",
+				"TOT_RES" : "8",
+				"TOT_GERAL" : "9"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1090345459, -20.060837503 ],
+					[ -48.1081934456, -20.0605135591 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "008",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "TRINTA E DOIS",
+				"TOT_RES" : "7",
+				"TOT_GERAL" : "7"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1081934456, -20.0605135591 ],
+					[ -48.1080342112, -20.0608938781 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "008",
+				"CD_FACE" : "002",
+				"NM_TIP_LOG" : "AVENIDA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E CINCO",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "0"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1088735672, -20.0612035808 ],
+					[ -48.1080342112, -20.0608938781 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "008",
+				"CD_FACE" : "003",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "TRINTA E QUATRO",
+				"TOT_RES" : "2",
+				"TOT_GERAL" : "2"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1090345459, -20.060837503 ],
+					[ -48.1088735672, -20.0612035808 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "008",
+				"CD_FACE" : "004",
+				"NM_TIP_LOG" : "AVENIDA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E TRES",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "0"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1110788815, -20.060428895 ],
+					[ -48.1112478822, -20.060612132 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "009",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E OITO",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "0"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1106803545, -20.0613506519 ],
+					[ -48.1110788815, -20.060428895 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "009",
+				"CD_FACE" : "002",
+				"NM_TIP_LOG" : "AVENIDA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "DEZENOVE",
+				"TOT_RES" : "7",
+				"TOT_GERAL" : "7"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1106803545, -20.0613506519 ],
+					[ -48.1109658493, -20.0614512114 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "009",
+				"CD_FACE" : "003",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "TRINTA E DOIS",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "0"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1103008347, -20.0606896132 ],
+					[ -48.1101285454, -20.0611470475 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "010",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "AVENIDA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E UM",
+				"TOT_RES" : "1",
+				"TOT_GERAL" : "1"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1101285454, -20.0611470475 ],
+					[ -48.1106044752, -20.0613097389 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "010",
+				"CD_FACE" : "002",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "TRINTA E DOIS",
+				"TOT_RES" : "1",
+				"TOT_GERAL" : "1"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1106044752, -20.0613097389 ],
+					[ -48.1107754768, -20.0608591569 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "010",
+				"CD_FACE" : "003",
+				"NM_TIP_LOG" : "AVENIDA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "DEZENOVE",
+				"TOT_RES" : "3",
+				"TOT_GERAL" : "3"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1107754768, -20.0608591569 ],
+					[ -48.1103008347, -20.0606896132 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "010",
+				"CD_FACE" : "004",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "TRINTA",
+				"TOT_RES" : "1",
+				"TOT_GERAL" : "1"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1106072841, -20.0599389955 ],
+					[ -48.110323954, -20.0605754986 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "011",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "AVENIDA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E UM",
+				"TOT_RES" : "3",
+				"TOT_GERAL" : "3"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.110323954, -20.0605754986 ],
+					[ -48.1107992305, -20.0607552989 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "011",
+				"CD_FACE" : "002",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "TRINTA",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "2"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1107992305, -20.0607552989 ],
+					[ -48.1109895401, -20.0603294367 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "011",
+				"CD_FACE" : "003",
+				"NM_TIP_LOG" : "AVENIDA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "DEZENOVE",
+				"TOT_RES" : "1",
+				"TOT_GERAL" : "1"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1109895401, -20.0603294367 ],
+					[ -48.1106072841, -20.0599389955 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "011",
+				"CD_FACE" : "004",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E OITO",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "1"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1115615672, -20.0583770733 ],
+					[ -48.1112903484, -20.0582664445 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "012",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E QUATRO",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "0"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1112903484, -20.0582664445 ],
+					[ -48.1109370503, -20.0591300622 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "012",
+				"CD_FACE" : "002",
+				"NM_TIP_LOG" : "AVENIDA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E UM",
+				"TOT_RES" : "10",
+				"TOT_GERAL" : "11"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1106658315, -20.0597652851 ],
+					[ -48.1108782524, -20.0600057081 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "012",
+				"CD_FACE" : "003",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E OITO",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "0"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1109045811, -20.0592025769 ],
+					[ -48.1106658315, -20.0597652851 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "012",
+				"CD_FACE" : "004",
+				"NM_TIP_LOG" : "AVENIDA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E UM",
+				"TOT_RES" : "2",
+				"TOT_GERAL" : "2"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1111476017, -20.0592977896 ],
+					[ -48.1109045811, -20.0592025769 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "012",
+				"CD_FACE" : "005",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E SEIS",
+				"TOT_RES" : "2",
+				"TOT_GERAL" : "2"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1109370503, -20.0591300622 ],
+					[ -48.1112011317, -20.0592442596 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "012",
+				"CD_FACE" : "006",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E SEIS",
+				"TOT_RES" : "2",
+				"TOT_GERAL" : "2"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1103642206, -20.0579023429 ],
+					[ -48.1100228173, -20.0587544168 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "013",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "AVENIDA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E TRES",
+				"TOT_RES" : "5",
+				"TOT_GERAL" : "7"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1108519396, -20.0590671307 ],
+					[ -48.1100228173, -20.0587544168 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "013",
+				"CD_FACE" : "002",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E SEIS",
+				"TOT_RES" : "3",
+				"TOT_GERAL" : "3"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.111190474, -20.0582150569 ],
+					[ -48.1108519396, -20.0590671307 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "013",
+				"CD_FACE" : "003",
+				"NM_TIP_LOG" : "AVENIDA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E UM",
+				"TOT_RES" : "3",
+				"TOT_GERAL" : "4"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.111190474, -20.0582150569 ],
+					[ -48.1103642206, -20.0579023429 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "013",
+				"CD_FACE" : "004",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E QUATRO",
+				"TOT_RES" : "4",
+				"TOT_GERAL" : "6"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1099711764, -20.0588691742 ],
+					[ -48.1097387927, -20.0594515681 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "014",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "AVENIDA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E TRES",
+				"TOT_RES" : "2",
+				"TOT_GERAL" : "3"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1105564393, -20.0597499374 ],
+					[ -48.1097387927, -20.0594515681 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "014",
+				"CD_FACE" : "002",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E OITO",
+				"TOT_RES" : "6",
+				"TOT_GERAL" : "6"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1105564393, -20.0597499374 ],
+					[ -48.1107859541, -20.0591732814 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "014",
+				"CD_FACE" : "003",
+				"NM_TIP_LOG" : "AVENIDA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E UM",
+				"TOT_RES" : "4",
+				"TOT_GERAL" : "5"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1099711764, -20.0588691742 ],
+					[ -48.1107859541, -20.0591732814 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "014",
+				"CD_FACE" : "004",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E SEIS",
+				"TOT_RES" : "8",
+				"TOT_GERAL" : "8"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1096642003, -20.0595806702 ],
+					[ -48.1094088651, -20.0602175739 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "015",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "AVENIDA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E TRES",
+				"TOT_RES" : "5",
+				"TOT_GERAL" : "7"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1102351185, -20.0605274189 ],
+					[ -48.1094088651, -20.0602175739 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "015",
+				"CD_FACE" : "002",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "TRINTA",
+				"TOT_RES" : "4",
+				"TOT_GERAL" : "6"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1102351185, -20.0605274189 ],
+					[ -48.1105169538, -20.059882227 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "015",
+				"CD_FACE" : "003",
+				"NM_TIP_LOG" : "AVENIDA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E UM",
+				"TOT_RES" : "5",
+				"TOT_GERAL" : "5"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1105169538, -20.059882227 ],
+					[ -48.1096642003, -20.0595806702 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "015",
+				"CD_FACE" : "004",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E OITO",
+				"TOT_RES" : "3",
+				"TOT_GERAL" : "4"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1093627059, -20.0603330129 ],
+					[ -48.1091742059, -20.0607843173 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "016",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "AVENIDA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E TRES",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "1"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1091742059, -20.0607843173 ],
+					[ -48.11002903, -20.0610957254 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "016",
+				"CD_FACE" : "002",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "TRINTA E DOIS",
+				"TOT_RES" : "6",
+				"TOT_GERAL" : "9"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.11002903, -20.0610957254 ],
+					[ -48.1101993066, -20.0606429254 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "016",
+				"CD_FACE" : "003",
+				"NM_TIP_LOG" : "AVENIDA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E UM",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "0"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1101993066, -20.0606429254 ],
+					[ -48.1093627059, -20.0603330129 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "016",
+				"CD_FACE" : "004",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "TRINTA",
+				"TOT_RES" : "8",
+				"TOT_GERAL" : "9"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1082399557, -20.0604352138 ],
+					[ -48.1084329619, -20.0599889517 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "017",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "AVENIDA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E CINCO",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "0"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1082399557, -20.0604352138 ],
+					[ -48.1090791163, -20.0607575073 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "017",
+				"CD_FACE" : "002",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "TRINTA E DOIS",
+				"TOT_RES" : "6",
+				"TOT_GERAL" : "8"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1092596804, -20.0602835594 ],
+					[ -48.1090791163, -20.0607575073 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "017",
+				"CD_FACE" : "003",
+				"NM_TIP_LOG" : "AVENIDA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E TRES",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "1"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1092596804, -20.0602835594 ],
+					[ -48.1084329619, -20.0599889517 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "017",
+				"CD_FACE" : "004",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "TRINTA",
+				"TOT_RES" : "7",
+				"TOT_GERAL" : "8"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1074962705, -20.0596342735 ],
+					[ -48.1073195677, -20.0600807158 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "018",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "AVENIDA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E SETE",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "0"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1073195677, -20.0600807158 ],
+					[ -48.1081351223, -20.0603885262 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "018",
+				"CD_FACE" : "002",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "TRINTA E DOIS",
+				"TOT_RES" : "8",
+				"TOT_GERAL" : "9"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1081351223, -20.0603885262 ],
+					[ -48.1083198765, -20.0599329557 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "018",
+				"CD_FACE" : "003",
+				"NM_TIP_LOG" : "AVENIDA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E CINCO",
+				"TOT_RES" : "3",
+				"TOT_GERAL" : "4"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1083198765, -20.0599329557 ],
+					[ -48.1074962705, -20.0596342735 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "018",
+				"CD_FACE" : "004",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "TRINTA",
+				"TOT_RES" : "9",
+				"TOT_GERAL" : "9"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1065190392, -20.0592621029 ],
+					[ -48.1063584492, -20.0596689311 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "019",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "AVENIDA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E NOVE",
+				"TOT_RES" : "1",
+				"TOT_GERAL" : "2"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1063584492, -20.0596689311 ],
+					[ -48.1072006548, -20.0599936799 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "019",
+				"CD_FACE" : "002",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "TRINTA E DOIS",
+				"TOT_RES" : "4",
+				"TOT_GERAL" : "6"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1072006548, -20.0599936799 ],
+					[ -48.1073612449, -20.0595690084 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "019",
+				"CD_FACE" : "003",
+				"NM_TIP_LOG" : "AVENIDA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E SETE",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "0"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1073612449, -20.0595690084 ],
+					[ -48.1065190392, -20.0592621029 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "019",
+				"CD_FACE" : "004",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "TRINTA",
+				"TOT_RES" : "13",
+				"TOT_GERAL" : "15"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1055983229, -20.0593834377 ],
+					[ -48.1057739238, -20.0589581112 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "020",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "AVENIDA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "TRINTA E UM",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "0"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1062478205, -20.0596225384 ],
+					[ -48.1055983229, -20.0593834377 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "020",
+				"CD_FACE" : "002",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "TRINTA E DOIS",
+				"TOT_RES" : "6",
+				"TOT_GERAL" : "6"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1064191165, -20.0592050042 ],
+					[ -48.1062478205, -20.0596225384 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "020",
+				"CD_FACE" : "003",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "TRINTA",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "0"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1064191165, -20.0592050042 ],
+					[ -48.1057739238, -20.0589581112 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "020",
+				"CD_FACE" : "004",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "TRINTA",
+				"TOT_RES" : "1",
+				"TOT_GERAL" : "2"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1050571351, -20.0591858738 ],
+					[ -48.1052270658, -20.058731629 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "021",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "AVENIDA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "TRINTA E TRES",
+				"TOT_RES" : "2",
+				"TOT_GERAL" : "4"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.105495637, -20.0593482864 ],
+					[ -48.1050571351, -20.0591858738 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "021",
+				"CD_FACE" : "002",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "TRINTA E DOIS",
+				"TOT_RES" : "4",
+				"TOT_GERAL" : "4"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.105495637, -20.0593482864 ],
+					[ -48.1056706421, -20.0588806499 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "021",
+				"CD_FACE" : "003",
+				"NM_TIP_LOG" : "AVENIDA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "TRINTA E UM",
+				"TOT_RES" : "2",
+				"TOT_GERAL" : "3"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1056706421, -20.0588806499 ],
+					[ -48.1052270658, -20.058731629 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "021",
+				"CD_FACE" : "004",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "TRINTA",
+				"TOT_RES" : "1",
+				"TOT_GERAL" : "2"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1052632533, -20.0586597419 ],
+					[ -48.1055074406, -20.0580435101 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "022",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "AVENIDA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "TRINTA E TRES",
+				"TOT_RES" : "5",
+				"TOT_GERAL" : "6"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1056993315, -20.0588232712 ],
+					[ -48.1052632533, -20.0586597419 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "022",
+				"CD_FACE" : "002",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "TRINTA",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "0"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.105946202, -20.0582032533 ],
+					[ -48.1056993315, -20.0588232712 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "022",
+				"CD_FACE" : "003",
+				"NM_TIP_LOG" : "AVENIDA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "TRINTA E UM",
+				"TOT_RES" : "7",
+				"TOT_GERAL" : "8"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.105946202, -20.0582032533 ],
+					[ -48.1055074406, -20.0580435101 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "022",
+				"CD_FACE" : "004",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E OITO",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "0"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1058284336, -20.0588663053 ],
+					[ -48.1060608173, -20.0582408773 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "023",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "AVENIDA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "TRINTA E UM",
+				"TOT_RES" : "3",
+				"TOT_GERAL" : "3"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1064682062, -20.0591044269 ],
+					[ -48.1058284336, -20.0588663053 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "023",
+				"CD_FACE" : "002",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "TRINTA",
+				"TOT_RES" : "7",
+				"TOT_GERAL" : "7"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1064682062, -20.0591044269 ],
+					[ -48.1067091968, -20.0584703922 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "023",
+				"CD_FACE" : "003",
+				"NM_TIP_LOG" : "AVENIDA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E NOVE",
+				"TOT_RES" : "5",
+				"TOT_GERAL" : "5"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1067091968, -20.0584703922 ],
+					[ -48.1060608173, -20.0582408773 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "023",
+				"CD_FACE" : "004",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E OITO",
+				"TOT_RES" : "4",
+				"TOT_GERAL" : "4"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1065973083, -20.0591359852 ],
+					[ -48.1068411678, -20.0585134262 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "024",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "AVENIDA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E NOVE",
+				"TOT_RES" : "4",
+				"TOT_GERAL" : "5"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1074264306, -20.0594458302 ],
+					[ -48.1065973083, -20.0591359852 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "024",
+				"CD_FACE" : "002",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "TRINTA",
+				"TOT_RES" : "5",
+				"TOT_GERAL" : "5"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1074264306, -20.0594458302 ],
+					[ -48.107676028, -20.058834747 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "024",
+				"CD_FACE" : "003",
+				"NM_TIP_LOG" : "AVENIDA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E SETE",
+				"TOT_RES" : "6",
+				"TOT_GERAL" : "6"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.107676028, -20.058834747 ],
+					[ -48.1068411678, -20.0585134262 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "024",
+				"CD_FACE" : "004",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E OITO",
+				"TOT_RES" : "9",
+				"TOT_GERAL" : "9"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1078051301, -20.0588806499 ],
+					[ -48.1075540983, -20.0595017745 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "025",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "AVENIDA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E SETE",
+				"TOT_RES" : "3",
+				"TOT_GERAL" : "3"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1083631381, -20.0598001438 ],
+					[ -48.1075540983, -20.0595017745 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "025",
+				"CD_FACE" : "002",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "TRINTA",
+				"TOT_RES" : "6",
+				"TOT_GERAL" : "6"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1083631381, -20.0598001438 ],
+					[ -48.1086156044, -20.0591976673 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "025",
+				"CD_FACE" : "003",
+				"NM_TIP_LOG" : "AVENIDA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E CINCO",
+				"TOT_RES" : "2",
+				"TOT_GERAL" : "2"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1086156044, -20.0591976673 ],
+					[ -48.1078051301, -20.0588806499 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "025",
+				"CD_FACE" : "004",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E OITO",
+				"TOT_RES" : "2",
+				"TOT_GERAL" : "5"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.108743272, -20.0592450047 ],
+					[ -48.1085022815, -20.059856088 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "026",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "AVENIDA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E CINCO",
+				"TOT_RES" : "1",
+				"TOT_GERAL" : "2"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1092941077, -20.0601372437 ],
+					[ -48.1085022815, -20.059856088 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "026",
+				"CD_FACE" : "002",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "TRINTA",
+				"TOT_RES" : "6",
+				"TOT_GERAL" : "6"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1095350982, -20.0595261604 ],
+					[ -48.1092941077, -20.0601372437 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "026",
+				"CD_FACE" : "003",
+				"NM_TIP_LOG" : "AVENIDA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E TRES",
+				"TOT_RES" : "2",
+				"TOT_GERAL" : "2"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1095350982, -20.0595261604 ],
+					[ -48.108743272, -20.0592450047 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "026",
+				"CD_FACE" : "004",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E OITO",
+				"TOT_RES" : "9",
+				"TOT_GERAL" : "9"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1090387724, -20.0585335087 ],
+					[ -48.1088006508, -20.0591359852 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "027",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "AVENIDA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E CINCO",
+				"TOT_RES" : "2",
+				"TOT_GERAL" : "4"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1088006508, -20.0591359852 ],
+					[ -48.1096039527, -20.0594314856 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "027",
+				"CD_FACE" : "002",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E OITO",
+				"TOT_RES" : "6",
+				"TOT_GERAL" : "6"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1098506812, -20.0588290091 ],
+					[ -48.1096039527, -20.0594314856 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "027",
+				"CD_FACE" : "003",
+				"NM_TIP_LOG" : "AVENIDA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E TRES",
+				"TOT_RES" : "2",
+				"TOT_GERAL" : "2"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1098506812, -20.0588290091 ],
+					[ -48.1090387724, -20.0585335087 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "027",
+				"CD_FACE" : "004",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E SEIS",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "3"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.109101889, -20.0584158824 ],
+					[ -48.1093348877, -20.0577814387 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "028",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "AVENIDA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E CINCO",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "1"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1099137977, -20.0587314653 ],
+					[ -48.109101889, -20.0584158824 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "028",
+				"CD_FACE" : "002",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E SEIS",
+				"TOT_RES" : "1",
+				"TOT_GERAL" : "1"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1102609389, -20.057853571 ],
+					[ -48.1099137977, -20.0587314653 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "028",
+				"CD_FACE" : "003",
+				"NM_TIP_LOG" : "AVENIDA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E TRES",
+				"TOT_RES" : "3",
+				"TOT_GERAL" : "4"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1102609389, -20.057853571 ],
+					[ -48.1097043654, -20.0576556145 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "028",
+				"CD_FACE" : "004",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E QUATRO",
+				"TOT_RES" : "2",
+				"TOT_GERAL" : "4"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1093348877, -20.0577814387 ],
+					[ -48.1094103733, -20.0577922869 ],
+					[ -48.1094731226, -20.0577922869 ],
+					[ -48.1095442384, -20.0577755538 ],
+					[ -48.1095982148, -20.0577531583 ],
+					[ -48.1096670693, -20.0576900417 ],
+					[ -48.1097043654, -20.0576556145 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "028",
+				"CD_FACE" : "005",
+				"NM_TIP_LOG" : "PRACA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "CAROLINA DE ALMEIDA",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "2"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1106486777, -20.0614033708 ],
+					[ -48.110559158, -20.0616228385 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "029",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "AVENIDA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "DEZENOVE",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "0"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.110882584, -20.0614928905 ],
+					[ -48.1106486777, -20.0614033708 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "029",
+				"CD_FACE" : "002",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "TRINTA E DOIS",
+				"TOT_RES" : "1",
+				"TOT_GERAL" : "1"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1101093566, -20.0612117419 ],
+					[ -48.1105606018, -20.0613802689 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "030",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "TRINTA E DOIS",
+				"TOT_RES" : "5",
+				"TOT_GERAL" : "5"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1101093566, -20.0612117419 ],
+					[ -48.1099483681, -20.0615997194 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "030",
+				"CD_FACE" : "002",
+				"NM_TIP_LOG" : "AVENIDA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E UM",
+				"TOT_RES" : "1",
+				"TOT_GERAL" : "1"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1104046643, -20.0617701128 ],
+					[ -48.1099483681, -20.0615997194 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "030",
+				"CD_FACE" : "003",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "TRINTA E QUATRO",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "1"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1105606018, -20.0613802689 ],
+					[ -48.1104046643, -20.0617701128 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "030",
+				"CD_FACE" : "004",
+				"NM_TIP_LOG" : "AVENIDA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "DEZENOVE",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "0"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1099909704, -20.0611626137 ],
+					[ -48.1091296472, -20.0608514665 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "031",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "TRINTA E DOIS",
+				"TOT_RES" : "11",
+				"TOT_GERAL" : "12"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1091296472, -20.0608514665 ],
+					[ -48.1089655764, -20.0612421906 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "031",
+				"CD_FACE" : "002",
+				"NM_TIP_LOG" : "AVENIDA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E TRES",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "0"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1098237831, -20.0615559909 ],
+					[ -48.1089655764, -20.0612421906 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "031",
+				"CD_FACE" : "003",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "TRINTA E QUATRO",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "3"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1099909704, -20.0611626137 ],
+					[ -48.1098237831, -20.0615559909 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "031",
+				"CD_FACE" : "004",
+				"NM_TIP_LOG" : "AVENIDA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E UM",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "0"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1055518295, -20.0595090181 ],
+					[ -48.1054565343, -20.0597313735 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "032",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "AVENIDA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "TRINTA E UM",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "0"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1062260344, -20.0597493884 ],
+					[ -48.1055518295, -20.0595090181 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "032",
+				"CD_FACE" : "002",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "TRINTA E DOIS",
+				"TOT_RES" : "8",
+				"TOT_GERAL" : "8"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1088220148, -20.0612916946 ],
+					[ -48.10801675, -20.0609915079 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "033",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "TRINTA E QUATRO",
+				"TOT_RES" : "1",
+				"TOT_GERAL" : "1"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.10801675, -20.0609915079 ],
+					[ -48.1078674129, -20.0613288226 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "033",
+				"CD_FACE" : "002",
+				"NM_TIP_LOG" : "AVENIDA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E CINCO",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "1"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1086859389, -20.0616474455 ],
+					[ -48.1078674129, -20.0613288226 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "033",
+				"CD_FACE" : "003",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "TRINTA E SEIS",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "4"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1088220148, -20.0612916946 ],
+					[ -48.1086859389, -20.0616474455 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "033",
+				"CD_FACE" : "004",
+				"NM_TIP_LOG" : "AVENIDA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E TRES",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "0"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1097906429, -20.061650186 ],
+					[ -48.108960076, -20.0613366607 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "034",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "TRINTA E QUATRO",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "0"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.108960076, -20.0613366607 ],
+					[ -48.1088225649, -20.0616666873 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "034",
+				"CD_FACE" : "002",
+				"NM_TIP_LOG" : "AVENIDA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E TRES",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "1"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1096503816, -20.0619884632 ],
+					[ -48.1088225649, -20.0616666873 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "034",
+				"CD_FACE" : "003",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "TRINTA E SEIS",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "0"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1097906429, -20.061650186 ],
+					[ -48.1096503816, -20.0619884632 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "034",
+				"CD_FACE" : "004",
+				"NM_TIP_LOG" : "AVENIDA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E UM",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "1"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.110387441, -20.0618509521 ],
+					[ -48.1098841504, -20.0616666873 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "035",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "TRINTA E QUATRO",
+				"TOT_RES" : "1",
+				"TOT_GERAL" : "2"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.110387441, -20.0618509521 ],
+					[ -48.1102224277, -20.0622304827 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "035",
+				"CD_FACE" : "004",
+				"NM_TIP_LOG" : "AVENIDA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "DEZENOVE",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "0"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1102224277, -20.0622304827 ],
+					[ -48.1097328882, -20.0620434677 ],
+					[ -48.1098841504, -20.0616666873 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "035",
+				"CD_FACE" : "005",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "TRINTA E SEIS",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "0"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1086685525, -20.0617409433 ],
+					[ -48.1078245095, -20.0614076164 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "036",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "TRINTA E SEIS",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "2"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1078245095, -20.0614076164 ],
+					[ -48.1076812229, -20.0617780713 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "036",
+				"CD_FACE" : "002",
+				"NM_TIP_LOG" : "AVENIDA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E CINCO",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "0"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1085227907, -20.0620929717 ],
+					[ -48.1076812229, -20.0617780713 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "036",
+				"CD_FACE" : "003",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "TRINTA E OITO",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "2"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1086685525, -20.0617409433 ],
+					[ -48.1085227907, -20.0620929717 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "036",
+				"CD_FACE" : "004",
+				"NM_TIP_LOG" : "AVENIDA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E TRES",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "0"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1096118785, -20.0620902214 ],
+					[ -48.1087580722, -20.0617599198 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "037",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "TRINTA E SEIS",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "0"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1087580722, -20.0617599198 ],
+					[ -48.1086135481, -20.0621204739 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "037",
+				"CD_FACE" : "002",
+				"NM_TIP_LOG" : "AVENIDA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E TRES",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "0"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1094633665, -20.0624367494 ],
+					[ -48.1086135481, -20.0621204739 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "037",
+				"CD_FACE" : "003",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "TRINTA E OITO",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "0"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1096118785, -20.0620902214 ],
+					[ -48.1094633665, -20.0624367494 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "037",
+				"CD_FACE" : "004",
+				"NM_TIP_LOG" : "AVENIDA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E UM",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "0"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1101802118, -20.0622964881 ],
+					[ -48.1096971354, -20.062109473 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "038",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "TRINTA E SEIS",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "1"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1096971354, -20.062109473 ],
+					[ -48.1095513736, -20.0624835031 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "038",
+				"CD_FACE" : "002",
+				"NM_TIP_LOG" : "AVENIDA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E UM",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "0"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1100326624, -20.0626595173 ],
+					[ -48.1095513736, -20.0624835031 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "038",
+				"CD_FACE" : "003",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "TRINTA E OITO",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "0"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1101802118, -20.0622964881 ],
+					[ -48.1100326624, -20.0626595173 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "038",
+				"CD_FACE" : "004",
+				"NM_TIP_LOG" : "AVENIDA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "DEZENOVE",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "0"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1084749369, -20.0621673651 ],
+					[ -48.1076317189, -20.0618427015 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "039",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "TRINTA E OITO",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "0"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1076317189, -20.0618427015 ],
+					[ -48.1074997083, -20.0621782285 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "039",
+				"CD_FACE" : "002",
+				"NM_TIP_LOG" : "AVENIDA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E UM",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "0"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.108335038, -20.0624911457 ],
+					[ -48.1074997083, -20.0621782285 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "039",
+				"CD_FACE" : "003",
+				"NM_TIP_LOG" : "AVENIDA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "QUARENTA",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "0"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1084749369, -20.0621673651 ],
+					[ -48.108335038, -20.0624911457 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "039",
+				"CD_FACE" : "004",
+				"NM_TIP_LOG" : "AVENIDA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E TRES",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "0"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1094413648, -20.0625330071 ],
+					[ -48.1085793078, -20.0621998178 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "040",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "TRINTA E OITO",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "0"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1085793078, -20.0621998178 ],
+					[ -48.1084457845, -20.0625357573 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "040",
+				"CD_FACE" : "002",
+				"NM_TIP_LOG" : "AVENIDA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E TRES",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "0"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1093066039, -20.0628712844 ],
+					[ -48.1084457845, -20.0625357573 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "040",
+				"CD_FACE" : "003",
+				"NM_TIP_LOG" : "AVENIDA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "QUARENTA",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "1"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1094413648, -20.0625330071 ],
+					[ -48.1093066039, -20.0628712844 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "040",
+				"CD_FACE" : "004",
+				"NM_TIP_LOG" : "AVENIDA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E UM",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "0"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1100189113, -20.0627310231 ],
+					[ -48.1095348723, -20.0625660098 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "041",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "TRINTA E OITO",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "1"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1095348723, -20.0625660098 ],
+					[ -48.1093808599, -20.0629070373 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "041",
+				"CD_FACE" : "002",
+				"NM_TIP_LOG" : "AVENIDA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E UM",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "1"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1098758998, -20.0630995528 ],
+					[ -48.1093808599, -20.0629070373 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "041",
+				"CD_FACE" : "003",
+				"NM_TIP_LOG" : "AVENIDA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "QUARENTA",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "0"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1100189113, -20.0627310231 ],
+					[ -48.1098758998, -20.0630995528 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "041",
+				"CD_FACE" : "004",
+				"NM_TIP_LOG" : "AVENIDA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "DEZENOVE",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "0"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1051334477, -20.0602104055 ],
+					[ -48.1050388237, -20.0604086652 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "042",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "AVENIDA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "TRINTA E UM",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "0"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1051334477, -20.0602104055 ],
+					[ -48.1047414341, -20.0600617106 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "042",
+				"CD_FACE" : "002",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "SEM DENOMINACAO",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "0"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1047414341, -20.0600617106 ],
+					[ -48.1045161389, -20.0605483482 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "042",
+				"CD_FACE" : "003",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "SEM DENOMINACAO",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "0"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1048270463, -20.0595930967 ],
+					[ -48.1044485504, -20.0605077951 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000001P",
+				"CD_QUADRA" : "042",
+				"CD_FACE" : "004",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "SEM DENOMINACAO",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "0"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1080432518, -20.0580142314 ],
+					[ -48.108387524, -20.0571478129 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000002P",
+				"CD_QUADRA" : "001",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "AVENIDA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E SETE",
+				"TOT_RES" : "5",
+				"TOT_GERAL" : "8"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.108387524, -20.0571478129 ],
+					[ -48.1075411881, -20.0568437057 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000002P",
+				"CD_QUADRA" : "001",
+				"CD_FACE" : "002",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E QUATRO",
+				"TOT_RES" : "3",
+				"TOT_GERAL" : "5"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1072083915, -20.0577101242 ],
+					[ -48.1075411881, -20.0568437057 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000002P",
+				"CD_QUADRA" : "001",
+				"CD_FACE" : "003",
+				"NM_TIP_LOG" : "AVENIDA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E NOVE",
+				"TOT_RES" : "1",
+				"TOT_GERAL" : "4"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1080432518, -20.0580142314 ],
+					[ -48.1072083915, -20.0577101242 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000002P",
+				"CD_QUADRA" : "001",
+				"CD_FACE" : "004",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E SEIS",
+				"TOT_RES" : "3",
+				"TOT_GERAL" : "4"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1094174719, -20.0576929106 ],
+					[ -48.1095078807, -20.0576956963 ],
+					[ -48.109580388, -20.0576550922 ],
+					[ -48.109649995, -20.0575796846 ],
+					[ -48.1096760977, -20.0575158782 ],
+					[ -48.1096934994, -20.0574404706 ],
+					[ -48.1096699382, -20.0573601141 ],
+					[ -48.1096182974, -20.0573113422 ],
+					[ -48.1095350982, -20.0572654392 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000002P",
+				"CD_QUADRA" : "002",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "PRACA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "CAROLINA DE ALMEIDA",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "0"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1086256457, -20.0569441185 ],
+					[ -48.1095350982, -20.0572654392 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000002P",
+				"CD_QUADRA" : "002",
+				"CD_FACE" : "002",
+				"NM_TIP_LOG" : "PRACA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "CAROLINA DE ALMEIDA",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "0"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1086256457, -20.0569441185 ],
+					[ -48.1084563785, -20.0573486384 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000002P",
+				"CD_QUADRA" : "002",
+				"CD_FACE" : "003",
+				"NM_TIP_LOG" : "AVENIDA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E SETE",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "0"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1084563785, -20.0573486384 ],
+					[ -48.1094174719, -20.0576929106 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000002P",
+				"CD_QUADRA" : "002",
+				"CD_FACE" : "004",
+				"NM_TIP_LOG" : "PRACA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "CAROLINA DE ALMEIDA",
+				"TOT_RES" : "1",
+				"TOT_GERAL" : "2"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1096498557, -20.0566629628 ],
+					[ -48.1094605059, -20.0571334682 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000002P",
+				"CD_QUADRA" : "003",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "AVENIDA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E CINCO",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "2"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1088608984, -20.0563645935 ],
+					[ -48.1096498557, -20.0566629628 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000002P",
+				"CD_QUADRA" : "003",
+				"CD_FACE" : "002",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E DOIS",
+				"TOT_RES" : "2",
+				"TOT_GERAL" : "2"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1088608984, -20.0563645935 ],
+					[ -48.1086686797, -20.0568379678 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000002P",
+				"CD_QUADRA" : "003",
+				"CD_FACE" : "003",
+				"NM_TIP_LOG" : "AVENIDA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E SETE",
+				"TOT_RES" : "4",
+				"TOT_GERAL" : "4"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1094605059, -20.0571334682 ],
+					[ -48.1086686797, -20.0568379678 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000002P",
+				"CD_QUADRA" : "003",
+				"CD_FACE" : "004",
+				"NM_TIP_LOG" : "PRACA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "CAROLINA DE ALMEIDA",
+				"TOT_RES" : "7",
+				"TOT_GERAL" : "9"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1106080801, -20.0570387933 ],
+					[ -48.1103211866, -20.0577761098 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000002P",
+				"CD_QUADRA" : "004",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "AVENIDA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E TRES",
+				"TOT_RES" : "2",
+				"TOT_GERAL" : "5"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1106080801, -20.0570387933 ],
+					[ -48.1097990403, -20.056740424 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000002P",
+				"CD_QUADRA" : "004",
+				"CD_FACE" : "002",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E DOIS",
+				"TOT_RES" : "3",
+				"TOT_GERAL" : "3"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1097990403, -20.056740424 ],
+					[ -48.1096154284, -20.0571822401 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000002P",
+				"CD_QUADRA" : "004",
+				"CD_FACE" : "003",
+				"NM_TIP_LOG" : "AVENIDA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E CINCO",
+				"TOT_RES" : "4",
+				"TOT_GERAL" : "5"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1097531373, -20.0575552017 ],
+					[ -48.1097904335, -20.05745192 ],
+					[ -48.1097875646, -20.0573486384 ],
+					[ -48.1097492194, -20.0572610098 ],
+					[ -48.1096842829, -20.0572166673 ],
+					[ -48.1096154284, -20.0571822401 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000002P",
+				"CD_QUADRA" : "004",
+				"CD_FACE" : "004",
+				"NM_TIP_LOG" : "PRACA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "CAROLINA DE ALMEIDA",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "1"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1103211866, -20.0577761098 ],
+					[ -48.1097531373, -20.0575552017 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000002P",
+				"CD_QUADRA" : "004",
+				"CD_FACE" : "005",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E QUATRO",
+				"TOT_RES" : "2",
+				"TOT_GERAL" : "6"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1115548288, -20.0574031481 ],
+					[ -48.1112564596, -20.0581289888 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000002P",
+				"CD_QUADRA" : "005",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "AVENIDA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E UM",
+				"TOT_RES" : "4",
+				"TOT_GERAL" : "4"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1115548288, -20.0574031481 ],
+					[ -48.1107328788, -20.0570889997 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000002P",
+				"CD_QUADRA" : "005",
+				"CD_FACE" : "002",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E DOIS",
+				"TOT_RES" : "2",
+				"TOT_GERAL" : "2"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1107328788, -20.0570889997 ],
+					[ -48.1104345095, -20.0578234472 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000002P",
+				"CD_QUADRA" : "005",
+				"CD_FACE" : "003",
+				"NM_TIP_LOG" : "AVENIDA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E TRES",
+				"TOT_RES" : "5",
+				"TOT_GERAL" : "5"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1104345095, -20.0578234472 ],
+					[ -48.1112564596, -20.0581289888 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000002P",
+				"CD_QUADRA" : "005",
+				"CD_FACE" : "004",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E QUATRO",
+				"TOT_RES" : "8",
+				"TOT_GERAL" : "9"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1122648904, -20.0566816109 ],
+					[ -48.1120353755, -20.0565898049 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000002P",
+				"CD_QUADRA" : "006",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "0"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1117255305, -20.0573529418 ],
+					[ -48.1120353755, -20.0565898049 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000002P",
+				"CD_QUADRA" : "006",
+				"CD_FACE" : "002",
+				"NM_TIP_LOG" : "AVENIDA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E UM",
+				"TOT_RES" : "18",
+				"TOT_GERAL" : "19"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1116043912, -20.0582914252 ],
+					[ -48.1113581531, -20.0581879339 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000002P",
+				"CD_QUADRA" : "006",
+				"CD_FACE" : "003",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E QUATRO",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "0"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1116566761, -20.0574390098 ],
+					[ -48.1113581531, -20.0581879339 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000002P",
+				"CD_QUADRA" : "006",
+				"CD_FACE" : "004",
+				"NM_TIP_LOG" : "AVENIDA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E UM",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "0"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1119220027, -20.0575420049 ],
+					[ -48.1116566761, -20.0574390098 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000002P",
+				"CD_QUADRA" : "006",
+				"CD_FACE" : "005",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E DOIS",
+				"TOT_RES" : "1",
+				"TOT_GERAL" : "1"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1117255305, -20.0573529418 ],
+					[ -48.1119550453, -20.057433272 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000002P",
+				"CD_QUADRA" : "006",
+				"CD_FACE" : "006",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E DOIS",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "0"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1119220526, -20.0565166471 ],
+					[ -48.1116247837, -20.0572788177 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000002P",
+				"CD_QUADRA" : "007",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "AVENIDA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E UM",
+				"TOT_RES" : "10",
+				"TOT_GERAL" : "10"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1119220526, -20.0565166471 ],
+					[ -48.111104406, -20.0562182778 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000002P",
+				"CD_QUADRA" : "007",
+				"CD_FACE" : "002",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE",
+				"TOT_RES" : "7",
+				"TOT_GERAL" : "8"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.111104406, -20.0562182778 ],
+					[ -48.1107945609, -20.0569699389 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000002P",
+				"CD_QUADRA" : "007",
+				"CD_FACE" : "003",
+				"NM_TIP_LOG" : "AVENIDA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E TRES",
+				"TOT_RES" : "5",
+				"TOT_GERAL" : "6"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1116247837, -20.0572788177 ],
+					[ -48.1107945609, -20.0569699389 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000002P",
+				"CD_QUADRA" : "007",
+				"CD_FACE" : "004",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E DOIS",
+				"TOT_RES" : "2",
+				"TOT_GERAL" : "4"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1103622179, -20.055435736 ],
+					[ -48.1103322323, -20.0555179613 ],
+					[ -48.1102906858, -20.0555832488 ],
+					[ -48.1102669449, -20.0556544714 ],
+					[ -48.1102527761, -20.0557351359 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000002P",
+				"CD_QUADRA" : "008",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "AVENIDA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E CINCO",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "1"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1123041181, -20.0565076976 ],
+					[ -48.1116835838, -20.0562736647 ],
+					[ -48.1104605359, -20.05581311 ],
+					[ -48.1102527761, -20.0557351359 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000002P",
+				"CD_QUADRA" : "008",
+				"CD_FACE" : "002",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE",
+				"TOT_RES" : "1",
+				"TOT_GERAL" : "1"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1109796073, -20.0561824161 ],
+					[ -48.110681238, -20.0569111257 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000002P",
+				"CD_QUADRA" : "009",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "AVENIDA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E TRES",
+				"TOT_RES" : "3",
+				"TOT_GERAL" : "3"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1109796073, -20.0561824161 ],
+					[ -48.1101246645, -20.055872571 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000002P",
+				"CD_QUADRA" : "009",
+				"CD_FACE" : "002",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE",
+				"TOT_RES" : "2",
+				"TOT_GERAL" : "4"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1101246645, -20.055872571 ],
+					[ -48.1098334675, -20.0565969773 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000002P",
+				"CD_QUADRA" : "009",
+				"CD_FACE" : "003",
+				"NM_TIP_LOG" : "AVENIDA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E CINCO",
+				"TOT_RES" : "4",
+				"TOT_GERAL" : "5"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.110681238, -20.0569111257 ],
+					[ -48.1098334675, -20.0565969773 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000002P",
+				"CD_QUADRA" : "009",
+				"CD_FACE" : "004",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E DOIS",
+				"TOT_RES" : "1",
+				"TOT_GERAL" : "3"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.109258246, -20.0554135414 ],
+					[ -48.1093500519, -20.0551495993 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000002P",
+				"CD_QUADRA" : "010",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "AVENIDA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E SETE",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "0"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1100730237, -20.055694697 ],
+					[ -48.109258246, -20.0554135414 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000002P",
+				"CD_QUADRA" : "010",
+				"CD_FACE" : "002",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE",
+				"TOT_RES" : "6",
+				"TOT_GERAL" : "8"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1101899989, -20.0553732767 ],
+					[ -48.1101719813, -20.055428933 ],
+					[ -48.1101512309, -20.055494575 ],
+					[ -48.1101187248, -20.0555670173 ],
+					[ -48.1100730237, -20.055694697 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000002P",
+				"CD_QUADRA" : "010",
+				"CD_FACE" : "003",
+				"NM_TIP_LOG" : "AVENIDA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E CINCO",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "1"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1100213828, -20.0558266681 ],
+					[ -48.1097172757, -20.0565668534 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000002P",
+				"CD_QUADRA" : "011",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "AVENIDA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E CINCO",
+				"TOT_RES" : "5",
+				"TOT_GERAL" : "5"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1100213828, -20.0558266681 ],
+					[ -48.109220521, -20.0555257075 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000002P",
+				"CD_QUADRA" : "011",
+				"CD_FACE" : "002",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE",
+				"TOT_RES" : "3",
+				"TOT_GERAL" : "3"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.109220521, -20.0555257075 ],
+					[ -48.1089182771, -20.0562584429 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000002P",
+				"CD_QUADRA" : "011",
+				"CD_FACE" : "003",
+				"NM_TIP_LOG" : "AVENIDA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E SETE",
+				"TOT_RES" : "6",
+				"TOT_GERAL" : "6"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1089182771, -20.0562584429 ],
+					[ -48.1097172757, -20.0565668534 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000002P",
+				"CD_QUADRA" : "011",
+				"CD_FACE" : "004",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E DOIS",
+				"TOT_RES" : "5",
+				"TOT_GERAL" : "6"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.107632994, -20.0545055233 ],
+					[ -48.107519671, -20.0547766377 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000002P",
+				"CD_QUADRA" : "012",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "AVENIDA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "TRINTA E UM",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "0"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1091434885, -20.0553791141 ],
+					[ -48.107519671, -20.0547766377 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000002P",
+				"CD_QUADRA" : "012",
+				"CD_FACE" : "002",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE",
+				"TOT_RES" : "20",
+				"TOT_GERAL" : "20"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1092352945, -20.0551553372 ],
+					[ -48.1091434885, -20.0553791141 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000002P",
+				"CD_QUADRA" : "012",
+				"CD_FACE" : "003",
+				"NM_TIP_LOG" : "AVENIDA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E SETE",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "0"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1087922808, -20.0562108917 ],
+					[ -48.1090956176, -20.0554721775 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000002P",
+				"CD_QUADRA" : "013",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "AVENIDA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E SETE",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "2"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1090956176, -20.0554721775 ],
+					[ -48.1074968543, -20.0548690726 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000002P",
+				"CD_QUADRA" : "013",
+				"CD_FACE" : "002",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "2"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1074968543, -20.0548690726 ],
+					[ -48.1071935175, -20.0556256302 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000002P",
+				"CD_QUADRA" : "013",
+				"CD_FACE" : "003",
+				"NM_TIP_LOG" : "AVENIDA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "TRINTA E UM",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "0"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1087922808, -20.0562108917 ],
+					[ -48.1071935175, -20.0556256302 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000002P",
+				"CD_QUADRA" : "013",
+				"CD_FACE" : "004",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E DOIS",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "2"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1068641193, -20.0544969165 ],
+					[ -48.1074321685, -20.0547149556 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000002P",
+				"CD_QUADRA" : "014",
+				"CD_FACE" : "002",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE",
+				"TOT_RES" : "1",
+				"TOT_GERAL" : "1"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1074321685, -20.0547149556 ],
+					[ -48.1075268434, -20.0544883097 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000002P",
+				"CD_QUADRA" : "014",
+				"CD_FACE" : "003",
+				"NM_TIP_LOG" : "AVENIDA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "TRINTA E UM",
+				"TOT_RES" : "1",
+				"TOT_GERAL" : "2"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1061941909, -20.0560626645 ],
+					[ -48.1059906386, -20.0559129184 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000002P",
+				"CD_QUADRA" : "015",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E QUATRO",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "0"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1061941909, -20.0560626645 ],
+					[ -48.1068641193, -20.0544969165 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000002P",
+				"CD_QUADRA" : "015",
+				"CD_FACE" : "002",
+				"NM_TIP_LOG" : "AVENIDA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "TRINTA E UM",
+				"TOT_RES" : "17",
+				"TOT_GERAL" : "19"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1067089213, -20.0564153124 ],
+					[ -48.1068686884, -20.0560016828 ],
+					[ -48.1072423751, -20.0551086412 ],
+					[ -48.1073604284, -20.0548152822 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000002P",
+				"CD_QUADRA" : "016",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "AVENIDA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "TRINTA E UM",
+				"TOT_RES" : "19",
+				"TOT_GERAL" : "20"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1073604284, -20.0548152822 ],
+					[ -48.1069080107, -20.054643055 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000002P",
+				"CD_QUADRA" : "016",
+				"CD_FACE" : "002",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE",
+				"TOT_RES" : "1",
+				"TOT_GERAL" : "1"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1069080107, -20.054643055 ],
+					[ -48.1062662749, -20.0561103862 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000002P",
+				"CD_QUADRA" : "016",
+				"CD_FACE" : "003",
+				"NM_TIP_LOG" : "AVENIDA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "TRINTA E TRES",
+				"TOT_RES" : "10",
+				"TOT_GERAL" : "10"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1067089213, -20.0564153124 ],
+					[ -48.1064695349, -20.0563026591 ],
+					[ -48.1062662749, -20.0561103862 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000002P",
+				"CD_QUADRA" : "016",
+				"CD_FACE" : "004",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E QUATRO",
+				"TOT_RES" : "1",
+				"TOT_GERAL" : "2"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1061684946, -20.0561439156 ],
+					[ -48.1057539882, -20.0572032147 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000002P",
+				"CD_QUADRA" : "017",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "AVENIDA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "TRINTA E TRES",
+				"TOT_RES" : "4",
+				"TOT_GERAL" : "4"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1061684946, -20.0561439156 ],
+					[ -48.1059605426, -20.0559841305 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000002P",
+				"CD_QUADRA" : "017",
+				"CD_FACE" : "002",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E QUATRO",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "0"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1063190215, -20.0573314248 ],
+					[ -48.1066575559, -20.0565137781 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000002P",
+				"CD_QUADRA" : "018",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "AVENIDA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "TRINTA E UM",
+				"TOT_RES" : "7",
+				"TOT_GERAL" : "8"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1066575559, -20.0565137781 ],
+					[ -48.1064366479, -20.0564076275 ],
+					[ -48.1063190215, -20.0563072148 ],
+					[ -48.1062673807, -20.0562498361 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000002P",
+				"CD_QUADRA" : "018",
+				"CD_FACE" : "002",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E QUATRO",
+				"TOT_RES" : "4",
+				"TOT_GERAL" : "4"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1059173706, -20.0571736333 ],
+					[ -48.1062673807, -20.0562498361 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000002P",
+				"CD_QUADRA" : "018",
+				"CD_FACE" : "003",
+				"NM_TIP_LOG" : "AVENIDA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "TRINTA E TRES",
+				"TOT_RES" : "5",
+				"TOT_GERAL" : "6"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1063190215, -20.0573314248 ],
+					[ -48.1059173706, -20.0571736333 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000002P",
+				"CD_QUADRA" : "018",
+				"CD_FACE" : "004",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E SEIS",
+				"TOT_RES" : "1",
+				"TOT_GERAL" : "1"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1074235617, -20.0568121474 ],
+					[ -48.1070965031, -20.0576470077 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000002P",
+				"CD_QUADRA" : "019",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "AVENIDA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E NOVE",
+				"TOT_RES" : "4",
+				"TOT_GERAL" : "5"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1074235617, -20.0568121474 ],
+					[ -48.1067608376, -20.0565711568 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000002P",
+				"CD_QUADRA" : "019",
+				"CD_FACE" : "002",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E QUATRO",
+				"TOT_RES" : "6",
+				"TOT_GERAL" : "8"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1064280411, -20.0573945413 ],
+					[ -48.1067608376, -20.0565711568 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000002P",
+				"CD_QUADRA" : "019",
+				"CD_FACE" : "003",
+				"NM_TIP_LOG" : "AVENIDA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "TRINTA E UM",
+				"TOT_RES" : "6",
+				"TOT_GERAL" : "6"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1064280411, -20.0573945413 ],
+					[ -48.1070965031, -20.0576470077 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000002P",
+				"CD_QUADRA" : "019",
+				"CD_FACE" : "004",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E SEIS",
+				"TOT_RES" : "5",
+				"TOT_GERAL" : "7"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1077821786, -20.0559772872 ],
+					[ -48.1074924162, -20.05669739 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000002P",
+				"CD_QUADRA" : "020",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "AVENIDA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E NOVE",
+				"TOT_RES" : "3",
+				"TOT_GERAL" : "4"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1071108477, -20.0557276898 ],
+					[ -48.1077821786, -20.0559772872 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000002P",
+				"CD_QUADRA" : "020",
+				"CD_FACE" : "002",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E DOIS",
+				"TOT_RES" : "4",
+				"TOT_GERAL" : "5"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1068182163, -20.0564563994 ],
+					[ -48.1071108477, -20.0557276898 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000002P",
+				"CD_QUADRA" : "020",
+				"CD_FACE" : "003",
+				"NM_TIP_LOG" : "AVENIDA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "TRINTA E UM",
+				"TOT_RES" : "5",
+				"TOT_GERAL" : "6"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1074924162, -20.05669739 ],
+					[ -48.1068182163, -20.0564563994 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000002P",
+				"CD_QUADRA" : "020",
+				"CD_FACE" : "004",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E QUATRO",
+				"TOT_RES" : "5",
+				"TOT_GERAL" : "7"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1087346652, -20.0563072148 ],
+					[ -48.1084420338, -20.0570560069 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000002P",
+				"CD_QUADRA" : "021",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "AVENIDA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E SETE",
+				"TOT_RES" : "6",
+				"TOT_GERAL" : "6"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1078883293, -20.0560059765 ],
+					[ -48.1087346652, -20.0563072148 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000002P",
+				"CD_QUADRA" : "021",
+				"CD_FACE" : "002",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E DOIS",
+				"TOT_RES" : "5",
+				"TOT_GERAL" : "6"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1075928289, -20.0567461619 ],
+					[ -48.1078883293, -20.0560059765 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000002P",
+				"CD_QUADRA" : "021",
+				"CD_FACE" : "003",
+				"NM_TIP_LOG" : "AVENIDA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E NOVE",
+				"TOT_RES" : "3",
+				"TOT_GERAL" : "4"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1084420338, -20.0570560069 ],
+					[ -48.1075928289, -20.0567461619 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000002P",
+				"CD_QUADRA" : "021",
+				"CD_FACE" : "004",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VINTE E QUATRO",
+				"TOT_RES" : "1",
+				"TOT_GERAL" : "4"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.171419191, -20.0765593341 ],
+					[ -48.1721532242, -20.0759542527 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000008P"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.172093708, -20.0759046559 ],
+					[ -48.1711612874, -20.0751078 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000008P"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1723615309, -20.0773495771 ],
+					[ -48.171419191, -20.0765593341 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000008P"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1713596748, -20.0765064308 ],
+					[ -48.1704206413, -20.0757194943 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000008P"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1722920954, -20.0774090933 ],
+					[ -48.1713468771, -20.0766159032 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000008P"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1712808446, -20.076560578 ],
+					[ -48.1712241101, -20.0765130438 ],
+					[ -48.1703512057, -20.0757757041 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000008P"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1730889513, -20.0767643344 ],
+					[ -48.1721532242, -20.0759542527 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000008P"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.172093708, -20.0759046559 ],
+					[ -48.1713596748, -20.0765064308 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000008P"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1740709687, -20.0742547343 ],
+					[ -48.1731484675, -20.0734446526 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000008P",
+				"CD_QUADRA" : "001",
+				"CD_FACE" : "002",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "D",
+				"TOT_RES" : "5",
+				"TOT_GERAL" : "5"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1740114525, -20.0742977183 ],
+					[ -48.1730922577, -20.0734975559 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000008P",
+				"CD_QUADRA" : "002",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "D",
+				"TOT_RES" : "7",
+				"TOT_GERAL" : "7"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1740312912, -20.0760038495 ],
+					[ -48.1730757254, -20.075180542 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000008P",
+				"CD_QUADRA" : "002",
+				"CD_FACE" : "003",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "C",
+				"TOT_RES" : "3",
+				"TOT_GERAL" : "6"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1730228221, -20.0751243323 ],
+					[ -48.1721532242, -20.075855059 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000008P",
+				"CD_QUADRA" : "002",
+				"CD_FACE" : "006",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "E",
+				"TOT_RES" : "4",
+				"TOT_GERAL" : "5"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1722160469, -20.0759013494 ],
+					[ -48.1730757254, -20.075180542 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000008P",
+				"CD_QUADRA" : "002",
+				"CD_FACE" : "007",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "E",
+				"TOT_RES" : "2",
+				"TOT_GERAL" : "2"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1730823383, -20.0750813483 ],
+					[ -48.1721565307, -20.0742778795 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000008P",
+				"CD_QUADRA" : "002",
+				"CD_FACE" : "008",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "C",
+				"TOT_RES" : "3",
+				"TOT_GERAL" : "5"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1740643558, -20.074353928 ],
+					[ -48.1731418546, -20.0751276387 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000008P",
+				"CD_QUADRA" : "002",
+				"CD_FACE" : "009",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "E",
+				"TOT_RES" : "4",
+				"TOT_GERAL" : "4"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1740114525, -20.0742977183 ],
+					[ -48.1730823383, -20.0750813483 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000008P",
+				"CD_QUADRA" : "002",
+				"CD_FACE" : "010",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "E",
+				"TOT_RES" : "4",
+				"TOT_GERAL" : "4"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.17509597, -20.0751474774 ],
+					[ -48.1741304849, -20.0743076376 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000008P",
+				"CD_QUADRA" : "002",
+				"CD_FACE" : "011",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "D",
+				"TOT_RES" : "4",
+				"TOT_GERAL" : "5"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1750331474, -20.0751970743 ],
+					[ -48.1740643558, -20.074353928 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000008P",
+				"CD_QUADRA" : "002",
+				"CD_FACE" : "012",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "D",
+				"TOT_RES" : "4",
+				"TOT_GERAL" : "4"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1750133086, -20.073490943 ],
+					[ -48.1740709687, -20.0742547343 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000008P",
+				"CD_QUADRA" : "002",
+				"CD_FACE" : "013",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "E",
+				"TOT_RES" : "6",
+				"TOT_GERAL" : "7"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1750695184, -20.0735405398 ],
+					[ -48.1741304849, -20.0743076376 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000008P",
+				"CD_QUADRA" : "002",
+				"CD_FACE" : "014",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "E",
+				"TOT_RES" : "3",
+				"TOT_GERAL" : "3"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1750133086, -20.073490943 ],
+					[ -48.1740775816, -20.0726676355 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000008P",
+				"CD_QUADRA" : "002",
+				"CD_FACE" : "015",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "F",
+				"TOT_RES" : "5",
+				"TOT_GERAL" : "5"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1761011326, -20.0743373957 ],
+					[ -48.1741304849, -20.0726246515 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000008P",
+				"CD_QUADRA" : "002",
+				"CD_FACE" : "016",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "F",
+				"TOT_RES" : "16",
+				"TOT_GERAL" : "16"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1760449229, -20.0743836861 ],
+					[ -48.1750695184, -20.0735405398 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000008P",
+				"CD_QUADRA" : "002",
+				"CD_FACE" : "017",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "F",
+				"TOT_RES" : "3",
+				"TOT_GERAL" : "3"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.174087501, -20.0759608656 ],
+					[ -48.1731418546, -20.0751276387 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000008P",
+				"CD_QUADRA" : "003",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "C",
+				"TOT_RES" : "3",
+				"TOT_GERAL" : "3"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1731484675, -20.0767147376 ],
+					[ -48.1722160469, -20.0759013494 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000008P",
+				"CD_QUADRA" : "003",
+				"CD_FACE" : "003",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "B",
+				"TOT_RES" : "5",
+				"TOT_GERAL" : "6"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1721532242, -20.075855059 ],
+					[ -48.1712241101, -20.0750515902 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000008P",
+				"CD_QUADRA" : "004",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "B",
+				"TOT_RES" : "3",
+				"TOT_GERAL" : "5"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1730228221, -20.0751243323 ],
+					[ -48.1720970145, -20.0743274764 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000008P",
+				"CD_QUADRA" : "004",
+				"CD_FACE" : "004",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "C",
+				"TOT_RES" : "2",
+				"TOT_GERAL" : "2"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1259779261, -20.1076769178 ],
+					[ -48.1258551223, -20.1077231676 ],
+					[ -48.125790207, -20.1077549766 ],
+					[ -48.1252605855, -20.1083808929 ],
+					[ -48.1251763275, -20.1085132983 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000010P"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1253264755, -20.1070266221 ],
+					[ -48.1255483595, -20.1073006302 ],
+					[ -48.1257460719, -20.1075704115 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000010P",
+				"CD_QUADRA" : "001",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "RECANTO",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "COLIBRIS",
+				"TOT_RES" : "2",
+				"TOT_GERAL" : "2"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1253264755, -20.1070266221 ],
+					[ -48.1251733595, -20.1071256302 ],
+					[ -48.1251200262, -20.1071739635 ],
+					[ -48.1250716929, -20.1072239635 ],
+					[ -48.1250483595, -20.1072839635 ],
+					[ -48.1250733595, -20.1073472968 ],
+					[ -48.1250983595, -20.1073889635 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000010P",
+				"CD_QUADRA" : "001",
+				"CD_FACE" : "002",
+				"NM_TIP_LOG" : "RECANTO",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "COLIBRIS",
+				"TOT_RES" : "1",
+				"TOT_GERAL" : "1"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1254451506, -20.1078552837 ],
+					[ -48.1250983595, -20.1073889635 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000010P",
+				"CD_QUADRA" : "001",
+				"CD_FACE" : "003",
+				"NM_TIP_LOG" : "RECANTO",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "COLIBRIS",
+				"TOT_RES" : "4",
+				"TOT_GERAL" : "4"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1259779261, -20.1076769178 ],
+					[ -48.1288194816, -20.1080639225 ],
+					[ -48.1291685503, -20.108100033 ],
+					[ -48.1293268405, -20.1080490461 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000010P",
+				"CD_QUADRA" : "002",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "RECANTO",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "COLIBRIS",
+				"TOT_RES" : "22",
+				"TOT_GERAL" : "22"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1381985409, -20.0171362427 ],
+					[ -48.1377790486, -20.0175417019 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000017P"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1330268022, -20.0257335368 ],
+					[ -48.1330439661, -20.0257634133 ],
+					[ -48.1330795283, -20.026045175 ],
+					[ -48.1330959416, -20.0261053571 ],
+					[ -48.133500803, -20.0266907648 ],
+					[ -48.1335281585, -20.0267317981 ],
+					[ -48.1335391007, -20.0267974513 ],
+					[ -48.1335308941, -20.0268548979 ],
+					[ -48.1336718868, -20.027201893 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000017P"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1386276912, -20.0206918935 ],
+					[ -48.1387434257, -20.0207080262 ],
+					[ -48.1389613192, -20.0207195897 ],
+					[ -48.1392222174, -20.0207231629 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000017P"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1384290188, -20.017978051 ],
+					[ -48.1384964331, -20.0179241196 ],
+					[ -48.1386110373, -20.0178465932 ],
+					[ -48.1387319656, -20.0177626984 ],
+					[ -48.1389551219, -20.0176116387 ],
+					[ -48.1392435087, -20.0174296805 ],
+					[ -48.1396005589, -20.0172168236 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000017P"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1386245201, -20.0166938097 ],
+					[ -48.1386083713, -20.0166537829 ],
+					[ -48.1385912054, -20.0165919857 ],
+					[ -48.1385706063, -20.0165439213 ],
+					[ -48.1385362746, -20.016478691 ],
+					[ -48.1385156755, -20.0164306265 ],
+					[ -48.138484777, -20.0163550967 ],
+					[ -48.1384367125, -20.0162864332 ],
+					[ -48.1383852149, -20.0162349355 ],
+					[ -48.1383028187, -20.0161868711 ],
+					[ -48.1382238556, -20.0161388066 ],
+					[ -48.1381036945, -20.0160838758 ],
+					[ -48.1379869666, -20.016028945 ],
+					[ -48.137877105, -20.0159774474 ],
+					[ -48.1377191789, -20.0158813185 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000017P"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1395936925, -20.0171893582 ],
+					[ -48.1390958821, -20.0174880444 ],
+					[ -48.1387971959, -20.0176734359 ],
+					[ -48.1384646177, -20.0178994599 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000017P"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1356406872, -20.0224527136 ],
+					[ -48.1356338483, -20.0222735351 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000017P"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1385570974, -20.0206693559 ],
+					[ -48.1384333247, -20.0206701384 ],
+					[ -48.1381584645, -20.0206250793 ],
+					[ -48.137761945, -20.0206025498 ],
+					[ -48.1377033682, -20.0206476089 ],
+					[ -48.1376447915, -20.0207287151 ],
+					[ -48.1375681911, -20.0208548804 ],
+					[ -48.1375411557, -20.0209889311 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000017P"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1386447444, -20.0167477411 ],
+					[ -48.1386770348, -20.0167705108 ],
+					[ -48.1387113665, -20.016852907 ],
+					[ -48.1387285324, -20.0169284369 ],
+					[ -48.138721666, -20.0169765013 ],
+					[ -48.1387079333, -20.0170245658 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000017P"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1330822638, -20.0257661489 ],
+					[ -48.1331298758, -20.0260490612 ],
+					[ -48.1331478994, -20.0261076379 ],
+					[ -48.133589478, -20.0267519822 ],
+					[ -48.1335984898, -20.0269040564 ],
+					[ -48.1336931138, -20.0271248457 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000017P"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1356406872, -20.0224527136 ],
+					[ -48.1355613562, -20.0225046891 ],
+					[ -48.1354615087, -20.02262095 ],
+					[ -48.1353329378, -20.0228206451 ],
+					[ -48.1352836979, -20.0229177572 ],
+					[ -48.1352180447, -20.0230723158 ],
+					[ -48.1350498083, -20.0231407045 ],
+					[ -48.134638108, -20.0233075731 ],
+					[ -48.1343276231, -20.0234334084 ],
+					[ -48.1336054378, -20.0237220089 ],
+					[ -48.1326999707, -20.0240735271 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000017P",
+				"CD_QUADRA" : "001",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "DOIS",
+				"TOT_RES" : "1",
+				"TOT_GERAL" : "1"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1365120086, -20.0231725172 ],
+					[ -48.1363618275, -20.0233394784 ],
+					[ -48.1360710065, -20.0237473808 ],
+					[ -48.1358369629, -20.0241713231 ],
+					[ -48.1355770857, -20.0246363666 ],
+					[ -48.1354813414, -20.0247184331 ],
+					[ -48.1349588513, -20.0250302858 ],
+					[ -48.1330822638, -20.0257661489 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000017P",
+				"CD_QUADRA" : "001",
+				"CD_FACE" : "002",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "TRES",
+				"TOT_RES" : "34",
+				"TOT_GERAL" : "34"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1356728299, -20.0225108441 ],
+					[ -48.1363277484, -20.0230491346 ],
+					[ -48.1364196351, -20.0231290784 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000017P",
+				"CD_QUADRA" : "001",
+				"CD_FACE" : "003",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "UM",
+				"TOT_RES" : "2",
+				"TOT_GERAL" : "2"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1326984689, -20.0241268701 ],
+					[ -48.1327668022, -20.0241018701 ],
+					[ -48.1333884689, -20.0238602034 ],
+					[ -48.1352590779, -20.0231106135 ],
+					[ -48.1352878012, -20.0230394892 ],
+					[ -48.1353247311, -20.022949216 ],
+					[ -48.1353466155, -20.0228862983 ],
+					[ -48.1353890166, -20.0228315873 ],
+					[ -48.1355606724, -20.0225682906 ],
+					[ -48.1356728299, -20.0225108441 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000017P",
+				"CD_QUADRA" : "002",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "DOIS",
+				"TOT_RES" : "16",
+				"TOT_GERAL" : "16"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1357323281, -20.0224622881 ],
+					[ -48.1357077082, -20.0224404037 ],
+					[ -48.1356953982, -20.0222666962 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000017P",
+				"CD_QUADRA" : "002",
+				"CD_FACE" : "002",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "UM",
+				"TOT_RES" : "1",
+				"TOT_GERAL" : "1"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1364196351, -20.0231290784 ],
+					[ -48.1361159891, -20.0235065844 ],
+					[ -48.1355798212, -20.0245406224 ],
+					[ -48.1353281506, -20.0247321109 ],
+					[ -48.1351558109, -20.0248387973 ],
+					[ -48.1349506447, -20.0249646326 ],
+					[ -48.1332984689, -20.0256268701 ],
+					[ -48.1332318022, -20.0256518701 ],
+					[ -48.1330268022, -20.0257335368 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000017P",
+				"CD_QUADRA" : "002",
+				"CD_FACE" : "003",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "TRES",
+				"TOT_RES" : "15",
+				"TOT_GERAL" : "15"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1364880239, -20.0230825741 ],
+					[ -48.1357323281, -20.0224622881 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000017P",
+				"CD_QUADRA" : "003",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "UM",
+				"TOT_RES" : "4",
+				"TOT_GERAL" : "4"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1399462125, -20.0210819099 ],
+					[ -48.1387418022, -20.0214385368 ],
+					[ -48.1377190215, -20.0217558322 ],
+					[ -48.1370488117, -20.0224889597 ],
+					[ -48.1364880239, -20.0230825741 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000017P",
+				"CD_QUADRA" : "003",
+				"CD_FACE" : "002",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "TRES",
+				"TOT_RES" : "14",
+				"TOT_GERAL" : "14"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1365120086, -20.0231725172 ],
+					[ -48.1365855541, -20.0230840466 ],
+					[ -48.1367505935, -20.0229024391 ],
+					[ -48.1372072336, -20.02243546 ],
+					[ -48.1374088445, -20.0222235101 ],
+					[ -48.1377053437, -20.0218871386 ],
+					[ -48.1377874103, -20.0218050721 ],
+					[ -48.1379113466, -20.0217607692 ],
+					[ -48.1387163347, -20.0215147518 ],
+					[ -48.1388661872, -20.0214656989 ],
+					[ -48.1389960483, -20.0214315771 ],
+					[ -48.1399030103, -20.021166359 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000017P",
+				"CD_QUADRA" : "004",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "TRES",
+				"TOT_RES" : "16",
+				"TOT_GERAL" : "17"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1386276912, -20.0206918935 ],
+					[ -48.138643515, -20.0202166141 ],
+					[ -48.1386121006, -20.0193364685 ],
+					[ -48.1385031745, -20.0180454652 ],
+					[ -48.1384714676, -20.0180037594 ],
+					[ -48.1384290188, -20.017978051 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000017P",
+				"CD_QUADRA" : "005",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "B",
+				"TOT_RES" : "23",
+				"TOT_GERAL" : "23"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1392263638, -20.0208312244 ],
+					[ -48.138748738, -20.020804189 ],
+					[ -48.1384919014, -20.0207636359 ],
+					[ -48.1382395708, -20.0207275887 ],
+					[ -48.1379782284, -20.0207005532 ],
+					[ -48.1377979922, -20.0207050591 ],
+					[ -48.1377213919, -20.0207816595 ],
+					[ -48.1376583092, -20.0208943071 ],
+					[ -48.1376357797, -20.0210475078 ],
+					[ -48.1376267679, -20.0211691672 ],
+					[ -48.137622262, -20.0212232381 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000017P",
+				"CD_QUADRA" : "005",
+				"CD_FACE" : "003",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "B",
+				"TOT_RES" : "1",
+				"TOT_GERAL" : "1"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1385570974, -20.0206693559 ],
+					[ -48.1385651568, -20.0198726709 ],
+					[ -48.1385196249, -20.0190516314 ],
+					[ -48.1384581071, -20.0180691053 ],
+					[ -48.1383988827, -20.0180537109 ],
+					[ -48.1383622849, -20.018001307 ],
+					[ -48.1383979182, -20.0179158587 ],
+					[ -48.1384019394, -20.0177497559 ],
+					[ -48.1383706182, -20.0175137895 ],
+					[ -48.1381985409, -20.0171362427 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000017P",
+				"CD_QUADRA" : "007",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "B",
+				"TOT_RES" : "7",
+				"TOT_GERAL" : "8"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1386447444, -20.0167477411 ],
+					[ -48.1382562289, -20.0170725072 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000017P",
+				"CD_QUADRA" : "007",
+				"CD_FACE" : "003",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "B",
+				"TOT_RES" : "1",
+				"TOT_GERAL" : "1"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1387765968, -20.0169971004 ],
+					[ -48.13878003, -20.0169284369 ],
+					[ -48.1387697305, -20.0168700729 ],
+					[ -48.1387285324, -20.0167670777 ],
+					[ -48.1386976338, -20.0167018473 ],
+					[ -48.1386530025, -20.0166125848 ],
+					[ -48.1386186708, -20.0165473545 ],
+					[ -48.138584339, -20.0164477924 ],
+					[ -48.1385500073, -20.0163722625 ],
+					[ -48.138505376, -20.016303599 ],
+					[ -48.1384538784, -20.0162383687 ],
+					[ -48.1383920812, -20.0161868711 ],
+					[ -48.1383165514, -20.0161388066 ],
+					[ -48.1382032566, -20.0160804427 ],
+					[ -48.1380899618, -20.0160358114 ],
+					[ -48.1379835334, -20.015970581 ],
+					[ -48.1379114367, -20.0159362493 ],
+					[ -48.1378359069, -20.0158984844 ],
+					[ -48.137739778, -20.0158435536 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000017P",
+				"CD_QUADRA" : "007",
+				"CD_FACE" : "005",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "B",
+				"TOT_RES" : "18",
+				"TOT_GERAL" : "18"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1384646177, -20.0178994599 ],
+					[ -48.1384552627, -20.0176320169 ],
+					[ -48.1383961237, -20.0174430082 ],
+					[ -48.1382562289, -20.0170725072 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000017P",
+				"CD_QUADRA" : "007",
+				"CD_FACE" : "007",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "B",
+				"TOT_RES" : "3",
+				"TOT_GERAL" : "3"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1903043814, -20.0477064916 ],
+					[ -48.1896738466, -20.0491684274 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000018P"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1903238247, -20.0476378921 ],
+					[ -48.1904055559, -20.0476060866 ],
+					[ -48.1904133069, -20.0476071654 ],
+					[ -48.1905267645, -20.0476229575 ],
+					[ -48.1916741549, -20.0479887801 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000018P"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1898893518, -20.0457112005 ],
+					[ -48.18988902, -20.0457180366 ],
+					[ -48.1898549423, -20.0464200636 ],
+					[ -48.1902135677, -20.0468427708 ],
+					[ -48.1903064236, -20.0469522189 ],
+					[ -48.1903652208, -20.0470311147 ],
+					[ -48.1904007766, -20.0471211021 ],
+					[ -48.1904148942, -20.0471568319 ],
+					[ -48.1904508052, -20.0472721204 ],
+					[ -48.1904072727, -20.0474587411 ],
+					[ -48.1903238247, -20.0476378921 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000018P"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1913624513, -20.0446269206 ],
+					[ -48.1918179575, -20.045091454 ],
+					[ -48.1918446714, -20.0451118287 ],
+					[ -48.1918585889, -20.0451403129 ],
+					[ -48.1920803286, -20.0456951521 ],
+					[ -48.1921744814, -20.045986803 ],
+					[ -48.1922404016, -20.0463482291 ],
+					[ -48.1922230847, -20.0466665476 ],
+					[ -48.1913496161, -20.0490798068 ],
+					[ -48.1911942561, -20.0495907686 ],
+					[ -48.1910450456, -20.0502465613 ],
+					[ -48.1909871094, -20.0504745946 ],
+					[ -48.1910227519, -20.0520695992 ],
+					[ -48.1906553712, -20.0526812198 ],
+					[ -48.1886636138, -20.0551181332 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000018P",
+				"CD_QUADRA" : "001",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "A",
+				"TOT_RES" : "73",
+				"TOT_GERAL" : "75"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1870979299, -20.0538174245 ],
+					[ -48.1886101009, -20.0550430426 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000018P",
+				"CD_QUADRA" : "002",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "F",
+				"TOT_RES" : "3",
+				"TOT_GERAL" : "3"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1886101009, -20.0550430426 ],
+					[ -48.19061281, -20.0526234189 ],
+					[ -48.1909403516, -20.0520580198 ],
+					[ -48.1909159809, -20.0504388337 ],
+					[ -48.1909514264, -20.0502653374 ],
+					[ -48.1909541376, -20.0502520668 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000018P",
+				"CD_QUADRA" : "002",
+				"CD_FACE" : "002",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "A",
+				"TOT_RES" : "16",
+				"TOT_GERAL" : "16"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1896376787, -20.0492284008 ],
+					[ -48.1909541376, -20.0502520668 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000018P",
+				"CD_QUADRA" : "002",
+				"CD_FACE" : "003",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "D",
+				"TOT_RES" : "3",
+				"TOT_GERAL" : "3"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1896738466, -20.0491684274 ],
+					[ -48.1905003146, -20.049810862 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000018P",
+				"CD_QUADRA" : "004",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "D",
+				"TOT_RES" : "4",
+				"TOT_GERAL" : "4"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1905003146, -20.049810862 ],
+					[ -48.1906763893, -20.0493585917 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000018P",
+				"CD_QUADRA" : "004",
+				"CD_FACE" : "002",
+				"NM_TIP_LOG" : "TRAVESSA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "D",
+				"TOT_RES" : "3",
+				"TOT_GERAL" : "3"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1905659111, -20.049841934 ],
+					[ -48.1907385333, -20.0493896637 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000018P",
+				"CD_QUADRA" : "004",
+				"CD_FACE" : "003",
+				"NM_TIP_LOG" : "TRAVESSA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "D",
+				"TOT_RES" : "1",
+				"TOT_GERAL" : "1"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1905659111, -20.049841934 ],
+					[ -48.1909769501, -20.0501896793 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000018P",
+				"CD_QUADRA" : "004",
+				"CD_FACE" : "004",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "D",
+				"TOT_RES" : "3",
+				"TOT_GERAL" : "3"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1909769501, -20.0501896793 ],
+					[ -48.1911188259, -20.0496280545 ],
+					[ -48.1911502191, -20.049518333 ],
+					[ -48.1913121207, -20.0490006711 ],
+					[ -48.1913233333, -20.048963333 ],
+					[ -48.191455, -20.0486266663 ],
+					[ -48.1916531417, -20.048051465 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000018P",
+				"CD_QUADRA" : "004",
+				"CD_FACE" : "005",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "A",
+				"TOT_RES" : "16",
+				"TOT_GERAL" : "16"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1916531417, -20.048051465 ],
+					[ -48.1905458463, -20.0476995982 ],
+					[ -48.1904515531, -20.0476781437 ],
+					[ -48.1903043814, -20.0477064916 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000018P",
+				"CD_QUADRA" : "004",
+				"CD_FACE" : "006",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "C",
+				"TOT_RES" : "3",
+				"TOT_GERAL" : "3"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1916741549, -20.0479887801 ],
+					[ -48.192155762, -20.0466432436 ],
+					[ -48.1921754382, -20.0463607517 ],
+					[ -48.192114093, -20.0459950435 ],
+					[ -48.1920299847, -20.045734531 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000018P",
+				"CD_QUADRA" : "005",
+				"CD_FACE" : "002",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "A",
+				"TOT_RES" : "1",
+				"TOT_GERAL" : "1"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1920299847, -20.045734531 ],
+					[ -48.1911083707, -20.045994836 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000018P",
+				"CD_QUADRA" : "005",
+				"CD_FACE" : "003",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "B",
+				"TOT_RES" : "1",
+				"TOT_GERAL" : "1"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1910982942, -20.0459552845 ],
+					[ -48.1920116667, -20.0456916663 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000018P",
+				"CD_QUADRA" : "005",
+				"CD_FACE" : "004",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "B",
+				"TOT_RES" : "8",
+				"TOT_GERAL" : "8"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1920116667, -20.0456916663 ],
+					[ -48.1918049454, -20.0451613333 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000018P",
+				"CD_QUADRA" : "005",
+				"CD_FACE" : "005",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "A",
+				"TOT_RES" : "3",
+				"TOT_GERAL" : "3"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1918049454, -20.0451613333 ],
+					[ -48.1898893518, -20.0457112005 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000018P",
+				"CD_QUADRA" : "005",
+				"CD_FACE" : "006",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "G",
+				"TOT_RES" : "8",
+				"TOT_GERAL" : "8"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.1898823269, -20.0456437608 ],
+					[ -48.19176213, -20.0451221322 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000018P",
+				"CD_QUADRA" : "007",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "G",
+				"TOT_RES" : "6",
+				"TOT_GERAL" : "6"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -48.19176213, -20.0451221322 ],
+					[ -48.1913099645, -20.0446516033 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "310070805000018P",
+				"CD_QUADRA" : "007",
+				"CD_FACE" : "002",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "A",
+				"TOT_RES" : "1",
+				"TOT_GERAL" : "1"
+			}
+		}
+	]
+}

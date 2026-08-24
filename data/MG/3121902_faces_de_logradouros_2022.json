@@ -1,0 +1,6184 @@
+{
+	"type" : "FeatureCollection",
+	"name" : "3121902_faces_de_logradouros_2022",
+	"features" : [
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0025468477, -20.9893153813 ],
+					[ -43.0029910066, -20.990160471 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000002P",
+				"CD_QUADRA" : "002",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : "PREFEITO",
+				"NM_LOG" : "ANTONIO ALVES MATIAS",
+				"TOT_RES" : "8",
+				"TOT_GERAL" : "9"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0029910066, -20.990160471 ],
+					[ -43.003680635, -20.9898365744 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000002P",
+				"CD_QUADRA" : "002",
+				"CD_FACE" : "002",
+				"NM_TIP_LOG" : "PRACA",
+				"NM_TIT_LOG" : "PADRE",
+				"NM_LOG" : "NELSON TAFURI",
+				"TOT_RES" : "8",
+				"TOT_GERAL" : "24"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0041492279, -20.9895929989 ],
+					[ -43.0039381757, -20.9892299886 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000002P",
+				"CD_QUADRA" : "002",
+				"CD_FACE" : "003",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "GERALDO FIRMIANO DE ALMEIDA",
+				"TOT_RES" : "5",
+				"TOT_GERAL" : "5"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0040354872, -20.9891976503 ],
+					[ -43.0042473689, -20.9895492918 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000002P",
+				"CD_QUADRA" : "002",
+				"CD_FACE" : "004",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "GERALDO FIRMIANO DE ALMEIDA",
+				"TOT_RES" : "1",
+				"TOT_GERAL" : "2"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0042473689, -20.9895492918 ],
+					[ -43.006080278, -20.9886889418 ],
+					[ -43.0078080503, -20.9882219356 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000002P",
+				"CD_QUADRA" : "002",
+				"CD_FACE" : "005",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "JOAO RODRIGUES DE ANDRADE",
+				"TOT_RES" : "38",
+				"TOT_GERAL" : "46"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0078080503, -20.9882219356 ],
+					[ -43.0078212507, -20.9877056537 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000002P",
+				"CD_QUADRA" : "002",
+				"CD_FACE" : "006",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "ADAO DE OLIVEIRA",
+				"TOT_RES" : "5",
+				"TOT_GERAL" : "6"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0079459218, -20.987707438 ],
+					[ -43.0079376226, -20.988263349 ],
+					[ -43.0077624312, -20.9883792501 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000002P",
+				"CD_QUADRA" : "002",
+				"CD_FACE" : "007",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "ADAO DE OLIVEIRA",
+				"TOT_RES" : "10",
+				"TOT_GERAL" : "10"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0077624312, -20.9883792501 ],
+					[ -43.0083042463, -20.988756647 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000002P",
+				"CD_QUADRA" : "002",
+				"CD_FACE" : "008",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "JOAO RODRIGUES DE ANDRADE",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "5"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0083042463, -20.988756647 ],
+					[ -43.0123449677, -20.9890249874 ],
+					[ -43.0131032881, -20.988846206 ],
+					[ -43.0147167962, -20.9879280068 ],
+					[ -43.0152225332, -20.9875364685 ],
+					[ -43.0155203384, -20.986979469 ],
+					[ -43.0162639998, -20.9865659249 ],
+					[ -43.0169842473, -20.9862166435 ],
+					[ -43.0178347719, -20.9860845047 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000002P",
+				"CD_QUADRA" : "002",
+				"CD_FACE" : "009",
+				"NM_TIP_LOG" : "AVENIDA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "DIAS PAES",
+				"TOT_RES" : "57",
+				"TOT_GERAL" : "80"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.003680635, -20.9898365744 ],
+					[ -43.0041492279, -20.9895929989 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000002P",
+				"CD_QUADRA" : "002",
+				"CD_FACE" : "010",
+				"NM_TIP_LOG" : "PRACA",
+				"NM_TIT_LOG" : "PADRE",
+				"NM_LOG" : "NELSON TAFURI",
+				"TOT_RES" : "3",
+				"TOT_GERAL" : "7"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0076351805, -20.9884116734 ],
+					[ -43.0061503969, -20.9887850901 ],
+					[ -43.0045403267, -20.9895692424 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000002P",
+				"CD_QUADRA" : "003",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "JOAO RODRIGUES DE ANDRADE",
+				"TOT_RES" : "21",
+				"TOT_GERAL" : "24"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0045403267, -20.9895692424 ],
+					[ -43.0049345437, -20.9902496151 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000002P",
+				"CD_QUADRA" : "003",
+				"CD_FACE" : "002",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : "CORONEL",
+				"NM_LOG" : "SEBASTIAO DE FREITAS",
+				"TOT_RES" : "6",
+				"TOT_GERAL" : "11"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0049345437, -20.9902496151 ],
+					[ -43.0060423001, -20.9897161975 ],
+					[ -43.0067245595, -20.9894171475 ],
+					[ -43.0081604254, -20.9889385255 ],
+					[ -43.0082286229, -20.988833132 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000002P",
+				"CD_QUADRA" : "003",
+				"CD_FACE" : "003",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "JOSE VALENTE",
+				"TOT_RES" : "32",
+				"TOT_GERAL" : "44"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0082286229, -20.988833132 ],
+					[ -43.0076351805, -20.9884116734 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000002P",
+				"CD_QUADRA" : "003",
+				"CD_FACE" : "004",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "JOAO RODRIGUES DE ANDRADE",
+				"TOT_RES" : "4",
+				"TOT_GERAL" : "4"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0044153119, -20.9896309595 ],
+					[ -43.0042493211, -20.9897103177 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000002P",
+				"CD_QUADRA" : "004",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "JOAO RODRIGUES DE ANDRADE",
+				"TOT_RES" : "2",
+				"TOT_GERAL" : "3"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0042493211, -20.9897103177 ],
+					[ -43.0044245871, -20.9900306649 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000002P",
+				"CD_QUADRA" : "004",
+				"CD_FACE" : "002",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "MATIAS",
+				"TOT_RES" : "10",
+				"TOT_GERAL" : "10"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0043337511, -20.9900726897 ],
+					[ -43.0041582033, -20.9897460957 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000002P",
+				"CD_QUADRA" : "004",
+				"CD_FACE" : "003",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "MATIAS",
+				"TOT_RES" : "2",
+				"TOT_GERAL" : "2"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0041582033, -20.9897460957 ],
+					[ -43.0038023305, -20.9899222167 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000002P",
+				"CD_QUADRA" : "004",
+				"CD_FACE" : "004",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "JOAO RODRIGUES DE ANDRADE",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "4"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0038023305, -20.9899222167 ],
+					[ -43.0042070863, -20.9906156882 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000002P",
+				"CD_QUADRA" : "004",
+				"CD_FACE" : "005",
+				"NM_TIP_LOG" : "PRACA",
+				"NM_TIT_LOG" : "PADRE",
+				"NM_LOG" : "NELSON TAFURI",
+				"TOT_RES" : "7",
+				"TOT_GERAL" : "10"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0042070863, -20.9906156882 ],
+					[ -43.0048006944, -20.9903136686 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000002P",
+				"CD_QUADRA" : "004",
+				"CD_FACE" : "006",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "JOSE VALENTE",
+				"TOT_RES" : "5",
+				"TOT_GERAL" : "8"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0048006944, -20.9903136686 ],
+					[ -43.0044153119, -20.9896309595 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000002P",
+				"CD_QUADRA" : "004",
+				"CD_FACE" : "007",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : "CORONEL",
+				"NM_LOG" : "SEBASTIAO DE FREITAS",
+				"TOT_RES" : "5",
+				"TOT_GERAL" : "13"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -42.9940099222, -20.987307384 ],
+					[ -42.9940906931, -20.9885223941 ],
+					[ -42.9943066803, -20.9891132726 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000002P",
+				"CD_QUADRA" : "005",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "JOAQUIM ALVES DA CRUZ",
+				"TOT_RES" : "4",
+				"TOT_GERAL" : "7"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -42.9943066803, -20.9891132726 ],
+					[ -42.9949505681, -20.9892329437 ],
+					[ -42.9958146416, -20.9895217651 ],
+					[ -42.9971845692, -20.9903440303 ],
+					[ -42.9974784431, -20.9904672867 ],
+					[ -42.997634183, -20.990499621 ],
+					[ -42.9980693985, -20.9905188079 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000002P",
+				"CD_QUADRA" : "005",
+				"CD_FACE" : "002",
+				"NM_TIP_LOG" : "RODOVIA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "MG 124",
+				"TOT_RES" : "4",
+				"TOT_GERAL" : "6"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -42.9980693985, -20.9905188079 ],
+					[ -43.0019317628, -20.9905823691 ],
+					[ -43.0021500771, -20.9905461029 ],
+					[ -43.0028639405, -20.9901978711 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000002P",
+				"CD_QUADRA" : "005",
+				"CD_FACE" : "003",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : "CORONEL",
+				"NM_LOG" : "JOSE VIRGILINO",
+				"TOT_RES" : "17",
+				"TOT_GERAL" : "29"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0028639405, -20.9901978711 ],
+					[ -43.0024311317, -20.9893467133 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000002P",
+				"CD_QUADRA" : "005",
+				"CD_FACE" : "004",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : "PREFEITO",
+				"NM_LOG" : "ANTONIO ALVES MATIAS",
+				"TOT_RES" : "10",
+				"TOT_GERAL" : "11"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0034609021, -20.990905212 ],
+					[ -43.0040591441, -20.9906363984 ],
+					[ -43.00368755, -20.9900013058 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000002P",
+				"CD_QUADRA" : "006",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "PRACA",
+				"NM_TIT_LOG" : "PADRE",
+				"NM_LOG" : "NELSON TAFURI",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "0"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.00368755, -20.9900013058 ],
+					[ -43.0031288383, -20.9902727094 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000002P",
+				"CD_QUADRA" : "006",
+				"CD_FACE" : "002",
+				"NM_TIP_LOG" : "PRACA",
+				"NM_TIT_LOG" : "PADRE",
+				"NM_LOG" : "NELSON TAFURI",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "0"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0031288383, -20.9902727094 ],
+					[ -43.0034609021, -20.990905212 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000002P",
+				"CD_QUADRA" : "006",
+				"CD_FACE" : "003",
+				"NM_TIP_LOG" : "PRACA",
+				"NM_TIT_LOG" : "PADRE",
+				"NM_LOG" : "NELSON TAFURI",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "0"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -42.9938678871, -20.9872493769 ],
+					[ -42.9938505799, -20.9867661503 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000006P",
+				"CD_QUADRA" : "001",
+				"CD_FACE" : "004",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "JOAQUIM ALVES DA CRUZ",
+				"TOT_RES" : "2",
+				"TOT_GERAL" : "4"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -42.9938505799, -20.9867661503 ],
+					[ -42.9930869869, -20.9865395946 ],
+					[ -42.9924332819, -20.9861756885 ],
+					[ -42.9915598727, -20.9857965074 ],
+					[ -42.9910181638, -20.985652988 ],
+					[ -42.9907869509, -20.9856382641 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000006P",
+				"CD_QUADRA" : "001",
+				"CD_FACE" : "005",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "JOAQUIM ALVES DA CRUZ",
+				"TOT_RES" : "27",
+				"TOT_GERAL" : "29"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -42.9907869509, -20.9856382641 ],
+					[ -42.9884856516, -20.9871401027 ],
+					[ -42.9881979566, -20.9871411294 ],
+					[ -42.9878279837, -20.9870566673 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000006P",
+				"CD_QUADRA" : "001",
+				"CD_FACE" : "006",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "ADJALMA FERREIRA MIGUEL",
+				"TOT_RES" : "19",
+				"TOT_GERAL" : "23"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -42.987834231, -20.9869420876 ],
+					[ -42.9882111476, -20.9870061434 ],
+					[ -42.9884930604, -20.9869961503 ],
+					[ -42.9904975406, -20.9856754445 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000006P",
+				"CD_QUADRA" : "002",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "ADJALMA FERREIRA MIGUEL",
+				"TOT_RES" : "32",
+				"TOT_GERAL" : "33"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -42.9901465342, -20.9854967104 ],
+					[ -42.9904975406, -20.9856754445 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000006P",
+				"CD_QUADRA" : "002",
+				"CD_FACE" : "002",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "JOAO FARIA DE LEMOS",
+				"TOT_RES" : "1",
+				"TOT_GERAL" : "2"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -42.9905235738, -20.9856582918 ],
+					[ -42.9901573383, -20.9854741582 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000006P",
+				"CD_QUADRA" : "002",
+				"CD_FACE" : "003",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "JOAO FARIA DE LEMOS",
+				"TOT_RES" : "2",
+				"TOT_GERAL" : "2"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -42.9905235738, -20.9856582918 ],
+					[ -42.9906780925, -20.985556483 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000006P",
+				"CD_QUADRA" : "002",
+				"CD_FACE" : "004",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "ADJALMA FERREIRA MIGUEL",
+				"TOT_RES" : "4",
+				"TOT_GERAL" : "6"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -42.9906780925, -20.985556483 ],
+					[ -42.9908137435, -20.9849962213 ],
+					[ -42.9909051215, -20.9846816719 ],
+					[ -42.9909396093, -20.9846309545 ],
+					[ -42.991002499, -20.9845984953 ],
+					[ -42.9910763635, -20.9845784787 ],
+					[ -42.9912842072, -20.984543321 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000006P",
+				"CD_QUADRA" : "002",
+				"CD_FACE" : "005",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : "DONA",
+				"NM_LOG" : "LICA",
+				"TOT_RES" : "15",
+				"TOT_GERAL" : "15"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -42.9912842072, -20.984543321 ],
+					[ -42.9912354324, -20.9843502972 ],
+					[ -42.9911188182, -20.9840738276 ],
+					[ -42.990652427, -20.983391414 ],
+					[ -42.9899205608, -20.9830928606 ],
+					[ -42.9894020561, -20.9828272056 ],
+					[ -42.9890670688, -20.9826070218 ],
+					[ -42.9888602196, -20.9824611133 ],
+					[ -42.9887338211, -20.9823531517 ],
+					[ -42.988551939, -20.9821003388 ],
+					[ -42.9884742255, -20.9819555381 ],
+					[ -42.988433916, -20.981890763 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000006P",
+				"CD_QUADRA" : "002",
+				"CD_FACE" : "006",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "JOSE CAMPOMIZZI FILHO",
+				"TOT_RES" : "12",
+				"TOT_GERAL" : "13"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -42.9913042115, -20.9846302721 ],
+					[ -42.9911077544, -20.9846672214 ],
+					[ -42.9910544623, -20.9846925352 ],
+					[ -42.9910224871, -20.9847205135 ],
+					[ -42.9909985057, -20.9847551533 ],
+					[ -42.9909798535, -20.9848151069 ],
+					[ -42.9909654092, -20.9849206948 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000006P",
+				"CD_QUADRA" : "003",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : "DONA",
+				"NM_LOG" : "LICA",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "0"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -42.9913631292, -20.9848724094 ],
+					[ -42.9909654092, -20.9849206948 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000006P",
+				"CD_QUADRA" : "003",
+				"CD_FACE" : "002",
+				"NM_TIP_LOG" : "TRAVESSA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "SEBASTIAO OSCAR",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "0"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -42.9913042115, -20.9846302721 ],
+					[ -42.9913631292, -20.9848724094 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000006P",
+				"CD_QUADRA" : "003",
+				"CD_FACE" : "003",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "JOSE CAMPOMIZZI FILHO",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "1"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -42.9909499004, -20.9850330404 ],
+					[ -42.991384691, -20.9849847882 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000006P",
+				"CD_QUADRA" : "004",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "TRAVESSA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "SEBASTIAO OSCAR",
+				"TOT_RES" : "1",
+				"TOT_GERAL" : "2"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -42.9908572343, -20.985501749 ],
+					[ -42.9909499004, -20.9850330404 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000006P",
+				"CD_QUADRA" : "004",
+				"CD_FACE" : "002",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : "DONA",
+				"NM_LOG" : "LICA",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "0"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -42.9915200386, -20.9856655405 ],
+					[ -42.990980623, -20.985501749 ],
+					[ -42.9908572343, -20.985501749 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000006P",
+				"CD_QUADRA" : "004",
+				"CD_FACE" : "003",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "ANTONIO JOSE DA SILVEIRA",
+				"TOT_RES" : "4",
+				"TOT_GERAL" : "6"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -42.991384691, -20.9849847882 ],
+					[ -42.9915200386, -20.9856655405 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000006P",
+				"CD_QUADRA" : "004",
+				"CD_FACE" : "004",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "JOSE CAMPOMIZZI FILHO",
+				"TOT_RES" : "5",
+				"TOT_GERAL" : "6"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -42.9913961371, -20.9844077521 ],
+					[ -42.9917357852, -20.9843449515 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000006P",
+				"CD_QUADRA" : "005",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "SEM DENOMINACAO 1",
+				"TOT_RES" : "1",
+				"TOT_GERAL" : "1"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -42.9913961371, -20.9844077521 ],
+					[ -42.9916542371, -20.9857222805 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000006P",
+				"CD_QUADRA" : "005",
+				"CD_FACE" : "002",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "JOSE CAMPOMIZZI FILHO",
+				"TOT_RES" : "23",
+				"TOT_GERAL" : "27"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -42.9916542371, -20.9857222805 ],
+					[ -42.9924747297, -20.986067388 ],
+					[ -42.993159492, -20.9864334469 ],
+					[ -42.9935654189, -20.9865677235 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000006P",
+				"CD_QUADRA" : "005",
+				"CD_FACE" : "003",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "ANTONIO JOSE DA SILVEIRA",
+				"TOT_RES" : "9",
+				"TOT_GERAL" : "12"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -42.9935654189, -20.9865677235 ],
+					[ -42.9936930072, -20.9862419443 ],
+					[ -42.9940745449, -20.9859020318 ],
+					[ -42.9941778814, -20.9856583847 ],
+					[ -42.9942383095, -20.9853170215 ],
+					[ -42.9942435951, -20.9851648409 ],
+					[ -42.9943081129, -20.9849928156 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000006P",
+				"CD_QUADRA" : "005",
+				"CD_FACE" : "004",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "SEBASTIAO ALVES",
+				"TOT_RES" : "7",
+				"TOT_GERAL" : "8"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -42.9944010265, -20.9849929087 ],
+					[ -42.9943460246, -20.9851166819 ],
+					[ -42.9943506751, -20.9853585098 ],
+					[ -42.9943065034, -20.9856628039 ],
+					[ -42.9941739882, -20.9859867299 ],
+					[ -42.9937952876, -20.9863363004 ],
+					[ -42.9937003512, -20.9866086745 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000006P",
+				"CD_QUADRA" : "006",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "SEBASTIAO ALVES",
+				"TOT_RES" : "4",
+				"TOT_GERAL" : "4"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -42.9937003512, -20.9866086745 ],
+					[ -42.993987284, -20.9866864317 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000006P",
+				"CD_QUADRA" : "006",
+				"CD_FACE" : "002",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "ANTONIO JOSE DA SILVEIRA",
+				"TOT_RES" : "5",
+				"TOT_GERAL" : "5"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -42.993987284, -20.9866864317 ],
+					[ -42.9939967958, -20.9870092955 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000006P",
+				"CD_QUADRA" : "006",
+				"CD_FACE" : "003",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "JOAQUIM ALVES DA CRUZ",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "0"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -42.990762721, -20.9833507225 ],
+					[ -42.9910434738, -20.9832010878 ],
+					[ -42.9912496499, -20.9831656266 ],
+					[ -42.9917976443, -20.9832264173 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000006P",
+				"CD_QUADRA" : "007",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "JOSE JUVENCIO DE FREITAS",
+				"TOT_RES" : "8",
+				"TOT_GERAL" : "9"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -42.990762721, -20.9833507225 ],
+					[ -42.9909480876, -20.9835991132 ],
+					[ -42.9912812205, -20.9840904842 ],
+					[ -42.9913840144, -20.9843460103 ],
+					[ -42.9913914092, -20.9843836725 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000006P",
+				"CD_QUADRA" : "007",
+				"CD_FACE" : "002",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "JOSE CAMPOMIZZI FILHO",
+				"TOT_RES" : "7",
+				"TOT_GERAL" : "9"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -42.9917298194, -20.9843206289 ],
+					[ -42.9913914092, -20.9843836725 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000006P",
+				"CD_QUADRA" : "007",
+				"CD_FACE" : "003",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "SEM DENOMINACAO 1",
+				"TOT_RES" : "3",
+				"TOT_GERAL" : "3"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -42.9902079179, -20.9830997701 ],
+					[ -42.9909132573, -20.9826337076 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000006P",
+				"CD_QUADRA" : "008",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "MARGARIDA TEIXEIRA ALVES GUIMARAES",
+				"TOT_RES" : "2",
+				"TOT_GERAL" : "2"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -42.9906691013, -20.9832618785 ],
+					[ -42.9902079179, -20.9830997701 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000006P",
+				"CD_QUADRA" : "008",
+				"CD_FACE" : "002",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "JOSE CAMPOMIZZI FILHO",
+				"TOT_RES" : "1",
+				"TOT_GERAL" : "1"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -42.9906691013, -20.9832618785 ],
+					[ -42.9910488994, -20.9830744407 ],
+					[ -42.9912170958, -20.9830541771 ],
+					[ -42.99180307, -20.9831200337 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000006P",
+				"CD_QUADRA" : "008",
+				"CD_FACE" : "003",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "JOSE JUVENCIO DE FREITAS",
+				"TOT_RES" : "2",
+				"TOT_GERAL" : "5"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -42.9897358831, -20.9828920685 ],
+					[ -42.9906691013, -20.9822790939 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000006P",
+				"CD_QUADRA" : "009",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "RITA TEIXEIRA ALVES",
+				"TOT_RES" : "2",
+				"TOT_GERAL" : "2"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -42.9900939785, -20.9830440453 ],
+					[ -42.9897358831, -20.9828920685 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000006P",
+				"CD_QUADRA" : "009",
+				"CD_FACE" : "002",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "JOSE CAMPOMIZZI FILHO",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "0"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -42.9900939785, -20.9830440453 ],
+					[ -42.990848149, -20.9825475872 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000006P",
+				"CD_QUADRA" : "009",
+				"CD_FACE" : "003",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "MARGARIDA TEIXEIRA ALVES GUIMARAES",
+				"TOT_RES" : "3",
+				"TOT_GERAL" : "3"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -42.9896599235, -20.982821146 ],
+					[ -42.9896118526, -20.9828527319 ],
+					[ -42.9895353726, -20.982812669 ],
+					[ -42.9888768274, -20.9824054904 ],
+					[ -42.9886227128, -20.9821350842 ],
+					[ -42.988558884, -20.9820024098 ],
+					[ -42.9884909097, -20.9818448013 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000006P",
+				"CD_QUADRA" : "010",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "JOSE CAMPOMIZZI FILHO",
+				"TOT_RES" : "4",
+				"TOT_GERAL" : "4"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -42.9896599235, -20.982821146 ],
+					[ -42.9906148445, -20.982208171 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000006P",
+				"CD_QUADRA" : "010",
+				"CD_FACE" : "002",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "RITA TEIXEIRA ALVES",
+				"TOT_RES" : "2",
+				"TOT_GERAL" : "5"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.007381334, -20.9937756774 ],
+					[ -43.0050912718, -20.9920712414 ],
+					[ -43.0049591316, -20.9919782471 ],
+					[ -43.0048644826, -20.9918517778 ],
+					[ -43.0041611153, -20.9907423666 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000007P",
+				"CD_QUADRA" : "001",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : "PADRE",
+				"NM_LOG" : "JACINTO",
+				"TOT_RES" : "14",
+				"TOT_GERAL" : "17"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0041611153, -20.9907423666 ],
+					[ -43.0035670882, -20.9910336408 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000007P",
+				"CD_QUADRA" : "001",
+				"CD_FACE" : "002",
+				"NM_TIP_LOG" : "PRACA",
+				"NM_TIT_LOG" : "PADRE",
+				"NM_LOG" : "NELSON TAFURI",
+				"TOT_RES" : "1",
+				"TOT_GERAL" : "3"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0035670882, -20.9910336408 ],
+					[ -43.0035752846, -20.991071891 ],
+					[ -43.003492817, -20.9916128592 ],
+					[ -43.0033735776, -20.9922877131 ],
+					[ -43.0033294129, -20.9925362087 ],
+					[ -43.0033294129, -20.9927271762 ],
+					[ -43.0033766414, -20.9930372417 ],
+					[ -43.0035335141, -20.9934768163 ],
+					[ -43.0037076229, -20.9940307133 ],
+					[ -43.003732577, -20.9941590487 ],
+					[ -43.0037504014, -20.9943016436 ],
+					[ -43.0037571451, -20.9944359247 ],
+					[ -43.0037403889, -20.9946250302 ],
+					[ -43.0036973015, -20.9947925921 ],
+					[ -43.003627883, -20.9949074917 ],
+					[ -43.0031706716, -20.9954122738 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000007P",
+				"CD_QUADRA" : "001",
+				"CD_FACE" : "003",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : "CORONEL",
+				"NM_LOG" : "ANDRADE",
+				"TOT_RES" : "6",
+				"TOT_GERAL" : "7"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.004181358, -20.9956773936 ],
+					[ -43.0038903455, -20.995604049 ],
+					[ -43.0038889279, -20.9956037352 ],
+					[ -43.0034978419, -20.9955290054 ],
+					[ -43.0032354387, -20.9954554344 ],
+					[ -43.0031706752, -20.9954122272 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000007P",
+				"CD_QUADRA" : "001",
+				"CD_FACE" : "004",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "SEM DENOMINACAO",
+				"TOT_RES" : "1",
+				"TOT_GERAL" : "2"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0031388221, -20.9954474371 ],
+					[ -43.0032109924, -20.9954992309 ],
+					[ -43.0032181178, -20.9955025061 ],
+					[ -43.003485362, -20.9955774344 ],
+					[ -43.0034874189, -20.9955779184 ],
+					[ -43.0038788302, -20.9956527103 ],
+					[ -43.0041670773, -20.995725358 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000007P",
+				"CD_QUADRA" : "002",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "SEM DENOMINACAO",
+				"TOT_RES" : "2",
+				"TOT_GERAL" : "2"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0031388221, -20.9954474371 ],
+					[ -43.00310682, -20.9954827688 ],
+					[ -43.0024022732, -20.9960986323 ],
+					[ -43.0023210976, -20.9962637754 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000007P",
+				"CD_QUADRA" : "002",
+				"CD_FACE" : "002",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : "CORONEL",
+				"NM_LOG" : "ANDRADE",
+				"TOT_RES" : "6",
+				"TOT_GERAL" : "11"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0021550312, -20.9962205598 ],
+					[ -43.0022926681, -20.9959879354 ],
+					[ -43.0029351615, -20.9953993918 ],
+					[ -43.0034528777, -20.9948533435 ],
+					[ -43.0034942779, -20.9947863256 ],
+					[ -43.0035286991, -20.9947174875 ],
+					[ -43.0035531322, -20.9946588079 ],
+					[ -43.0035629413, -20.9945852399 ],
+					[ -43.0035727503, -20.9945067675 ],
+					[ -43.0035768903, -20.9944421093 ],
+					[ -43.0035837748, -20.9943457269 ],
+					[ -43.0035776549, -20.9942075912 ],
+					[ -43.0034062297, -20.9935920147 ],
+					[ -43.0032245287, -20.9930305041 ],
+					[ -43.0031861938, -20.9927479924 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000007P",
+				"CD_QUADRA" : "003",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : "CORONEL",
+				"NM_LOG" : "ANDRADE",
+				"TOT_RES" : "10",
+				"TOT_GERAL" : "10"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0031861938, -20.9927479924 ],
+					[ -43.0026101606, -20.9926673759 ],
+					[ -43.002171219, -20.9926228749 ],
+					[ -43.0020412833, -20.9925608161 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000007P",
+				"CD_QUADRA" : "003",
+				"CD_FACE" : "002",
+				"NM_TIP_LOG" : "TRAVESSA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "ALVARO JANUZZI",
+				"TOT_RES" : "5",
+				"TOT_GERAL" : "5"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0020412833, -20.9925608161 ],
+					[ -43.0019192221, -20.9927872491 ],
+					[ -43.0017886721, -20.9930656174 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000007P",
+				"CD_QUADRA" : "003",
+				"CD_FACE" : "003",
+				"NM_TIP_LOG" : "TRAVESSA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "EMIDIO ALVES RIBEIRO",
+				"TOT_RES" : "8",
+				"TOT_GERAL" : "8"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0017886721, -20.9930656174 ],
+					[ -43.0017543767, -20.9932713141 ],
+					[ -43.0017033702, -20.9935292535 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000007P",
+				"CD_QUADRA" : "003",
+				"CD_FACE" : "004",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : "CORONEL",
+				"NM_LOG" : "SATIRO NEIVA",
+				"TOT_RES" : "3",
+				"TOT_GERAL" : "4"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0017033702, -20.9935292535 ],
+					[ -43.0019244158, -20.9935090905 ],
+					[ -43.0019753615, -20.9935121781 ],
+					[ -43.0020232195, -20.9935330195 ],
+					[ -43.0021859309, -20.993664526 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000007P",
+				"CD_QUADRA" : "003",
+				"CD_FACE" : "005",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "JOSE TEIXERA VALENTE",
+				"TOT_RES" : "8",
+				"TOT_GERAL" : "8"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0021859309, -20.993664526 ],
+					[ -43.002094071, -20.9941652525 ],
+					[ -43.0019893563, -20.9946877387 ],
+					[ -43.0019058344, -20.9950646852 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000007P",
+				"CD_QUADRA" : "003",
+				"CD_FACE" : "006",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "JOAO JANUZZI SOBRINHO",
+				"TOT_RES" : "18",
+				"TOT_GERAL" : "21"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0019058344, -20.9950646852 ],
+					[ -43.0014007485, -20.9950017364 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000007P",
+				"CD_QUADRA" : "003",
+				"CD_FACE" : "007",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "MICHEL MELLIM",
+				"TOT_RES" : "2",
+				"TOT_GERAL" : "4"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0011369223, -20.9959944137 ],
+					[ -43.0012134043, -20.9959520385 ],
+					[ -43.001221828, -20.9959444227 ],
+					[ -43.0012637222, -20.9958840457 ],
+					[ -43.0012668014, -20.995877988 ],
+					[ -43.0012877485, -20.995817611 ],
+					[ -43.0012891097, -20.9958104159 ],
+					[ -43.001293923, -20.995690083 ],
+					[ -43.0013202608, -20.9955949075 ],
+					[ -43.0013208474, -20.9955922206 ],
+					[ -43.0013331693, -20.9955158253 ],
+					[ -43.0013787722, -20.9952274181 ],
+					[ -43.0013789579, -20.995225971 ],
+					[ -43.0014007485, -20.9950017364 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000007P",
+				"CD_QUADRA" : "003",
+				"CD_FACE" : "008",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : "CORONEL",
+				"NM_LOG" : "SATIRO NEIVA",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "0"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0034009588, -20.991131618 ],
+					[ -43.0029709418, -20.9903389211 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000007P",
+				"CD_QUADRA" : "004",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "PRACA",
+				"NM_TIT_LOG" : "PADRE",
+				"NM_LOG" : "NELSON TAFURI",
+				"TOT_RES" : "8",
+				"TOT_GERAL" : "12"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0029709418, -20.9903389211 ],
+					[ -43.0025498112, -20.9905599218 ],
+					[ -43.0023233642, -20.9906600352 ],
+					[ -43.002011386, -20.9907352759 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000007P",
+				"CD_QUADRA" : "004",
+				"CD_FACE" : "002",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : "CORONEL",
+				"NM_LOG" : "JOSE VIRGILINO",
+				"TOT_RES" : "6",
+				"TOT_GERAL" : "9"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.002011386, -20.9907352759 ],
+					[ -43.0020818327, -20.9908179657 ],
+					[ -43.0021628705, -20.9909105803 ],
+					[ -43.0022091778, -20.9909858296 ],
+					[ -43.0022496967, -20.9910755501 ],
+					[ -43.0022728504, -20.9911739531 ],
+					[ -43.0022757446, -20.9913041924 ],
+					[ -43.0022728504, -20.9914778448 ],
+					[ -43.0022468025, -20.9917238523 ],
+					[ -43.0021947068, -20.9920219556 ],
+					[ -43.0021121853, -20.9924345627 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000007P",
+				"CD_QUADRA" : "004",
+				"CD_FACE" : "003",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "ANTONINO MATIAS",
+				"TOT_RES" : "21",
+				"TOT_GERAL" : "23"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0021121853, -20.9924345627 ],
+					[ -43.0022665556, -20.9924876194 ],
+					[ -43.0031629591, -20.9925944249 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000007P",
+				"CD_QUADRA" : "004",
+				"CD_FACE" : "004",
+				"NM_TIP_LOG" : "TRAVESSA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "ALVARO JANUZZI",
+				"TOT_RES" : "2",
+				"TOT_GERAL" : "2"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0031629591, -20.9925944249 ],
+					[ -43.0033082628, -20.9917752718 ],
+					[ -43.0033861252, -20.991263019 ],
+					[ -43.0034009588, -20.991131618 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000007P",
+				"CD_QUADRA" : "004",
+				"CD_FACE" : "005",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : "CORONEL",
+				"NM_LOG" : "ANDRADE",
+				"TOT_RES" : "14",
+				"TOT_GERAL" : "14"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0019937948, -20.9940934408 ],
+					[ -43.0015953895, -20.9940432712 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000007P",
+				"CD_QUADRA" : "005",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "JOSE VERISSIMO ALVES",
+				"TOT_RES" : "1",
+				"TOT_GERAL" : "2"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0019937948, -20.9940934408 ],
+					[ -43.0020803751, -20.9936832151 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000007P",
+				"CD_QUADRA" : "005",
+				"CD_FACE" : "002",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "JOAO JANUZZI SOBRINHO",
+				"TOT_RES" : "5",
+				"TOT_GERAL" : "5"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0020803751, -20.9936832151 ],
+					[ -43.0020110754, -20.9936337196 ],
+					[ -43.0019668896, -20.9936049424 ],
+					[ -43.0019061568, -20.9935875902 ],
+					[ -43.0018400015, -20.9935886747 ],
+					[ -43.0016932006, -20.9936072833 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000007P",
+				"CD_QUADRA" : "005",
+				"CD_FACE" : "003",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "JOSE TEIXERA VALENTE",
+				"TOT_RES" : "4",
+				"TOT_GERAL" : "4"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0015953895, -20.9940432712 ],
+					[ -43.0016932006, -20.9936072833 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000007P",
+				"CD_QUADRA" : "005",
+				"CD_FACE" : "004",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : "CORONEL",
+				"NM_LOG" : "SATIRO NEIVA",
+				"TOT_RES" : "1",
+				"TOT_GERAL" : "1"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0018895583, -20.9946128539 ],
+					[ -43.0019778071, -20.9941949401 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000007P",
+				"CD_QUADRA" : "006",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "JOAO JANUZZI SOBRINHO",
+				"TOT_RES" : "4",
+				"TOT_GERAL" : "4"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0019778071, -20.9941949401 ],
+					[ -43.0015744414, -20.9941413122 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000007P",
+				"CD_QUADRA" : "006",
+				"CD_FACE" : "002",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "JOSE VERISSIMO ALVES",
+				"TOT_RES" : "2",
+				"TOT_GERAL" : "2"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0015744414, -20.9941413122 ],
+					[ -43.0014967943, -20.9945626318 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000007P",
+				"CD_QUADRA" : "006",
+				"CD_FACE" : "003",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : "CORONEL",
+				"NM_LOG" : "SATIRO NEIVA",
+				"TOT_RES" : "7",
+				"TOT_GERAL" : "7"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0014967943, -20.9945626318 ],
+					[ -43.0018895583, -20.9946128539 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000007P",
+				"CD_QUADRA" : "006",
+				"CD_FACE" : "004",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "LUIZ BRAHIM",
+				"TOT_RES" : "4",
+				"TOT_GERAL" : "4"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -42.9988830888, -20.9916907202 ],
+					[ -42.9991045259, -20.9913209202 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000007P",
+				"CD_QUADRA" : "007",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "DAS VIOLETAS",
+				"TOT_RES" : "4",
+				"TOT_GERAL" : "4"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0010142897, -20.9917480592 ],
+					[ -42.9998992034, -20.9917214391 ],
+					[ -42.9988830888, -20.9916907202 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000007P",
+				"CD_QUADRA" : "007",
+				"CD_FACE" : "002",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "DAS ORQUIDEAS",
+				"TOT_RES" : "7",
+				"TOT_GERAL" : "8"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0010343194, -20.9913240974 ],
+					[ -43.0010142897, -20.9917480592 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000007P",
+				"CD_QUADRA" : "007",
+				"CD_FACE" : "003",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "DOS LIRIOS",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "0"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0010343194, -20.9913240974 ],
+					[ -42.9991045259, -20.9913209202 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000007P",
+				"CD_QUADRA" : "007",
+				"CD_FACE" : "004",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "DAS ROSAS",
+				"TOT_RES" : "19",
+				"TOT_GERAL" : "19"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -42.9985704716, -20.99230251 ],
+					[ -42.9988229358, -20.9918346097 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000007P",
+				"CD_QUADRA" : "008",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "DAS VIOLETAS",
+				"TOT_RES" : "6",
+				"TOT_GERAL" : "6"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0009678907, -20.9923423012 ],
+					[ -42.9985704716, -20.99230251 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000007P",
+				"CD_QUADRA" : "008",
+				"CD_FACE" : "002",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "GIRASSOL",
+				"TOT_RES" : "13",
+				"TOT_GERAL" : "13"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.000998765, -20.9918904135 ],
+					[ -43.0009678907, -20.9923423012 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000007P",
+				"CD_QUADRA" : "008",
+				"CD_FACE" : "003",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "DOS LIRIOS",
+				"TOT_RES" : "4",
+				"TOT_GERAL" : "4"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.000998765, -20.9918904135 ],
+					[ -42.9988229358, -20.9918346097 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000007P",
+				"CD_QUADRA" : "008",
+				"CD_FACE" : "004",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "DAS ORQUIDEAS",
+				"TOT_RES" : "15",
+				"TOT_GERAL" : "17"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -42.9981614019, -20.9924426884 ],
+					[ -42.9972353043, -20.9924320436 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000007P",
+				"CD_QUADRA" : "009",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "GIRASSOL",
+				"TOT_RES" : "3",
+				"TOT_GERAL" : "3"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -42.9973631962, -20.9929529049 ],
+					[ -42.9972353043, -20.9924320436 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000007P",
+				"CD_QUADRA" : "009",
+				"CD_FACE" : "002",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "DO JASMIM",
+				"TOT_RES" : "1",
+				"TOT_GERAL" : "1"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -42.9981614019, -20.9924426884 ],
+					[ -42.9977878377, -20.9930892107 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000007P",
+				"CD_QUADRA" : "009",
+				"CD_FACE" : "004",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "DAS VIOLETAS",
+				"TOT_RES" : "2",
+				"TOT_GERAL" : "2"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -42.9977878377, -20.9930892107 ],
+					[ -42.9976266587, -20.9930806806 ],
+					[ -42.9973631962, -20.9929529049 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000007P",
+				"CD_QUADRA" : "009",
+				"CD_FACE" : "005",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "DO JASMIM",
+				"TOT_RES" : "1",
+				"TOT_GERAL" : "1"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -42.9985282225, -20.9918339624 ],
+					[ -42.998241145, -20.9922967851 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000007P",
+				"CD_QUADRA" : "010",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "DAS VIOLETAS",
+				"TOT_RES" : "5",
+				"TOT_GERAL" : "5"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -42.9985282225, -20.9918339624 ],
+					[ -42.9978013605, -20.9918836534 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000007P",
+				"CD_QUADRA" : "010",
+				"CD_FACE" : "002",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "DAS ORQUIDEAS",
+				"TOT_RES" : "1",
+				"TOT_GERAL" : "1"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -42.9978013605, -20.9918836534 ],
+					[ -42.9973349532, -20.9922819699 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000007P",
+				"CD_QUADRA" : "010",
+				"CD_FACE" : "003",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "MAGNOLIAS",
+				"TOT_RES" : "2",
+				"TOT_GERAL" : "2"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -42.9973349532, -20.9922819699 ],
+					[ -42.998241145, -20.9922967851 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000007P",
+				"CD_QUADRA" : "010",
+				"CD_FACE" : "004",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "GIRASSOL",
+				"TOT_RES" : "5",
+				"TOT_GERAL" : "5"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -42.9979078606, -20.9917275921 ],
+					[ -42.998616968, -20.9916792118 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000007P",
+				"CD_QUADRA" : "011",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "DAS ORQUIDEAS",
+				"TOT_RES" : "4",
+				"TOT_GERAL" : "5"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -42.998616968, -20.9916792118 ],
+					[ -42.9992330619, -20.9906725753 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000007P",
+				"CD_QUADRA" : "011",
+				"CD_FACE" : "002",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "DAS VIOLETAS",
+				"TOT_RES" : "4",
+				"TOT_GERAL" : "5"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -42.9992330619, -20.9906725753 ],
+					[ -42.9981732826, -20.9906662102 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000007P",
+				"CD_QUADRA" : "011",
+				"CD_FACE" : "003",
+				"NM_TIP_LOG" : "AVENIDA",
+				"NM_TIT_LOG" : "DOUTOR",
+				"NM_LOG" : "TANUS FERES ANDRADE",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "2"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -42.9981732826, -20.9906662102 ],
+					[ -42.9981790228, -20.9909003136 ],
+					[ -42.9981614549, -20.9912111745 ],
+					[ -42.9981348629, -20.9913973182 ],
+					[ -42.998078355, -20.991543574 ],
+					[ -42.997994434, -20.9916606437 ],
+					[ -42.9979078606, -20.9917275921 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000007P",
+				"CD_QUADRA" : "011",
+				"CD_FACE" : "004",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "MAGNOLIAS",
+				"TOT_RES" : "5",
+				"TOT_GERAL" : "6"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -42.9980039332, -20.9906471954 ],
+					[ -42.9975396962, -20.9906167163 ],
+					[ -42.9972616341, -20.9905370702 ],
+					[ -42.9970090434, -20.9903829936 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000007P",
+				"CD_QUADRA" : "012",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "RODOVIA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "MG 124",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "0"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -42.9971264189, -20.9922461033 ],
+					[ -42.9970990371, -20.992210009 ],
+					[ -42.9970346975, -20.9919948041 ],
+					[ -42.9969647601, -20.9914691457 ],
+					[ -42.9969263128, -20.9910286977 ],
+					[ -42.9969262221, -20.9910278811 ],
+					[ -42.9968993996, -20.9908289471 ],
+					[ -42.9969351655, -20.9906009393 ],
+					[ -42.9969550699, -20.9905014173 ],
+					[ -42.997009011, -20.9903830036 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000007P",
+				"CD_QUADRA" : "012",
+				"CD_FACE" : "002",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "DO JASMIM",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "1"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -42.9971264189, -20.9922461033 ],
+					[ -42.9971566414, -20.9922049671 ],
+					[ -42.9976535753, -20.991821316 ],
+					[ -42.9979118601, -20.9914905302 ],
+					[ -42.9979922909, -20.9911778697 ],
+					[ -42.9980039332, -20.9906471954 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000007P",
+				"CD_QUADRA" : "012",
+				"CD_FACE" : "003",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "MAGNOLIAS",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "2"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0013514189, -20.9949961112 ],
+					[ -43.001487624, -20.9940781258 ],
+					[ -43.001614422, -20.9935060768 ],
+					[ -43.001704803, -20.993057318 ],
+					[ -43.0017243253, -20.9929446512 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000007P",
+				"CD_QUADRA" : "013",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : "CORONEL",
+				"NM_LOG" : "SATIRO NEIVA",
+				"TOT_RES" : "21",
+				"TOT_GERAL" : "26"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0017243253, -20.9929446512 ],
+					[ -43.0017318573, -20.9929279732 ],
+					[ -43.0017725489, -20.9927190897 ],
+					[ -43.0018523419, -20.9924257121 ],
+					[ -43.0018828683, -20.9923230247 ],
+					[ -43.0019316982, -20.992148503 ],
+					[ -43.0019796239, -20.991832917 ],
+					[ -43.0019877622, -20.991629459 ],
+					[ -43.001986858, -20.9913871179 ],
+					[ -43.0019859537, -20.9911954152 ],
+					[ -43.0019723898, -20.9909720635 ],
+					[ -43.0019659781, -20.9908076396 ],
+					[ -43.0019495367, -20.9907778884 ],
+					[ -43.0019369244, -20.9907283336 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000007P",
+				"CD_QUADRA" : "013",
+				"CD_FACE" : "002",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VICENTE DUARTE VALENTE",
+				"TOT_RES" : "32",
+				"TOT_GERAL" : "35"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0019369244, -20.9907283336 ],
+					[ -42.9994424651, -20.9906896071 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000007P",
+				"CD_QUADRA" : "013",
+				"CD_FACE" : "003",
+				"NM_TIP_LOG" : "AVENIDA",
+				"NM_TIT_LOG" : "DOUTOR",
+				"NM_LOG" : "TANUS FERES ANDRADE",
+				"TOT_RES" : "14",
+				"TOT_GERAL" : "19"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -42.9994424651, -20.9906896071 ],
+					[ -42.9991713963, -20.991176753 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000007P",
+				"CD_QUADRA" : "013",
+				"CD_FACE" : "004",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "DAS VIOLETAS",
+				"TOT_RES" : "3",
+				"TOT_GERAL" : "3"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -42.9991713963, -20.991176753 ],
+					[ -43.0014360832, -20.991189518 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000007P",
+				"CD_QUADRA" : "013",
+				"CD_FACE" : "005",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "DAS ROSAS",
+				"TOT_RES" : "17",
+				"TOT_GERAL" : "21"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0011717881, -20.9913510867 ],
+					[ -43.0011669744, -20.9923687799 ],
+					[ -43.0011543478, -20.9924277039 ],
+					[ -43.001120677, -20.9924782101 ],
+					[ -43.0010972746, -20.992508299 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000007P",
+				"CD_QUADRA" : "013",
+				"CD_FACE" : "006",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "DOS LIRIOS",
+				"TOT_RES" : "5",
+				"TOT_GERAL" : "5"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0010972746, -20.992508299 ],
+					[ -42.9983849542, -20.9924645799 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000007P",
+				"CD_QUADRA" : "013",
+				"CD_FACE" : "007",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "GIRASSOL",
+				"TOT_RES" : "3",
+				"TOT_GERAL" : "5"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -42.9983849542, -20.9924645799 ],
+					[ -42.9978707528, -20.9932541417 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000007P",
+				"CD_QUADRA" : "013",
+				"CD_FACE" : "008",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "DAS VIOLETAS",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "2"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0014275654, -20.9913470342 ],
+					[ -43.0011717881, -20.9913510867 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000007P",
+				"CD_QUADRA" : "013",
+				"CD_FACE" : "009",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "DAS ROSAS",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "0"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0013514189, -20.9949961112 ],
+					[ -43.0013292718, -20.99522033 ],
+					[ -43.001283801, -20.9955079018 ],
+					[ -43.0012717046, -20.9955828994 ],
+					[ -43.0012449639, -20.9956795307 ],
+					[ -43.0012440783, -20.9956851992 ],
+					[ -43.0012392975, -20.9958047192 ],
+					[ -43.0012206877, -20.9958583593 ],
+					[ -43.0011840724, -20.9959111284 ],
+					[ -43.0011141544, -20.9959498668 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000007P",
+				"CD_QUADRA" : "013",
+				"CD_FACE" : "010",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : "CORONEL",
+				"NM_LOG" : "SATIRO NEIVA",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "0"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -42.9978707528, -20.9932541417 ],
+					[ -42.9976291067, -20.9932565825 ],
+					[ -42.997529029, -20.9932206572 ],
+					[ -42.9972046995, -20.993042251 ],
+					[ -42.9970758707, -20.9924096957 ],
+					[ -42.9970813277, -20.9923305695 ],
+					[ -42.9971022656, -20.9922789786 ],
+					[ -42.9971047119, -20.992275649 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000007P",
+				"CD_QUADRA" : "014",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "DO JASMIM",
+				"TOT_RES" : "5",
+				"TOT_GERAL" : "8"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -42.9969787872, -20.9903649225 ],
+					[ -42.9969223808, -20.9904887481 ],
+					[ -42.9969211461, -20.9904925706 ],
+					[ -42.9969007734, -20.990594434 ],
+					[ -42.996900645, -20.9905951541 ],
+					[ -42.9968644269, -20.9908260444 ],
+					[ -42.9968643724, -20.9908310947 ],
+					[ -42.9968914811, -20.9910321506 ],
+					[ -42.9969299271, -20.9914725834 ],
+					[ -42.9969300136, -20.9914733695 ],
+					[ -42.9970001862, -20.9920007955 ],
+					[ -42.9970007666, -20.9920035002 ],
+					[ -42.9970664119, -20.9922230724 ],
+					[ -42.9970692365, -20.9922286364 ],
+					[ -42.9971047119, -20.992275649 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000007P",
+				"CD_QUADRA" : "014",
+				"CD_FACE" : "002",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "DO JASMIM",
+				"TOT_RES" : "4",
+				"TOT_GERAL" : "7"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -42.9969786414, -20.9903644488 ],
+					[ -42.9957299899, -20.9896027896 ],
+					[ -42.99497655, -20.9893639705 ],
+					[ -42.9942288794, -20.9892723723 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000007P",
+				"CD_QUADRA" : "014",
+				"CD_FACE" : "003",
+				"NM_TIP_LOG" : "RODOVIA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "MG 124",
+				"TOT_RES" : "1",
+				"TOT_GERAL" : "2"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0018226369, -20.9949818148 ],
+					[ -43.0018748252, -20.9947183052 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000007P",
+				"CD_QUADRA" : "015",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "JOAO JANUZZI SOBRINHO",
+				"TOT_RES" : "3",
+				"TOT_GERAL" : "3"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0018748252, -20.9947183052 ],
+					[ -43.0014879603, -20.9946672941 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000007P",
+				"CD_QUADRA" : "015",
+				"CD_FACE" : "002",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "LUIZ BRAHIM",
+				"TOT_RES" : "2",
+				"TOT_GERAL" : "2"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0014879603, -20.9946672941 ],
+					[ -43.0014407286, -20.9949254838 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000007P",
+				"CD_QUADRA" : "015",
+				"CD_FACE" : "003",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : "CORONEL",
+				"NM_LOG" : "SATIRO NEIVA",
+				"TOT_RES" : "1",
+				"TOT_GERAL" : "1"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0018226369, -20.9949818148 ],
+					[ -43.0014407286, -20.9949254838 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000007P",
+				"CD_QUADRA" : "015",
+				"CD_FACE" : "004",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "MICHEL MELLIM",
+				"TOT_RES" : "1",
+				"TOT_GERAL" : "1"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0020110575, -20.9908511992 ],
+					[ -43.0020229579, -20.9909464027 ],
+					[ -43.0020492011, -20.9911529253 ],
+					[ -43.0020560471, -20.9912122578 ],
+					[ -43.0020549061, -20.9915180482 ],
+					[ -43.0020514831, -20.9917097377 ],
+					[ -43.002040073, -20.9918398127 ],
+					[ -43.0019932917, -20.9921444621 ],
+					[ -43.0019304569, -20.9924059569 ],
+					[ -43.0018609346, -20.9926259679 ],
+					[ -43.0018244223, -20.9927434918 ],
+					[ -43.0017829603, -20.9929407925 ],
+					[ -43.0018483719, -20.992756101 ],
+					[ -43.0018945447, -20.9926445166 ],
+					[ -43.0019984336, -20.9924444343 ],
+					[ -43.0020112594, -20.9923982614 ],
+					[ -43.0020765853, -20.9921650003 ],
+					[ -43.0021359178, -20.9918580689 ],
+					[ -43.002159879, -20.9917302759 ],
+					[ -43.0021838401, -20.9915351633 ],
+					[ -43.0021758531, -20.9912179628 ],
+					[ -43.002162161, -20.9911449383 ],
+					[ -43.0021176616, -20.9910365424 ],
+					[ -43.0020765853, -20.9909486847 ],
+					[ -43.0020110575, -20.9908511992 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000007P",
+				"CD_QUADRA" : "016",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "VICENTE DUARTE VALENTE",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "0"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -42.9834063435, -21.0102224352 ],
+					[ -42.9860338396, -21.012023707 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000014P",
+				"CD_QUADRA" : "001",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "A",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "0"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -42.9860338396, -21.012023707 ],
+					[ -42.985125506, -21.0135683873 ],
+					[ -42.9849099692, -21.0138916925 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000014P",
+				"CD_QUADRA" : "001",
+				"CD_FACE" : "002",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "D",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "0"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -42.9849099692, -21.0138916925 ],
+					[ -42.9856526232, -21.0143190421 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000014P",
+				"CD_QUADRA" : "001",
+				"CD_FACE" : "003",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "E",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "1"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -42.985618504, -21.0144009282 ],
+					[ -42.9848329918, -21.0139686699 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000014P",
+				"CD_QUADRA" : "001",
+				"CD_FACE" : "004",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "E",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "1"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -42.9848329918, -21.0139686699 ],
+					[ -42.9845045548, -21.0143484252 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000014P",
+				"CD_QUADRA" : "001",
+				"CD_FACE" : "005",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "D",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "0"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -42.9843865227, -21.0142868433 ],
+					[ -42.9847714098, -21.0138968243 ],
+					[ -42.9850536604, -21.0135068054 ],
+					[ -42.9858952802, -21.0120391025 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000014P",
+				"CD_QUADRA" : "002",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "D",
+				"TOT_RES" : "3",
+				"TOT_GERAL" : "3"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -42.9858952802, -21.0120391025 ],
+					[ -42.9857721164, -21.011962125 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000014P",
+				"CD_QUADRA" : "002",
+				"CD_FACE" : "002",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "A",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "0"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -42.9857721164, -21.011962125 ],
+					[ -42.9838682081, -21.0127832176 ],
+					[ -42.9824774826, -21.0131219182 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000014P",
+				"CD_QUADRA" : "002",
+				"CD_FACE" : "003",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "C",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "0"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -42.9824774826, -21.0131219182 ],
+					[ -42.9829175369, -21.0143266149 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000014P",
+				"CD_QUADRA" : "002",
+				"CD_FACE" : "004",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "B",
+				"TOT_RES" : "1",
+				"TOT_GERAL" : "1"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -42.9829175369, -21.0143266149 ],
+					[ -42.9822401355, -21.0142239784 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000014P",
+				"CD_QUADRA" : "002",
+				"CD_FACE" : "005",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "G",
+				"TOT_RES" : "1",
+				"TOT_GERAL" : "1"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -42.9822401355, -21.0142239784 ],
+					[ -42.9821580263, -21.0144754379 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000014P",
+				"CD_QUADRA" : "002",
+				"CD_FACE" : "006",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "H",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "0"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -42.9823479039, -21.0135671043 ],
+					[ -42.9820399942, -21.0144600425 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000014P",
+				"CD_QUADRA" : "003",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "H",
+				"TOT_RES" : "1",
+				"TOT_GERAL" : "1"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -42.9824710678, -21.0136184226 ],
+					[ -42.9822760583, -21.0141470009 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000014P",
+				"CD_QUADRA" : "004",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "H",
+				"TOT_RES" : "1",
+				"TOT_GERAL" : "2"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -42.9822760583, -21.0141470009 ],
+					[ -42.9827440731, -21.0142023529 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000014P",
+				"CD_QUADRA" : "004",
+				"CD_FACE" : "002",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "G",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "0"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -42.9827440731, -21.0142023529 ],
+					[ -42.9823427721, -21.0130487897 ],
+					[ -42.9823479039, -21.0129050985 ],
+					[ -42.9823735631, -21.0128537802 ],
+					[ -42.9832767648, -21.0118171509 ],
+					[ -42.9846533778, -21.0112231418 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000014P",
+				"CD_QUADRA" : "004",
+				"CD_FACE" : "003",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "B",
+				"TOT_RES" : "1",
+				"TOT_GERAL" : "1"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -42.9833293661, -21.0103096763 ],
+					[ -42.9846533778, -21.0112231418 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000014P",
+				"CD_QUADRA" : "004",
+				"CD_FACE" : "004",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "A",
+				"TOT_RES" : "2",
+				"TOT_GERAL" : "2"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -42.9847611462, -21.0112898555 ],
+					[ -42.9833537423, -21.011904392 ],
+					[ -42.9824454087, -21.0128999667 ],
+					[ -42.9824608041, -21.0130231305 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000014P",
+				"CD_QUADRA" : "005",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "B",
+				"TOT_RES" : "7",
+				"TOT_GERAL" : "8"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -42.9856746116, -21.0118954113 ],
+					[ -42.9838720569, -21.0126433752 ],
+					[ -42.9831382055, -21.0128537802 ],
+					[ -42.9824608041, -21.0130231305 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000014P",
+				"CD_QUADRA" : "005",
+				"CD_FACE" : "002",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "C",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "0"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -42.9847611462, -21.0112898555 ],
+					[ -42.9856746116, -21.0118954113 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000014P",
+				"CD_QUADRA" : "005",
+				"CD_FACE" : "003",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "A",
+				"TOT_RES" : "1",
+				"TOT_GERAL" : "1"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0100287985, -20.9897495645 ],
+					[ -43.0100946615, -20.9890949477 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000016P",
+				"CD_QUADRA" : "004",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "DAS INDUSTRIAS",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "0"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0100946615, -20.9890949477 ],
+					[ -43.0084189942, -20.9889359351 ],
+					[ -43.0083001313, -20.9889721667 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000016P",
+				"CD_QUADRA" : "004",
+				"CD_FACE" : "002",
+				"NM_TIP_LOG" : "AVENIDA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "DIAS PAES",
+				"TOT_RES" : "13",
+				"TOT_GERAL" : "18"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0083001313, -20.9889721667 ],
+					[ -43.0080481351, -20.9890596918 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000016P",
+				"CD_QUADRA" : "004",
+				"CD_FACE" : "003",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "JOSE VALENTE",
+				"TOT_RES" : "1",
+				"TOT_GERAL" : "3"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0080481351, -20.9890596918 ],
+					[ -43.0082180157, -20.9896497564 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000016P",
+				"CD_QUADRA" : "004",
+				"CD_FACE" : "004",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "HERMANO ALVES CRUZ",
+				"TOT_RES" : "8",
+				"TOT_GERAL" : "9"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0082180157, -20.9896497564 ],
+					[ -43.0100287985, -20.9897495645 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000016P",
+				"CD_QUADRA" : "004",
+				"CD_FACE" : "005",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "SEBASTIAO RODRIGUES DE OLIVEIRA",
+				"TOT_RES" : "20",
+				"TOT_GERAL" : "22"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0081430803, -20.9896622854 ],
+					[ -43.0079832812, -20.9890880041 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000016P",
+				"CD_QUADRA" : "005",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "HERMANO ALVES CRUZ",
+				"TOT_RES" : "6",
+				"TOT_GERAL" : "6"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0079832812, -20.9890880041 ],
+					[ -43.0071185541, -20.9893800396 ],
+					[ -43.0068204348, -20.9894641113 ],
+					[ -43.0061363488, -20.9898007333 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000016P",
+				"CD_QUADRA" : "005",
+				"CD_FACE" : "002",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "JOSE VALENTE",
+				"TOT_RES" : "35",
+				"TOT_GERAL" : "46"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0061363488, -20.9898007333 ],
+					[ -43.0061834583, -20.9899509885 ],
+					[ -43.0062027812, -20.990028056 ],
+					[ -43.0062151282, -20.9901287097 ],
+					[ -43.0062369665, -20.990262503 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000016P",
+				"CD_QUADRA" : "005",
+				"CD_FACE" : "003",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "ANTONIO MATIAS DIAS",
+				"TOT_RES" : "1",
+				"TOT_GERAL" : "2"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0062369665, -20.990262503 ],
+					[ -43.0064203851, -20.9903001273 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000016P",
+				"CD_QUADRA" : "005",
+				"CD_FACE" : "004",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "LEVINDO DIAS PAES",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "0"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0064203851, -20.9903001273 ],
+					[ -43.0065975549, -20.9901788495 ],
+					[ -43.0081430803, -20.9896622854 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000016P",
+				"CD_QUADRA" : "005",
+				"CD_FACE" : "005",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "SEBASTIAO RODRIGUES DE OLIVEIRA",
+				"TOT_RES" : "9",
+				"TOT_GERAL" : "10"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0089542611, -20.9897497246 ],
+					[ -43.0084096473, -20.9897206162 ],
+					[ -43.0081705298, -20.9897481783 ],
+					[ -43.0066244283, -20.9902693557 ],
+					[ -43.0065601473, -20.9903303616 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000016P",
+				"CD_QUADRA" : "006",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "SEBASTIAO RODRIGUES DE OLIVEIRA",
+				"TOT_RES" : "20",
+				"TOT_GERAL" : "27"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0072729003, -20.9904410771 ],
+					[ -43.0082770118, -20.9901197138 ],
+					[ -43.0089360124, -20.9901212057 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000016P",
+				"CD_QUADRA" : "006",
+				"CD_FACE" : "002",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "JOAQUIM ALEXANDRE DE SOUZA",
+				"TOT_RES" : "10",
+				"TOT_GERAL" : "12"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0089360124, -20.9901212057 ],
+					[ -43.0089542611, -20.9897497246 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000016P",
+				"CD_QUADRA" : "006",
+				"CD_FACE" : "003",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "SEBASTIAO ALCANTARA LUCAS",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "1"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0072729003, -20.9904410771 ],
+					[ -43.0065601473, -20.9903303616 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000016P",
+				"CD_QUADRA" : "006",
+				"CD_FACE" : "004",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "LEVINDO DIAS PAES",
+				"TOT_RES" : "16",
+				"TOT_GERAL" : "16"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0085705852, -20.9905571581 ],
+					[ -43.0085752953, -20.9901997248 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000016P",
+				"CD_QUADRA" : "007",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "MANOEL JULIAO TEIXEIRA",
+				"TOT_RES" : "3",
+				"TOT_GERAL" : "4"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0085752953, -20.9901997248 ],
+					[ -43.0083115911, -20.9901970802 ],
+					[ -43.0082747532, -20.9901986349 ],
+					[ -43.0073747054, -20.9904926082 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000016P",
+				"CD_QUADRA" : "007",
+				"CD_FACE" : "002",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "JOAQUIM ALEXANDRE DE SOUZA",
+				"TOT_RES" : "15",
+				"TOT_GERAL" : "16"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0073747054, -20.9904926082 ],
+					[ -43.0073495181, -20.9906350749 ],
+					[ -43.0073095302, -20.9908762467 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000016P",
+				"CD_QUADRA" : "007",
+				"CD_FACE" : "003",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "PROJETADA 7",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "0"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0085705852, -20.9905571581 ],
+					[ -43.0084740856, -20.9905623576 ],
+					[ -43.0074197093, -20.9908442199 ],
+					[ -43.0073095302, -20.9908762467 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000016P",
+				"CD_QUADRA" : "007",
+				"CD_FACE" : "004",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "JOSE RODRIGUES DE OLIVEIRA",
+				"TOT_RES" : "4",
+				"TOT_GERAL" : "4"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0072214573, -20.9909298123 ],
+					[ -43.0072687057, -20.9905289473 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000016P",
+				"CD_QUADRA" : "008",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "PROJETADA 7",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "0"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0072687057, -20.9905289473 ],
+					[ -43.006160969, -20.9903370405 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000016P",
+				"CD_QUADRA" : "008",
+				"CD_FACE" : "002",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "LEVINDO DIAS PAES",
+				"TOT_RES" : "3",
+				"TOT_GERAL" : "3"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.006160969, -20.9903370405 ],
+					[ -43.0061610491, -20.99033851 ],
+					[ -43.0061252439, -20.9907024654 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000016P",
+				"CD_QUADRA" : "008",
+				"CD_FACE" : "003",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "ANTONIO MATIAS DIAS",
+				"TOT_RES" : "2",
+				"TOT_GERAL" : "2"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0061252439, -20.9907024654 ],
+					[ -43.0072214573, -20.9909298123 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000016P",
+				"CD_QUADRA" : "008",
+				"CD_FACE" : "004",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "JOSE RODRIGUES DE OLIVEIRA",
+				"TOT_RES" : "5",
+				"TOT_GERAL" : "6"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0086565248, -20.9915004188 ],
+					[ -43.0080202485, -20.9916043587 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000016P",
+				"CD_QUADRA" : "009",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : "NOSSA SENHORA",
+				"NM_LOG" : "APARECIDA",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "0"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0080202485, -20.9916043587 ],
+					[ -43.0079684711, -20.9915635895 ],
+					[ -43.0077386431, -20.9914057351 ],
+					[ -43.0074305002, -20.9912770393 ],
+					[ -43.0070086436, -20.9911739258 ],
+					[ -43.0061835897, -20.9910104725 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000016P",
+				"CD_QUADRA" : "009",
+				"CD_FACE" : "002",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "ANA CATARINA DE SOUZA BATALHA",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "0"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0061153562, -20.9907865968 ],
+					[ -43.0061835897, -20.9910104725 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000016P",
+				"CD_QUADRA" : "009",
+				"CD_FACE" : "003",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "ANTONIO MATIAS DIAS",
+				"TOT_RES" : "1",
+				"TOT_GERAL" : "1"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0073595415, -20.9910216001 ],
+					[ -43.0082257967, -20.9911852195 ],
+					[ -43.0086565248, -20.9915004188 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000016P",
+				"CD_QUADRA" : "009",
+				"CD_FACE" : "004",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "PROJETADA 8",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "0"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0073595415, -20.9910216001 ],
+					[ -43.0061153562, -20.9907865968 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000016P",
+				"CD_QUADRA" : "009",
+				"CD_FACE" : "013",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "JOSE RODRIGUES DE OLIVEIRA",
+				"TOT_RES" : "1",
+				"TOT_GERAL" : "2"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0100164883, -20.9901868143 ],
+					[ -43.0100285082, -20.9898016692 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000016P",
+				"CD_QUADRA" : "010",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "DAS INDUSTRIAS",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "0"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0100285082, -20.9898016692 ],
+					[ -43.0090475511, -20.9897322255 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000016P",
+				"CD_QUADRA" : "010",
+				"CD_FACE" : "002",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "SEBASTIAO RODRIGUES DE OLIVEIRA",
+				"TOT_RES" : "2",
+				"TOT_GERAL" : "3"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0090475511, -20.9897322255 ],
+					[ -43.0090316258, -20.9901334762 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000016P",
+				"CD_QUADRA" : "010",
+				"CD_FACE" : "003",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "SEBASTIAO ALCANTARA LUCAS",
+				"TOT_RES" : "2",
+				"TOT_GERAL" : "3"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0090316258, -20.9901334762 ],
+					[ -43.0100164883, -20.9901868143 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000016P",
+				"CD_QUADRA" : "010",
+				"CD_FACE" : "004",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "JOAQUIM ALEXANDRE DE SOUZA",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "0"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0099662657, -20.9906069177 ],
+					[ -43.010005127, -20.9902546128 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000016P",
+				"CD_QUADRA" : "011",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "DAS INDUSTRIAS",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "0"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.010005127, -20.9902546128 ],
+					[ -43.0086523214, -20.9901980336 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000016P",
+				"CD_QUADRA" : "011",
+				"CD_FACE" : "002",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "JOAQUIM ALEXANDRE DE SOUZA",
+				"TOT_RES" : "5",
+				"TOT_GERAL" : "5"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0086523214, -20.9901980336 ],
+					[ -43.0086293806, -20.9905335312 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000016P",
+				"CD_QUADRA" : "011",
+				"CD_FACE" : "003",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "MANOEL JULIAO TEIXEIRA",
+				"TOT_RES" : "2",
+				"TOT_GERAL" : "2"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0086293806, -20.9905335312 ],
+					[ -43.0099662657, -20.9906069177 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000016P",
+				"CD_QUADRA" : "011",
+				"CD_FACE" : "004",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "JOSE RODRIGUES DE OLIVEIRA",
+				"TOT_RES" : "4",
+				"TOT_GERAL" : "4"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0099485702, -20.9906778522 ],
+					[ -43.009938518, -20.9911289607 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000016P",
+				"CD_QUADRA" : "012",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "DAS INDUSTRIAS",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "0"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0099485702, -20.9906778522 ],
+					[ -43.0086248106, -20.9906217495 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000016P",
+				"CD_QUADRA" : "012",
+				"CD_FACE" : "002",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "JOSE RODRIGUES DE OLIVEIRA",
+				"TOT_RES" : "6",
+				"TOT_GERAL" : "6"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0086248106, -20.9906217495 ],
+					[ -43.0086267212, -20.9909441624 ],
+					[ -43.008645306, -20.9909972195 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000016P",
+				"CD_QUADRA" : "012",
+				"CD_FACE" : "003",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "MANOEL JULIAO TEIXEIRA",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "0"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.009938518, -20.9911289607 ],
+					[ -43.008645306, -20.9909972195 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000016P",
+				"CD_QUADRA" : "012",
+				"CD_FACE" : "004",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : "CAPITAO",
+				"NM_LOG" : "ASTOLFO DIAS DE ANDRADE",
+				"TOT_RES" : "1",
+				"TOT_GERAL" : "2"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0100642737, -20.99022745 ],
+					[ -43.0100303046, -20.9906159529 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000016P",
+				"CD_QUADRA" : "013",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "DAS INDUSTRIAS",
+				"TOT_RES" : "2",
+				"TOT_GERAL" : "2"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0100645163, -20.990227701 ],
+					[ -43.0106053443, -20.9902588106 ],
+					[ -43.0106333775, -20.9902737616 ],
+					[ -43.0106435306, -20.9903001597 ],
+					[ -43.010666083, -20.9903577945 ],
+					[ -43.0106990035, -20.9905097353 ],
+					[ -43.0107281462, -20.9906823498 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000016P",
+				"CD_QUADRA" : "013",
+				"CD_FACE" : "002",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "PROJETADA 5",
+				"TOT_RES" : "5",
+				"TOT_GERAL" : "5"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0107281463, -20.9906823497 ],
+					[ -43.0100301126, -20.990615761 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000016P",
+				"CD_QUADRA" : "013",
+				"CD_FACE" : "003",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "PROJETADA 6",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "0"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0084717506, -20.9920651525 ],
+					[ -43.0079858609, -20.9916919037 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000016P",
+				"CD_QUADRA" : "014",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "RONALDO CAMILO PIRES",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "0"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0089244906, -20.9919804182 ],
+					[ -43.0084717506, -20.9920651525 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000016P",
+				"CD_QUADRA" : "014",
+				"CD_FACE" : "002",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "ANA ROSA DIAS DA SILVA",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "0"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0087563085, -20.9915855261 ],
+					[ -43.0088001952, -20.9917348822 ],
+					[ -43.0089245565, -20.9919801803 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000016P",
+				"CD_QUADRA" : "014",
+				"CD_FACE" : "003",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "PROJETADA 8",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "0"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0087563085, -20.9915855261 ],
+					[ -43.0079858609, -20.9916919037 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000016P",
+				"CD_QUADRA" : "014",
+				"CD_FACE" : "004",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : "NOSSA SENHORA",
+				"NM_LOG" : "APARECIDA",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "0"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.008525306, -20.9921062925 ],
+					[ -43.0089526332, -20.9920260561 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000016P",
+				"CD_QUADRA" : "015",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "ANA ROSA DIAS DA SILVA",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "0"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0092717488, -20.992679692 ],
+					[ -43.008525306, -20.9921062925 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000016P",
+				"CD_QUADRA" : "015",
+				"CD_FACE" : "002",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "RONALDO CAMILO PIRES",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "0"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.00932058, -20.9926290363 ],
+					[ -43.0092717488, -20.992679692 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000016P",
+				"CD_QUADRA" : "015",
+				"CD_FACE" : "003",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "BIOLKINO DIAS PAES",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "0"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0089526332, -20.9920260561 ],
+					[ -43.00932058, -20.9926290363 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000016P",
+				"CD_QUADRA" : "015",
+				"CD_FACE" : "004",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "PROJETADA 8",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "0"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0072479674, -20.9917729533 ],
+					[ -43.0078664957, -20.9917020349 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000016P",
+				"CD_QUADRA" : "016",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : "NOSSA SENHORA",
+				"NM_LOG" : "APARECIDA",
+				"TOT_RES" : "1",
+				"TOT_GERAL" : "1"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0089407818, -20.9930444121 ],
+					[ -43.0072479674, -20.9917729533 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000016P",
+				"CD_QUADRA" : "016",
+				"CD_FACE" : "002",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "DORVINA CANDIDA DIAS",
+				"TOT_RES" : "4",
+				"TOT_GERAL" : "5"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0092229176, -20.9927303476 ],
+					[ -43.0089407818, -20.9930444121 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000016P",
+				"CD_QUADRA" : "016",
+				"CD_FACE" : "003",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "BIOLKINO DIAS PAES",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "0"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0078664957, -20.9917020349 ],
+					[ -43.0092229176, -20.9927303476 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000016P",
+				"CD_QUADRA" : "016",
+				"CD_FACE" : "004",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "RONALDO CAMILO PIRES",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "0"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0078853245, -20.9916199942 ],
+					[ -43.007678765, -20.9914509969 ],
+					[ -43.0074083731, -20.9913461152 ],
+					[ -43.0071722867, -20.9912871361 ],
+					[ -43.00661997, -20.991162163 ],
+					[ -43.0062534733, -20.9910943273 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000016P",
+				"CD_QUADRA" : "017",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "ANA CATARINA DE SOUZA BATALHA",
+				"TOT_RES" : "8",
+				"TOT_GERAL" : "9"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0062534733, -20.9910943273 ],
+					[ -43.0069464914, -20.9917087562 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000016P",
+				"CD_QUADRA" : "017",
+				"CD_FACE" : "002",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "ANTONIO MATIAS DIAS",
+				"TOT_RES" : "7",
+				"TOT_GERAL" : "7"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0069464914, -20.9917087562 ],
+					[ -43.0078853245, -20.9916199942 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000016P",
+				"CD_QUADRA" : "017",
+				"CD_FACE" : "003",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : "NOSSA SENHORA",
+				"NM_LOG" : "APARECIDA",
+				"TOT_RES" : "4",
+				"TOT_GERAL" : "4"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0094306507, -20.9926366832 ],
+					[ -43.0090108672, -20.9930882392 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000016P",
+				"CD_QUADRA" : "018",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "BIOLKINO DIAS PAES",
+				"TOT_RES" : "1",
+				"TOT_GERAL" : "1"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0071186567, -20.9918014319 ],
+					[ -43.0092064737, -20.9933301915 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000016P",
+				"CD_QUADRA" : "018",
+				"CD_FACE" : "002",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "DORVINA CANDIDA DIAS",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "0"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.005243041, -20.9902412456 ],
+					[ -43.005277987, -20.990261828 ],
+					[ -43.005302523, -20.9902945427 ],
+					[ -43.005327059, -20.9903490671 ],
+					[ -43.005351595, -20.9903981391 ],
+					[ -43.0053734048, -20.9904444849 ],
+					[ -43.0053461425, -20.9909093059 ],
+					[ -43.0056971772, -20.990940478 ],
+					[ -43.0058213594, -20.9911050083 ],
+					[ -43.0059052615, -20.9912230401 ],
+					[ -43.0059657344, -20.9913108699 ],
+					[ -43.0060982182, -20.9914279979 ],
+					[ -43.0060992136, -20.9914288257 ],
+					[ -43.0062016213, -20.9915095979 ],
+					[ -43.006311433, -20.9915944868 ],
+					[ -43.0063124463, -20.9915952301 ],
+					[ -43.0064451435, -20.9916875412 ],
+					[ -43.0065683958, -20.9917426774 ],
+					[ -43.0067732111, -20.9918104683 ],
+					[ -43.0068141174, -20.9918216495 ],
+					[ -43.0068617153, -20.9918274189 ],
+					[ -43.0068804877, -20.991822004 ],
+					[ -43.0069589858, -20.991803005 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000016P",
+				"CD_QUADRA" : "018",
+				"CD_FACE" : "003",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "JOAO RODRIGUES DE ANDRADE",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "0"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.005243041, -20.9902412456 ],
+					[ -43.0042690327, -20.9907402063 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000016P",
+				"CD_QUADRA" : "018",
+				"CD_FACE" : "004",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "JOSE VALENTE",
+				"TOT_RES" : "17",
+				"TOT_GERAL" : "24"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0042690327, -20.9907402063 ],
+					[ -43.0046357322, -20.9913529249 ],
+					[ -43.0049705243, -20.9918747777 ],
+					[ -43.0050600152, -20.991976121 ],
+					[ -43.0058523731, -20.9925488633 ],
+					[ -43.0074353217, -20.9936775181 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000016P",
+				"CD_QUADRA" : "018",
+				"CD_FACE" : "005",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : "PADRE",
+				"NM_LOG" : "JACINTO",
+				"TOT_RES" : "25",
+				"TOT_GERAL" : "30"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0090108672, -20.9930882392 ],
+					[ -43.0092480486, -20.9932654437 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000016P",
+				"CD_QUADRA" : "018",
+				"CD_FACE" : "009",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "DORVINA CANDIDA DIAS",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "3"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0071186567, -20.9918014319 ],
+					[ -43.0069589858, -20.991803005 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000016P",
+				"CD_QUADRA" : "018",
+				"CD_FACE" : "010",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : "NOSSA SENHORA",
+				"NM_LOG" : "APARECIDA",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "0"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0107324152, -20.9907229384 ],
+					[ -43.0107342715, -20.9908097194 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000016P",
+				"CD_QUADRA" : "019",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "PROJETADA 5",
+				"TOT_RES" : "2",
+				"TOT_GERAL" : "2"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.010026298, -20.9906555787 ],
+					[ -43.0107324153, -20.9907229385 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000016P",
+				"CD_QUADRA" : "019",
+				"CD_FACE" : "002",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "PROJETADA 6",
+				"TOT_RES" : "4",
+				"TOT_GERAL" : "4"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0100263597, -20.9906556283 ],
+					[ -43.0100128775, -20.9911887297 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000016P",
+				"CD_QUADRA" : "019",
+				"CD_FACE" : "003",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "DAS INDUSTRIAS",
+				"TOT_RES" : "2",
+				"TOT_GERAL" : "2"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0100128775, -20.9911887297 ],
+					[ -43.0086092734, -20.9910621531 ],
+					[ -43.0085685376, -20.991045617 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000016P",
+				"CD_QUADRA" : "019",
+				"CD_FACE" : "004",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : "CAPITAO",
+				"NM_LOG" : "ASTOLFO DIAS DE ANDRADE",
+				"TOT_RES" : "2",
+				"TOT_GERAL" : "3"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0085685376, -20.991045617 ],
+					[ -43.0085581654, -20.990618324 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000016P",
+				"CD_QUADRA" : "019",
+				"CD_FACE" : "005",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "MANOEL JULIAO TEIXEIRA",
+				"TOT_RES" : "1",
+				"TOT_GERAL" : "1"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0085581654, -20.990618324 ],
+					[ -43.008461577, -20.9906286524 ],
+					[ -43.0074548923, -20.9909126612 ],
+					[ -43.0073873864, -20.9909437605 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000016P",
+				"CD_QUADRA" : "019",
+				"CD_FACE" : "006",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "JOSE RODRIGUES DE OLIVEIRA",
+				"TOT_RES" : "3",
+				"TOT_GERAL" : "4"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0073873864, -20.9909437638 ],
+					[ -43.0081133398, -20.9910686871 ],
+					[ -43.0083660687, -20.9911502372 ],
+					[ -43.0088144739, -20.9914684869 ],
+					[ -43.0089085599, -20.9915680794 ],
+					[ -43.008962733, -20.9917117926 ],
+					[ -43.0094306506, -20.9926366866 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000016P",
+				"CD_QUADRA" : "019",
+				"CD_FACE" : "007",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "PROJETADA 8",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "0"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0118884207, -20.9891882165 ],
+					[ -43.0101629136, -20.9890993121 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000016P",
+				"CD_QUADRA" : "020",
+				"CD_FACE" : "015",
+				"NM_TIP_LOG" : "AVENIDA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "DIAS PAES",
+				"TOT_RES" : "5",
+				"TOT_GERAL" : "7"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0101629136, -20.9890993121 ],
+					[ -43.0100677373, -20.990187837 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000016P",
+				"CD_QUADRA" : "020",
+				"CD_FACE" : "016",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "DAS INDUSTRIAS",
+				"TOT_RES" : "3",
+				"TOT_GERAL" : "7"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0107742208, -20.9908082349 ],
+					[ -43.0107721937, -20.9907134676 ],
+					[ -43.010771189, -20.9906971987 ],
+					[ -43.0107383408, -20.9905026359 ],
+					[ -43.0107381664, -20.9905017303 ],
+					[ -43.0107048095, -20.9903477755 ],
+					[ -43.0107038879, -20.9903447226 ],
+					[ -43.0106808158, -20.9902857607 ],
+					[ -43.0106680071, -20.990252458 ],
+					[ -43.010658752, -20.9902419906 ],
+					[ -43.0106202633, -20.9902214633 ],
+					[ -43.0106120001, -20.9902191433 ],
+					[ -43.0100677287, -20.9901878357 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000016P",
+				"CD_QUADRA" : "020",
+				"CD_FACE" : "017",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "PROJETADA 5",
+				"TOT_RES" : "6",
+				"TOT_GERAL" : "6"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0069026947, -20.9917470593 ],
+					[ -43.0068870037, -20.9917628989 ],
+					[ -43.006857983, -20.9917765052 ],
+					[ -43.0068220286, -20.9917722424 ],
+					[ -43.0067883688, -20.9917628177 ],
+					[ -43.0065852778, -20.9916955974 ],
+					[ -43.0064717456, -20.9916451386 ],
+					[ -43.0063415155, -20.9915545438 ],
+					[ -43.0062324898, -20.9914702641 ],
+					[ -43.0061306863, -20.9913899684 ],
+					[ -43.0060051484, -20.9912799464 ],
+					[ -43.0059463376, -20.9911945308 ],
+					[ -43.0058610236, -20.9910745079 ],
+					[ -43.0058586295, -20.9910716247 ],
+					[ -43.0057397521, -20.9908756734 ],
+					[ -43.0054386921, -20.9908496059 ],
+					[ -43.0055042634, -20.9900846235 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000016P",
+				"CD_QUADRA" : "028",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "JOAO RODRIGUES DE ANDRADE",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "3"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0060280503, -20.9898391044 ],
+					[ -43.0061046418, -20.9899623742 ],
+					[ -43.0061080923, -20.9901169852 ],
+					[ -43.0060240405, -20.9907800604 ],
+					[ -43.0061308123, -20.9910481146 ],
+					[ -43.0069026947, -20.9917470593 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000016P",
+				"CD_QUADRA" : "028",
+				"CD_FACE" : "002",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "ANTONIO MATIAS DIAS",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "1"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0060280503, -20.9898391044 ],
+					[ -43.0055042634, -20.9900846235 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000016P",
+				"CD_QUADRA" : "028",
+				"CD_FACE" : "003",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "JOSE VALENTE",
+				"TOT_RES" : "2",
+				"TOT_GERAL" : "4"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0118929321, -20.9891884489 ],
+					[ -43.0118884207, -20.9891882165 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000017P"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0145951421, -20.9893848946 ],
+					[ -43.0146099884, -20.989533357 ],
+					[ -43.0145944904, -20.9896329871 ],
+					[ -43.0145942527, -20.9896360612 ],
+					[ -43.0145942527, -20.9898426381 ],
+					[ -43.0145943083, -20.9898441293 ],
+					[ -43.014612404, -20.990086158 ],
+					[ -43.0146101563, -20.9902659741 ],
+					[ -43.0145961259, -20.9904000519 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000017P"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0140175771, -20.9897135235 ],
+					[ -43.0145951422, -20.9893848947 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000017P"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.015412678, -20.9888734936 ],
+					[ -43.0155002771, -20.9889352111 ],
+					[ -43.0155429764, -20.9889779105 ],
+					[ -43.0155546612, -20.9890207547 ],
+					[ -43.0155564924, -20.9890500538 ],
+					[ -43.0155360449, -20.9890950382 ],
+					[ -43.0154686833, -20.9892269547 ],
+					[ -43.0152085182, -20.9896160713 ],
+					[ -43.0151838041, -20.9896497723 ],
+					[ -43.0151804905, -20.9896569068 ],
+					[ -43.0151652668, -20.9897199764 ],
+					[ -43.0151485162, -20.9897492901 ],
+					[ -43.015145881, -20.9897592128 ],
+					[ -43.015145881, -20.9898379687 ],
+					[ -43.0151391193, -20.9899348868 ],
+					[ -43.0151390717, -20.989936089 ],
+					[ -43.0151345316, -20.9904145074 ],
+					[ -43.0151347108, -20.9904173755 ],
+					[ -43.0151574116, -20.9905853611 ],
+					[ -43.0151582644, -20.9905890271 ],
+					[ -43.0152084301, -20.9907390017 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000017P"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0153767205, -20.9888485197 ],
+					[ -43.014599888, -20.9893361036 ],
+					[ -43.0139900499, -20.9896828269 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000017P"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0146306796, -20.9904541859 ],
+					[ -43.0146500346, -20.9902692238 ],
+					[ -43.0146501416, -20.9902673922 ],
+					[ -43.0146524117, -20.9900857862 ],
+					[ -43.0146523576, -20.990084045 ],
+					[ -43.0146342527, -20.9898418915 ],
+					[ -43.0146342527, -20.9896376075 ],
+					[ -43.0146499055, -20.989536982 ],
+					[ -43.014650044, -20.9895319178 ],
+					[ -43.0146331173, -20.9893626514 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000017P"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0146331172, -20.9893626515 ],
+					[ -43.0154126782, -20.9888734936 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000017P"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.014596126, -20.9904000518 ],
+					[ -43.0145312278, -20.9902983779 ],
+					[ -43.0145294707, -20.9902960257 ],
+					[ -43.0141140469, -20.9898176073 ],
+					[ -43.014113613, -20.9898171237 ],
+					[ -43.0140175772, -20.9897135234 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000017P"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0173912851, -20.9862820703 ],
+					[ -43.0170607337, -20.9863414992 ],
+					[ -43.0163658683, -20.9866804531 ],
+					[ -43.0156139094, -20.9870830824 ],
+					[ -43.0152779098, -20.9877076417 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000017P",
+				"CD_QUADRA" : "001",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "AVENIDA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "DIAS PAES",
+				"TOT_RES" : "3",
+				"TOT_GERAL" : "3"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0152779098, -20.9877076417 ],
+					[ -43.0154055802, -20.9878378939 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000017P",
+				"CD_QUADRA" : "001",
+				"CD_FACE" : "002",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "FELICIO ANTONIO",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "0"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0154055802, -20.9878378939 ],
+					[ -43.0158264082, -20.9874777498 ],
+					[ -43.0159973137, -20.9873088824 ],
+					[ -43.0160985799, -20.9872601891 ],
+					[ -43.0161676772, -20.9872774847 ],
+					[ -43.0164356915, -20.9874798831 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000017P",
+				"CD_QUADRA" : "001",
+				"CD_FACE" : "003",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : "DOUTOR",
+				"NM_LOG" : "BENONI RODRIGUES DE ANDRADE",
+				"TOT_RES" : "5",
+				"TOT_GERAL" : "5"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0164356915, -20.9874798831 ],
+					[ -43.0166313542, -20.987233374 ],
+					[ -43.0167375142, -20.9871552117 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000017P",
+				"CD_QUADRA" : "001",
+				"CD_FACE" : "005",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "LINDOVAL DE SOUZA LIMA",
+				"TOT_RES" : "2",
+				"TOT_GERAL" : "4"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0167375142, -20.9871552117 ],
+					[ -43.0168142954, -20.9871461776 ],
+					[ -43.0172371758, -20.9873281476 ],
+					[ -43.0172850327, -20.987377675 ],
+					[ -43.0172973226, -20.9874433495 ],
+					[ -43.0168640484, -20.9881202704 ],
+					[ -43.0164728286, -20.9887375283 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000017P",
+				"CD_QUADRA" : "001",
+				"CD_FACE" : "006",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "JORGE DE FREITAS FERREIRA",
+				"TOT_RES" : "17",
+				"TOT_GERAL" : "19"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0164728286, -20.9887375283 ],
+					[ -43.01789471, -20.9881501601 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000017P",
+				"CD_QUADRA" : "001",
+				"CD_FACE" : "007",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "DILSOM LUCAS DE CARVALHO",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "0"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.01789471, -20.9881501601 ],
+					[ -43.0179394377, -20.9881006284 ],
+					[ -43.0179691727, -20.9880242574 ],
+					[ -43.0176411125, -20.9864136184 ],
+					[ -43.017594848, -20.9863835644 ],
+					[ -43.0174882887, -20.9863295468 ],
+					[ -43.0173912851, -20.9862820703 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000017P",
+				"CD_QUADRA" : "001",
+				"CD_FACE" : "008",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "OCIMAR GOMES DE FREITAS",
+				"TOT_RES" : "5",
+				"TOT_GERAL" : "8"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0152733078, -20.9881029164 ],
+					[ -43.0158793089, -20.988478116 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000017P",
+				"CD_QUADRA" : "002",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "SALIM ANTONIO",
+				"TOT_RES" : "6",
+				"TOT_GERAL" : "7"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0158793089, -20.988478116 ],
+					[ -43.0163906009, -20.9875872236 ],
+					[ -43.0163924591, -20.9875531224 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000017P",
+				"CD_QUADRA" : "002",
+				"CD_FACE" : "002",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "LINDOVAL DE SOUZA LIMA",
+				"TOT_RES" : "4",
+				"TOT_GERAL" : "5"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0163924591, -20.9875531224 ],
+					[ -43.0161290829, -20.9873305217 ],
+					[ -43.0160942378, -20.9873331981 ],
+					[ -43.0160480715, -20.9873608204 ],
+					[ -43.0156939044, -20.9876867865 ],
+					[ -43.0156294522, -20.9877406047 ],
+					[ -43.0152769941, -20.9880612763 ],
+					[ -43.0152733078, -20.9881029164 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000017P",
+				"CD_QUADRA" : "002",
+				"CD_FACE" : "003",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : "DOUTOR",
+				"NM_LOG" : "BENONI RODRIGUES DE ANDRADE",
+				"TOT_RES" : "7",
+				"TOT_GERAL" : "8"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0159334027, -20.9885186695 ],
+					[ -43.016365812, -20.9887577736 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000017P",
+				"CD_QUADRA" : "003",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "SALIM ANTONIO",
+				"TOT_RES" : "5",
+				"TOT_GERAL" : "6"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0167411136, -20.987236344 ],
+					[ -43.0168133247, -20.9872286158 ],
+					[ -43.017182707, -20.9874039804 ],
+					[ -43.0172153281, -20.9874547593 ],
+					[ -43.016365812, -20.9887577736 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000017P",
+				"CD_QUADRA" : "003",
+				"CD_FACE" : "002",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "JORGE DE FREITAS FERREIRA",
+				"TOT_RES" : "13",
+				"TOT_GERAL" : "17"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0159334027, -20.9885186695 ],
+					[ -43.0164327815, -20.9875965426 ],
+					[ -43.0167411136, -20.987236344 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000017P",
+				"CD_QUADRA" : "003",
+				"CD_FACE" : "004",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "LINDOVAL DE SOUZA LIMA",
+				"TOT_RES" : "9",
+				"TOT_GERAL" : "9"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0159378252, -20.9934660286 ],
+					[ -43.0164811114, -20.9917751889 ],
+					[ -43.0164970863, -20.9917221943 ],
+					[ -43.0164600449, -20.9906338248 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000017P",
+				"CD_QUADRA" : "020",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "ELIAS FIRMIANO",
+				"TOT_RES" : "13",
+				"TOT_GERAL" : "16"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0164600449, -20.9906338248 ],
+					[ -43.0160368269, -20.9914614503 ],
+					[ -43.0160093999, -20.9914781009 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000017P",
+				"CD_QUADRA" : "020",
+				"CD_FACE" : "002",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "PROJETADA 1",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "3"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0160093999, -20.9914781009 ],
+					[ -43.0159723997, -20.991441062 ],
+					[ -43.0159100065, -20.9899321545 ],
+					[ -43.0159150029, -20.9897234234 ],
+					[ -43.0159291352, -20.9896544582 ],
+					[ -43.0161385696, -20.9891457706 ],
+					[ -43.0162881511, -20.9888530933 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000017P",
+				"CD_QUADRA" : "020",
+				"CD_FACE" : "003",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "JORGE DE FREITAS FERREIRA",
+				"TOT_RES" : "12",
+				"TOT_GERAL" : "15"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0162881511, -20.9888530933 ],
+					[ -43.0160813416, -20.9886849985 ],
+					[ -43.0157512564, -20.9884678571 ],
+					[ -43.0151409938, -20.9881079128 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000017P",
+				"CD_QUADRA" : "020",
+				"CD_FACE" : "004",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "SALIM ANTONIO",
+				"TOT_RES" : "11",
+				"TOT_GERAL" : "11"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0151409938, -20.9881079128 ],
+					[ -43.0153627492, -20.9879129634 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000017P",
+				"CD_QUADRA" : "020",
+				"CD_FACE" : "005",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : "DOUTOR",
+				"NM_LOG" : "BENONI RODRIGUES DE ANDRADE",
+				"TOT_RES" : "3",
+				"TOT_GERAL" : "3"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0153627492, -20.9879129634 ],
+					[ -43.0152200834, -20.9877489212 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000017P",
+				"CD_QUADRA" : "020",
+				"CD_FACE" : "006",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "FELICIO ANTONIO",
+				"TOT_RES" : "2",
+				"TOT_GERAL" : "2"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0152200834, -20.9877489212 ],
+					[ -43.0149387383, -20.9879992841 ],
+					[ -43.0146416738, -20.9881702664 ],
+					[ -43.0142749106, -20.9883967264 ],
+					[ -43.0138965759, -20.9886056115 ],
+					[ -43.0133963486, -20.9888681463 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000017P",
+				"CD_QUADRA" : "020",
+				"CD_FACE" : "007",
+				"NM_TIP_LOG" : "AVENIDA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "DIAS PAES",
+				"TOT_RES" : "20",
+				"TOT_GERAL" : "41"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0138809607, -20.9895266163 ],
+					[ -43.0138096094, -20.9894083687 ],
+					[ -43.0138082354, -20.9894063753 ],
+					[ -43.0137673741, -20.9893541636 ],
+					[ -43.0137657661, -20.9893523476 ],
+					[ -43.0136976638, -20.9892842454 ],
+					[ -43.0136947517, -20.989281838 ],
+					[ -43.0135703925, -20.9891974514 ],
+					[ -43.0135321168, -20.9891464171 ],
+					[ -43.0135016527, -20.989096369 ],
+					[ -43.013454577, -20.9889820422 ],
+					[ -43.0134539294, -20.9889806283 ],
+					[ -43.0133963486, -20.9888681463 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000017P",
+				"CD_QUADRA" : "020",
+				"CD_FACE" : "008",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "MARIA HELENA TEIXEIRA",
+				"TOT_RES" : "8",
+				"TOT_GERAL" : "10"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0152460988, -20.9907255193 ],
+					[ -43.0151967982, -20.9905781311 ],
+					[ -43.0151745435, -20.9904134464 ],
+					[ -43.0151790643, -20.9899370703 ],
+					[ -43.0151858326, -20.9898400574 ],
+					[ -43.0151858811, -20.9898386655 ],
+					[ -43.0151858811, -20.9897645241 ],
+					[ -43.0152014066, -20.9897373545 ],
+					[ -43.0152034834, -20.9897321246 ],
+					[ -43.0152184327, -20.9896701919 ],
+					[ -43.0152410312, -20.9896393757 ],
+					[ -43.0152415292, -20.9896386647 ],
+					[ -43.0155025879, -20.9892482117 ],
+					[ -43.0155037739, -20.989246191 ],
+					[ -43.0155718762, -20.989112824 ],
+					[ -43.0155722714, -20.9891120045 ],
+					[ -43.0155949722, -20.9890620629 ],
+					[ -43.0155967259, -20.9890525393 ],
+					[ -43.0155944558, -20.9890162181 ],
+					[ -43.01559379, -20.9890122033 ],
+					[ -43.0155801696, -20.9889622616 ],
+					[ -43.0155750164, -20.9889533818 ],
+					[ -43.0155273448, -20.9889057102 ],
+					[ -43.0155247218, -20.9889035027 ],
+					[ -43.0154248385, -20.9888331304 ],
+					[ -43.0150928765, -20.9886148417 ],
+					[ -43.0150899047, -20.9886132296 ],
+					[ -43.0150542943, -20.9885976501 ],
+					[ -43.0150209278, -20.9885798546 ],
+					[ -43.0150130499, -20.9885775605 ],
+					[ -43.014983539, -20.9885752905 ],
+					[ -43.0149768518, -20.9885759069 ],
+					[ -43.0149429516, -20.9885849469 ],
+					[ -43.0149158623, -20.9885917192 ],
+					[ -43.0149107902, -20.9885937572 ],
+					[ -43.0148790536, -20.9886118924 ],
+					[ -43.0142207763, -20.9889835921 ],
+					[ -43.014218676, -20.9889849583 ],
+					[ -43.014130143, -20.9890507905 ],
+					[ -43.0141236444, -20.9890590786 ],
+					[ -43.0140873231, -20.9891453415 ],
+					[ -43.0140861849, -20.9891489824 ],
+					[ -43.0140689296, -20.9892309449 ],
+					[ -43.0139923087, -20.9893338358 ],
+					[ -43.0138835616, -20.9894697697 ],
+					[ -43.0138791954, -20.9894830738 ],
+					[ -43.0138809607, -20.9895266163 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000017P",
+				"CD_QUADRA" : "020",
+				"CD_FACE" : "009",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "PROJETADA 2",
+				"TOT_RES" : "3",
+				"TOT_GERAL" : "4"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.013217636, -20.9889580353 ],
+					[ -43.0133039351, -20.9891773663 ],
+					[ -43.0133447639, -20.9892839747 ],
+					[ -43.0133455525, -20.9892857661 ],
+					[ -43.0133752221, -20.9893451053 ],
+					[ -43.0133752221, -20.9893752838 ],
+					[ -43.0133688739, -20.9894197209 ],
+					[ -43.0133558446, -20.989458266 ],
+					[ -43.0133556349, -20.9894589236 ],
+					[ -43.0133421626, -20.9895038311 ],
+					[ -43.0133311939, -20.9895345436 ],
+					[ -43.013311007, -20.9895816463 ],
+					[ -43.0133106779, -20.9895824636 ],
+					[ -43.0132652764, -20.9897027776 ],
+					[ -43.0132538032, -20.989734893 ],
+					[ -43.0132531697, -20.989737039 ],
+					[ -43.0132440894, -20.9897756303 ],
+					[ -43.0132439461, -20.9897762887 ],
+					[ -43.0132348658, -20.9898216902 ],
+					[ -43.0132344843, -20.9898261387 ],
+					[ -43.0132367544, -20.9899124016 ],
+					[ -43.0132401757, -20.9899230726 ],
+					[ -43.0132968782, -20.9900069923 ],
+					[ -43.0134965062, -20.9903081356 ],
+					[ -43.0139086007, -20.9909523163 ],
+					[ -43.0139431507, -20.9910365319 ],
+					[ -43.0139519312, -20.9911199468 ],
+					[ -43.0139522417, -20.9911219322 ],
+					[ -43.0139749088, -20.9912307343 ],
+					[ -43.0140043888, -20.9913849374 ],
+					[ -43.0140048725, -20.9913869154 ],
+					[ -43.0141161062, -20.9917586403 ],
+					[ -43.0141187011, -20.9917641129 ],
+					[ -43.0141709128, -20.9918412955 ],
+					[ -43.0141767107, -20.9918469432 ],
+					[ -43.0142584334, -20.991899155 ],
+					[ -43.0142615542, -20.9919007814 ],
+					[ -43.0143932185, -20.9919552632 ],
+					[ -43.014394541, -20.9919557565 ],
+					[ -43.0146601399, -20.9920442895 ],
+					[ -43.0146643431, -20.992045203 ],
+					[ -43.0148345988, -20.9920633636 ],
+					[ -43.0148413009, -20.9920629447 ],
+					[ -43.0149184834, -20.9920447841 ],
+					[ -43.0149257505, -20.9920414288 ],
+					[ -43.015002933, -20.9919846769 ],
+					[ -43.015011037, -20.9919699519 ],
+					[ -43.0150291976, -20.9917088932 ],
+					[ -43.0150286828, -20.9917027932 ],
+					[ -43.0149925798, -20.9915538681 ],
+					[ -43.0149790934, -20.9914617111 ],
+					[ -43.0149785101, -20.9914590274 ],
+					[ -43.0147628529, -20.9907167127 ],
+					[ -43.0147617759, -20.990713846 ],
+					[ -43.0146687028, -20.9905140793 ],
+					[ -43.0146674323, -20.990511765 ],
+					[ -43.0146306795, -20.9904541856 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000017P",
+				"CD_QUADRA" : "020",
+				"CD_FACE" : "014",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "JOSE MAURICIO DE LUCAS XAVIER",
+				"TOT_RES" : "6",
+				"TOT_GERAL" : "6"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0133616836, -20.9888869979 ],
+					[ -43.0134178844, -20.98899808 ],
+					[ -43.0134652596, -20.9891131343 ],
+					[ -43.0134666692, -20.9891159182 ],
+					[ -43.0134984503, -20.9891681299 ],
+					[ -43.0134995343, -20.989169731 ],
+					[ -43.0135403956, -20.9892242128 ],
+					[ -43.0135451656, -20.9892287623 ],
+					[ -43.0136707196, -20.9893139597 ],
+					[ -43.0137366209, -20.989379861 ],
+					[ -43.013775986, -20.9894301608 ],
+					[ -43.0138869754, -20.989614099 ],
+					[ -43.0139161041, -20.9896623727 ],
+					[ -43.0139734338, -20.9897250484 ],
+					[ -43.0140840553, -20.9898441667 ],
+					[ -43.0144983011, -20.9903212283 ],
+					[ -43.0145932007, -20.9904699042 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000017P",
+				"CD_QUADRA" : "021",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "MARIA HELENA TEIXEIRA",
+				"TOT_RES" : "2",
+				"TOT_GERAL" : "3"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0145932024, -20.9904698158 ],
+					[ -43.0146330037, -20.9905321713 ],
+					[ -43.0147248695, -20.9907293468 ],
+					[ -43.0149397143, -20.991468865 ],
+					[ -43.0149531354, -20.9915605762 ],
+					[ -43.0149534876, -20.9915623922 ],
+					[ -43.0149890791, -20.9917092071 ],
+					[ -43.0149717761, -20.9919579371 ],
+					[ -43.0149053457, -20.992006783 ],
+					[ -43.0148354547, -20.992023228 ],
+					[ -43.0146707368, -20.9920056581 ],
+					[ -43.0144078601, -20.9919180325 ],
+					[ -43.0142784804, -20.9918644961 ],
+					[ -43.0142017287, -20.9918154602 ],
+					[ -43.014153549, -20.9917442381 ],
+					[ -43.0140434858, -20.991376425 ],
+					[ -43.0140141663, -20.9912230612 ],
+					[ -43.0139916061, -20.9911147589 ],
+					[ -43.0139826311, -20.9910294965 ],
+					[ -43.0139812444, -20.9910239991 ],
+					[ -43.0139449232, -20.9909354661 ],
+					[ -43.0139432674, -20.9909322795 ],
+					[ -43.0135301136, -20.990286443 ],
+					[ -43.0133301693, -20.9899848177 ],
+					[ -43.013276587, -20.9899055146 ],
+					[ -43.0132745296, -20.9898273321 ],
+					[ -43.0132831032, -20.9897844638 ],
+					[ -43.0132918497, -20.9897472913 ],
+					[ -43.0133027633, -20.9897167332 ],
+					[ -43.0133479464, -20.9895969981 ],
+					[ -43.0133682035, -20.9895497315 ],
+					[ -43.0133686554, -20.9895485798 ],
+					[ -43.0133800058, -20.9895167988 ],
+					[ -43.0133803275, -20.989515819 ],
+					[ -43.0133938488, -20.9894707481 ],
+					[ -43.0134073587, -20.9894307813 ],
+					[ -43.0134082109, -20.9894272051 ],
+					[ -43.0134150211, -20.9893795335 ],
+					[ -43.0134152221, -20.9893767051 ],
+					[ -43.0134152221, -20.9893403839 ],
+					[ -43.0134131106, -20.9893314396 ],
+					[ -43.0133817678, -20.9892687539 ],
+					[ -43.0133412568, -20.9891629753 ],
+					[ -43.013254688, -20.9889429567 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000017P",
+				"CD_QUADRA" : "021",
+				"CD_FACE" : "002",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "JOSE MAURICIO DE LUCAS XAVIER",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "0"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0133616854, -20.9888869097 ],
+					[ -43.0132581202, -20.9889406929 ],
+					[ -43.013254688, -20.9889429567 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000017P",
+				"CD_QUADRA" : "021",
+				"CD_FACE" : "003",
+				"NM_TIP_LOG" : "AVENIDA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "DIAS PAES",
+				"TOT_RES" : "2",
+				"TOT_GERAL" : "2"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0139236252, -20.9896000915 ],
+					[ -43.0139235995, -20.9894896336 ],
+					[ -43.0140241116, -20.9893580156 ],
+					[ -43.0140245351, -20.989357467 ],
+					[ -43.0141039877, -20.9892507734 ],
+					[ -43.0141075179, -20.9892429483 ],
+					[ -43.0141252837, -20.9891585604 ],
+					[ -43.0141587431, -20.9890790944 ],
+					[ -43.0142418884, -20.9890172684 ],
+					[ -43.0148991173, -20.9886461608 ],
+					[ -43.0149285919, -20.9886293184 ],
+					[ -43.0149531562, -20.9886231773 ],
+					[ -43.0149842188, -20.9886148965 ],
+					[ -43.0150061544, -20.9886165839 ],
+					[ -43.015036507, -20.9886327719 ],
+					[ -43.0150379024, -20.988633448 ],
+					[ -43.0150726693, -20.9886486585 ],
+					[ -43.0153766696, -20.9888485491 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000017P",
+				"CD_QUADRA" : "023",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "PROJETADA 2",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "0"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0139900499, -20.9896828269 ],
+					[ -43.013946382, -20.989635633 ],
+					[ -43.0139236252, -20.9896000915 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000017P",
+				"CD_QUADRA" : "023",
+				"CD_FACE" : "002",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "MARIA HELENA TEIXEIRA",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "0"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0164592347, -20.9905131655 ],
+					[ -43.0163960325, -20.9895915595 ],
+					[ -43.0169842886, -20.9886287512 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000017P",
+				"CD_QUADRA" : "024",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "ELIAS FIRMIANO",
+				"TOT_RES" : "10",
+				"TOT_GERAL" : "12"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0163652295, -20.9888692481 ],
+					[ -43.0169842886, -20.9886287512 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000017P",
+				"CD_QUADRA" : "024",
+				"CD_FACE" : "002",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "DILSOM LUCAS DE CARVALHO",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "0"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0163652295, -20.9888692481 ],
+					[ -43.01620616, -20.9891421947 ],
+					[ -43.0160192572, -20.9895803227 ],
+					[ -43.0159842232, -20.989731143 ],
+					[ -43.0159948146, -20.9899654052 ],
+					[ -43.016003187, -20.9903721203 ],
+					[ -43.016014559, -20.9910726947 ],
+					[ -43.0160320868, -20.9913206989 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000017P",
+				"CD_QUADRA" : "024",
+				"CD_FACE" : "003",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "JORGE DE FREITAS FERREIRA",
+				"TOT_RES" : "10",
+				"TOT_GERAL" : "13"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0160320868, -20.9913206989 ],
+					[ -43.0164592347, -20.9905131655 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000017P",
+				"CD_QUADRA" : "024",
+				"CD_FACE" : "004",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "PROJETADA 1",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "0"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0170019127, -20.9904389666 ],
+					[ -43.0169485316, -20.9896441681 ],
+					[ -43.0169448383, -20.9896043529 ],
+					[ -43.0169595087, -20.9895552561 ],
+					[ -43.0169698538, -20.9895308095 ],
+					[ -43.0177908673, -20.9883074527 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000017P",
+				"CD_QUADRA" : "025",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "OCIMAR GOMES DE FREITAS",
+				"TOT_RES" : "21",
+				"TOT_GERAL" : "25"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0171193543, -20.9885670798 ],
+					[ -43.0177908673, -20.9883074527 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000017P",
+				"CD_QUADRA" : "025",
+				"CD_FACE" : "002",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "DILSOM LUCAS DE CARVALHO",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "1"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0171193543, -20.9885670798 ],
+					[ -43.016469092, -20.9895893034 ],
+					[ -43.0165473405, -20.9909560475 ],
+					[ -43.0165638233, -20.9910000751 ],
+					[ -43.0165867568, -20.9910215307 ],
+					[ -43.0166021796, -20.9910147468 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000017P",
+				"CD_QUADRA" : "025",
+				"CD_FACE" : "003",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "ELIAS FIRMIANO",
+				"TOT_RES" : "17",
+				"TOT_GERAL" : "19"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0166021796, -20.9910147468 ],
+					[ -43.0170019127, -20.9904389666 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000017P",
+				"CD_QUADRA" : "025",
+				"CD_FACE" : "004",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "ADAO EUGENIO BATISTA",
+				"TOT_RES" : "2",
+				"TOT_GERAL" : "2"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0168319592, -20.992642246 ],
+					[ -43.0171379587, -20.9918900675 ],
+					[ -43.0171436967, -20.9918479241 ],
+					[ -43.0171404695, -20.9918082995 ],
+					[ -43.0170308124, -20.9906071332 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000017P",
+				"CD_QUADRA" : "026",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "OCIMAR GOMES DE FREITAS",
+				"TOT_RES" : "11",
+				"TOT_GERAL" : "11"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0170308124, -20.9906071332 ],
+					[ -43.0169884589, -20.9905909469 ],
+					[ -43.0165725362, -20.9911879384 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000017P",
+				"CD_QUADRA" : "026",
+				"CD_FACE" : "002",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "ADAO EUGENIO BATISTA",
+				"TOT_RES" : "1",
+				"TOT_GERAL" : "1"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0165725362, -20.9911879384 ],
+					[ -43.0165670616, -20.9917211439 ],
+					[ -43.0165565324, -20.9917814997 ],
+					[ -43.0160231061, -20.9934790269 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000017P",
+				"CD_QUADRA" : "026",
+				"CD_FACE" : "003",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "ELIAS FIRMIANO",
+				"TOT_RES" : "6",
+				"TOT_GERAL" : "6"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0176742332, -20.9862627608 ],
+					[ -43.0179218804, -20.9862289664 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000017P",
+				"CD_QUADRA" : "027",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "AVENIDA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "DIAS PAES",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "0"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0176742332, -20.9862627608 ],
+					[ -43.0180580315, -20.9880278968 ],
+					[ -43.0180493907, -20.9881057001 ],
+					[ -43.0180173904, -20.9881498003 ],
+					[ -43.0170328573, -20.9895795055 ],
+					[ -43.0170149441, -20.9896546303 ],
+					[ -43.0170144713, -20.9897938093 ],
+					[ -43.0170767944, -20.9905362611 ],
+					[ -43.0171568202, -20.9912439497 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000017P",
+				"CD_QUADRA" : "027",
+				"CD_FACE" : "002",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "OCIMAR GOMES DE FREITAS",
+				"TOT_RES" : "29",
+				"TOT_GERAL" : "35"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0171568202, -20.9912439497 ],
+					[ -43.0173640131, -20.9912384972 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000017P",
+				"CD_QUADRA" : "027",
+				"CD_FACE" : "004",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "PROJETADA",
+				"TOT_RES" : "1",
+				"TOT_GERAL" : "1"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.01736265, -20.9913012003 ],
+					[ -43.0171568202, -20.9913134683 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000017P",
+				"CD_QUADRA" : "027",
+				"CD_FACE" : "005",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "PROJETADA",
+				"TOT_RES" : "0",
+				"TOT_GERAL" : "0"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.0171568202, -20.9913134683 ],
+					[ -43.0171974345, -20.9919023664 ],
+					[ -43.0169070429, -20.9926868703 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000017P",
+				"CD_QUADRA" : "027",
+				"CD_FACE" : "006",
+				"NM_TIP_LOG" : "RUA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "OCIMAR GOMES DE FREITAS",
+				"TOT_RES" : "10",
+				"TOT_GERAL" : "11"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "LineString",
+				"coordinates" : [
+					[ -43.013217636, -20.9889580353 ],
+					[ -43.0128670837, -20.9891022533 ],
+					[ -43.0126769595, -20.9891581799 ],
+					[ -43.0120672953, -20.9891979232 ],
+					[ -43.0118929321, -20.9891884489 ]
+				]
+			},
+			"properties" : {
+				"CD_SETOR" : "312190205000017P",
+				"CD_QUADRA" : "028",
+				"CD_FACE" : "001",
+				"NM_TIP_LOG" : "AVENIDA",
+				"NM_TIT_LOG" : null,
+				"NM_LOG" : "DIAS PAES",
+				"TOT_RES" : "6",
+				"TOT_GERAL" : "11"
+			}
+		}
+	]
+}
