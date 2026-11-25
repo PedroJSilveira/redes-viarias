@@ -1,1 +1,7 @@
-data/*.csv
+data/
+notebooks/cache/
+__pycache__/
+outputs/.run*.log
+*.zip
+*.pdf
+RETIRADA_CODIGO.md

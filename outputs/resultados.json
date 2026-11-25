@@ -1,0 +1,468 @@
+{
+  "bases": {
+    "faces": {
+      "total": 81230,
+      "chave_nula": 3374,
+      "geom_invalidas": 0,
+      "geom_duplicadas": 1,
+      "crs": "EPSG:4326"
+    },
+    "cnefe": {
+      "total": 1180102,
+      "por_especie": {
+        "1": 1025822,
+        "2": 1348,
+        "3": 42,
+        "4": 2037,
+        "5": 2483,
+        "6": 125268,
+        "7": 19297,
+        "8": 3805
+      },
+      "cod_unico_duplicado_registros": 12885,
+      "com_face_pct": 97.63105223107833
+    },
+    "comercios": {
+      "identificados": 125265,
+      "vagos_fechados": 12428,
+      "com_face": 122835,
+      "descartados": 2430
+    }
+  },
+  "seeds": {
+    "data_obtencao": "2026-11-04",
+    "fonte": "random.org (gerador de inteiros)"
+  },
+  "area": {
+    "poligonos_ibge": [
+      {
+        "cd_fcu": 31062000072,
+        "nm_fcu": "Marçola"
+      },
+      {
+        "cd_fcu": 31062000337,
+        "nm_fcu": "Rua Teodomiro Cruz"
+      },
+      {
+        "cd_fcu": 31062000045,
+        "nm_fcu": "Nossa Senhora da Aparecida"
+      },
+      {
+        "cd_fcu": 31062000166,
+        "nm_fcu": "Nossa Senhora de Fátima"
+      },
+      {
+        "cd_fcu": 31062000336,
+        "nm_fcu": "Pomar do Cafezal"
+      },
+      {
+        "cd_fcu": 31062000266,
+        "nm_fcu": "Vila Novo São Lucas"
+      },
+      {
+        "cd_fcu": 31062000204,
+        "nm_fcu": "Santana do Cafezal"
+      },
+      {
+        "cd_fcu": 31062000051,
+        "nm_fcu": "Fazendinha"
+      },
+      {
+        "cd_fcu": 31062000063,
+        "nm_fcu": "Nossa Senhora da Conceição"
+      }
+    ],
+    "nucleo_km2": 1.7543311821397418,
+    "rede_km2": 6.333575839872904,
+    "crs_metrico": "EPSG:32723",
+    "partes_descartadas": [
+      {
+        "nm_fcu": "Nossa Senhora de Fátima",
+        "km2": 0.042622692192594916
+      }
+    ]
+  },
+  "osm_data_download": "2026-11-04",
+  "grafo": {
+    "n_nos": 964,
+    "n_nos_nucleo": 520,
+    "n_arestas": 1347,
+    "n_arestas_nucleo": 657,
+    "n_self_loops": 2,
+    "n_paralelas": 2,
+    "highway_contagem": {
+      "residential": 619,
+      "service": 388,
+      "tertiary": 165,
+      "living_street": 44,
+      "primary": 33,
+      "path": 29,
+      "footway": 25,
+      "track": 14,
+      "tertiary_link": 8,
+      "footway|residential": 5,
+      "residential|steps": 2,
+      "steps": 2,
+      "secondary": 2,
+      "service|steps": 2,
+      "service|track": 1,
+      "path|track": 1,
+      "primary_link": 1,
+      "living_street|service": 1,
+      "living_street|residential": 1,
+      "living_street|path": 1,
+      "footway|service": 1,
+      "residential|track": 1,
+      "primary|residential": 1
+    },
+    "pct_arestas_pedestre_nucleo": 4.26179604261796,
+    "pct_extensao_pedestre_nucleo": 7.917067362255087,
+    "n_nos_veiculares_nucleo": 514,
+    "n_candidatos": 626,
+    "frac_maior_componente": 1.0,
+    "arquivo_final": "grafo_serra_2026-11-04.graphml"
+  },
+  "integracao": {
+    "n_faces": 1953,
+    "pct_faces_vinculadas": 78.3410138248848,
+    "pct_faces_sem_vinculo": 21.658986175115206,
+    "pct_paralelas": 82.48366013071895,
+    "pct_arestas_com_dado": 78.38660578386606,
+    "pct_extensao_com_dado": 90.36669844757724,
+    "pct_enderecos": 78.94274318934632,
+    "pct_domicilios": 77.60237931823382,
+    "pct_comercios": 95.35073409461664,
+    "enderecos_vinculados": 11678.0,
+    "enderecos_total": 14793.0,
+    "domicilios_vinculados": 10176.0,
+    "domicilios_total": 13113.0,
+    "comercios_vinculados": 1169.0,
+    "comercios_total": 1226.0,
+    "dist_faces_sem_vinculo_p75": 46.69945238886379,
+    "dist_faces_sem_vinculo_p75_nucleo": 38.45077240697262,
+    "area_total": {
+      "n_faces": 2894,
+      "pct_faces_vinculadas": 80.61506565307532,
+      "pct_faces_sem_vinculo": 19.38493434692467,
+      "pct_paralelas": 88.21260180025719,
+      "pct_arestas_com_dado": 73.86785449146251,
+      "pct_extensao_com_dado": 86.23081639583377,
+      "pct_enderecos": 83.52152872564834,
+      "pct_domicilios": 83.19683606327874,
+      "pct_comercios": 87.79304769603881,
+      "enderecos_vinculados": 26924.0,
+      "enderecos_total": 32236.0,
+      "domicilios_vinculados": 23771.0,
+      "domicilios_total": 28572.0,
+      "comercios_vinculados": 2172.0,
+      "comercios_total": 2474.0
+    },
+    "nucleo": {
+      "n_faces": 1953,
+      "pct_faces_vinculadas": 78.3410138248848,
+      "pct_faces_sem_vinculo": 21.658986175115206,
+      "pct_paralelas": 82.48366013071895,
+      "pct_arestas_com_dado": 78.38660578386606,
+      "pct_extensao_com_dado": 90.36669844757724,
+      "pct_enderecos": 78.94274318934632,
+      "pct_domicilios": 77.60237931823382,
+      "pct_comercios": 95.35073409461664,
+      "enderecos_vinculados": 11678.0,
+      "enderecos_total": 14793.0,
+      "domicilios_vinculados": 10176.0,
+      "domicilios_total": 13113.0,
+      "comercios_vinculados": 1169.0,
+      "comercios_total": 1226.0
+    }
+  },
+  "declividade": {
+    "fonte_mde": "Curvas de nível mestras da Prefeitura de Belo Horizonte (2015), interpoladas linearmente e suavizadas",
+    "resolucao_m": 5,
+    "pct_arestas_clipadas": 0.7423904974016332,
+    "grade_abs_mediana_nucleo": 0.14585116859651248,
+    "grade_abs_p90_nucleo": 0.38166354156835686,
+    "grade_abs_mediana_entorno": 0.06677427138315456,
+    "tempo_total_vs_plano": 1.3654784660353434
+  },
+  "nucleo": {
+    "n_nos": 498,
+    "n_arestas": 642,
+    "n_nos_induzido": 520,
+    "frac_maior_componente": 0.9576923076923077,
+    "k_medio": 2.5783132530120483,
+    "k_min": 1.0,
+    "k_max": 5.0,
+    "k_desvio": 0.8911048409786149,
+    "k2_medio": 7.4417670682730925,
+    "densidade": 0.005187753024169111,
+    "agrupamento": 0.028982597054886226,
+    "transitividade": 0.03963666391412056,
+    "dist_media": 17.987079101112702,
+    "diametro": 49.0,
+    "betweenness_max": 0.3633575647432985,
+    "betweenness_media": 0.039064025297008115,
+    "pk": {
+      "1": 0.20682730923694778,
+      "2": 0.07429718875502007,
+      "3": 0.6546184738955824,
+      "4": 0.06224899598393574,
+      "5": 0.002008032128514056
+    }
+  },
+  "nulos": {
+    "geometrico_lambda_m": 34.4873046875,
+    "geometrico_raio_m": 103.4619140625,
+    "ws_k": 4,
+    "ws_p": 0.1,
+    "ba_m1": 2,
+    "ba_m2": 1,
+    "ba_q": 0.28915662650602414
+  },
+  "h3": {
+    "fc_inter": 0.14423076923076922,
+    "R_inter": 0.0768528106508876,
+    "fE_inter": 0.11538461538461539,
+    "fc_aleat_media": 0.6569230769230768,
+    "fc_aleat_desvio": 0.05786578692165196,
+    "fc_aleat_p2_5": 0.5580288461538462,
+    "fc_aleat_min": 0.5538461538461539,
+    "R_aleat_media": 0.28871277120315586,
+    "R_aleat_p2_5": 0.26300841346153847,
+    "fE_aleat_media": 0.16269230769230772,
+    "fc_grau": 0.3230769230769231,
+    "fc_demanda": 0.6230769230769231,
+    "condicoes": {
+      "fc_inter_abaixo_p2_5_aleat": true,
+      "R_inter_abaixo_p2_5_aleat": true,
+      "fE_inter_menor_que_fc_inter": true,
+      "fE_aleat_menor_que_fc_aleat": true
+    },
+    "decisao": "confirmada"
+  },
+  "qp2": {
+    "n_pontes_nucleo": 110,
+    "pct_pontes": 14.765100671140939,
+    "n_articulacao_nucleo": 100,
+    "pct_articulacao": 19.23076923076923,
+    "max_nos_isolados_ponte": 7,
+    "max_enderecos_isolados_ponte": 128,
+    "pontes_que_isolam_endereco": 81,
+    "pontes_que_isolam_mais_de_5_nos": 1
+  },
+  "loc": {
+    "n_demanda": 490,
+    "n_candidatos": 626,
+    "demanda_total": 11091.0,
+    "pct_demanda_sem_caminho": 0.0,
+    "penalidade_m": 2000,
+    "gap_max_pct": 0.0,
+    "n_variaveis_milp": 307366,
+    "p_milp_fechados": [
+      1,
+      2,
+      3,
+      5
+    ],
+    "p_milp_nao_fechados": [],
+    "p_recomendado": 8,
+    "criterio_usado": "90% em 400 m",
+    "cobertura_mclp_400": {
+      "1": 0.21481381300153277,
+      "2": 0.4035253809395005,
+      "3": 0.5273194482012442,
+      "4": 0.6481381300153277,
+      "5": 0.7399242629158778,
+      "6": 0.8089441889820576,
+      "7": 0.8606527815345776,
+      "8": 0.9014967090433685,
+      "9": 0.9315210531061221,
+      "10": 0.9506356505274547
+    },
+    "p_maior_dist": {
+      "p": 8,
+      "osmid": 9000625786,
+      "distancia_m": 1100.877,
+      "vias": "Rua Teodomiro Cruz",
+      "ponto_mais_proximo_osmid": 1914798539
+    }
+  },
+  "sens_tempo": {
+    "jaccard_top15": 0.5,
+    "fc_inter_tempo": 0.13846153846153847,
+    "fE_inter_tempo": 0.09807692307692308,
+    "R_inter_tempo": 0.06731139053254438,
+    "fc_inter_comprimento": 0.14423076923076922,
+    "fE_inter_comprimento": 0.11538461538461539,
+    "tempo_s": 52.139899015426636,
+    "loc_p": 8,
+    "loc_mesmos_locais": 1,
+    "loc_dist_media_entre_solucoes_m": 134.34701126211147,
+    "loc_dbar_tempo_s": 269.6728189697829,
+    "loc_penalidade_tempo_s": 1440.0
+  },
+  "h1a": {
+    "sigma": 8.11938842950776,
+    "omega": -3.9717420342627356,
+    "C": 0.028982597054886226,
+    "L": 17.987079101112702,
+    "C_r": 0.0016265060240963855,
+    "L_r": 8.196007369518314,
+    "C_l": 0.006546184738955822,
+    "niter": 5,
+    "n_referencias": 10,
+    "tempo_s": 213.41765594482422,
+    "decisao": "refutada"
+  },
+  "h1b": {
+    "z_kmax_BA": -3.4063824876828317,
+    "z_k2_BA": -4.815965277651673,
+    "decisao": "confirmada"
+  },
+  "h2": {
+    "gini_real_nao_pond": 0.7089849634269931,
+    "gini_conf_media": 0.40309488790896203,
+    "gini_conf_desvio": 0.00945208712690765,
+    "gini_geo_media": 0.8266476332778512,
+    "gini_geo_desvio": 0.025509863900244737,
+    "z_conf": 32.36217265150266,
+    "z_geo": -4.612438165525815,
+    "decisao": "refutada"
+  },
+  "h4a": {
+    "decisao": "confirmada",
+    "p_que_falharam": [],
+    "ganho_medio_vs_geo_pct": 12.263460864987689,
+    "ganho_medio_vs_cent_pct": 47.638981565757845,
+    "ganho_medio_vs_aleat_pct": 38.921496797422
+  },
+  "h4b": {
+    "p_avaliado": 8,
+    "dbar_nom_media": 382.05236832879643,
+    "dbar_nom_desvio": 52.9598872493539,
+    "dbar_rob_media": 377.2714546885418,
+    "dbar_rob_desvio": 48.6177966225707,
+    "cob400_nom_media": 0.66023284488725,
+    "cob400_rob_media": 0.6751339932372616,
+    "wilcoxon_W": 205.0,
+    "p_valor": 0.2918785363435745,
+    "decisao": "refutada",
+    "dirigido_5pct": {
+      "dbar_nom": 403.29966200592884,
+      "dbar_rob": 330.3045635375494,
+      "cob400_nom": 0.7306818181818182,
+      "cob400_rob": 0.7744565217391305
+    },
+    "dirigido_10pct": {
+      "dbar_nom": 591.0742694495059,
+      "dbar_rob": 412.9755296228811,
+      "cob400_nom": 0.6695378499254596,
+      "cob400_rob": 0.7182375351996024
+    },
+    "dbar_nom_intacta": 256.81954152015146,
+    "dbar_rob_intacta": 263.81738386980436,
+    "mesmos_locais_nom_rob": 2,
+    "frac_remocao_cenario": 0.1
+  },
+  "diagnostico_faces": {
+    "n_faces_area": 2894,
+    "faces": {
+      "nos": 3102,
+      "arestas": 2878,
+      "extensao_km": 215.97517472558155,
+      "componentes": 701,
+      "nos_maior_componente": 17,
+      "pct_maior_componente": 0.548033526756931,
+      "grau_medio": 1.8555770470664088,
+      "agrupamento_medio": 0.11315280464216634
+    },
+    "faces_fundidas_20m": {
+      "nos": 998,
+      "arestas": 1747,
+      "extensao_km": 155.19059053564203,
+      "componentes": 17,
+      "nos_maior_componente": 931,
+      "pct_maior_componente": 93.28657314629258,
+      "grau_medio": 3.501002004008016,
+      "agrupamento_medio": 0.1972391280507514
+    },
+    "osm_ibge": {
+      "nos": 964,
+      "arestas": 1347,
+      "extensao_km": 99.60710200000004,
+      "componentes": 1,
+      "nos_maior_componente": 964,
+      "pct_maior_componente": 100.0,
+      "grau_medio": 2.7946058091286305,
+      "agrupamento_medio": 0.044260027662517326
+    }
+  },
+  "qualidade_serra": {
+    "rede": {
+      "faces": {
+        "total": 2834,
+        "sem_quadra_ou_face": 114,
+        "geom_invalidas": 0,
+        "geom_duplicadas": 0,
+        "tot_res_maior_que_tot_geral": 0
+      },
+      "cnefe": {
+        "registros": 32610,
+        "com_face": 31463,
+        "com_face_pct": 96.48267402637228
+      },
+      "comercios": {
+        "identificados": 2537,
+        "vagos_fechados": 154,
+        "ativos": 2383
+      }
+    },
+    "nucleo": {
+      "faces": {
+        "total": 1953,
+        "sem_quadra_ou_face": 84,
+        "geom_invalidas": 0,
+        "geom_duplicadas": 0,
+        "tot_res_maior_que_tot_geral": 0
+      },
+      "cnefe": {
+        "registros": 15369,
+        "com_face": 14723,
+        "com_face_pct": 95.79673368468995
+      },
+      "comercios": {
+        "identificados": 1207,
+        "vagos_fechados": 50,
+        "ativos": 1157
+      }
+    }
+  },
+  "ws_sensibilidade": {
+    "p_dist_media_dentro_1dp": [
+      0.01
+    ],
+    "razao_C_nessa_faixa": {
+      "0.01": 0.9663654618473899
+    },
+    "razao_C_min_na_faixa": 0.9663654618473899,
+    "dist_media_ws_por_p": {
+      "0.0": 62.625754527162975,
+      "0.001": 50.073173983661,
+      "0.005": 31.882104878265576,
+      "0.01": 21.42386851227849,
+      "0.05": 10.094946183122833,
+      "0.1": 7.599284461790825,
+      "0.3": 5.492980978238911,
+      "0.5": 4.997765710730246,
+      "1.0": 4.75888665325285
+    },
+    "dist_media_real": 17.987079101112702,
+    "faixa_p_que_contem_dist_real": [
+      0.01,
+      0.05
+    ],
+    "razao_C_nos_extremos_da_faixa": {
+      "0.01": 0.9663654618473899,
+      "0.05": 0.861730254350737
+    }
+  }
+}

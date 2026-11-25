@@ -1,0 +1,25 @@
+highway,count
+residential,619
+service,388
+tertiary,165
+living_street,44
+primary,33
+path,29
+footway,25
+track,14
+tertiary_link,8
+"['footway', 'residential']",3
+"['residential', 'footway']",2
+"['steps', 'service']",2
+steps,2
+"['steps', 'residential']",2
+secondary,2
+"['track', 'service']",1
+"['path', 'track']",1
+"['living_street', 'service']",1
+primary_link,1
+"['living_street', 'residential']",1
+"['living_street', 'path']",1
+"['footway', 'service']",1
+"['residential', 'track']",1
+"['residential', 'primary']",1

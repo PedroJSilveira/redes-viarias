@@ -1,0 +1,6 @@
+cenario,n_rodadas,fc_5_media,fc_5_desvio,R_media,R_desvio,f_E_media,f_E_desvio,A_0.05_media,A_0.05_desvio,A_0.1_media,A_0.1_desvio,fc_5_p2_5,fc_5_min,R_p2_5,R_min
+Falha aleatória de nós,30,0.657,0.058,0.289,0.016,0.163,0.017,0.944,0.009,0.887,0.022,0.558,0.554,0.263,0.257
+Falha aleatória de arestas,30,0.704,0.048,0.358,0.025,0.244,0.022,0.995,0.004,0.982,0.011,0.626,0.607,0.309,0.308
+Remoção por grau,1,0.323,,0.161,,0.104,,0.898,,0.750,,,,,
+Remoção por intermediação,1,0.144,,0.077,,0.115,,0.554,,0.384,,,,,
+Remoção por demanda,1,0.623,,0.254,,0.185,,0.763,,0.655,,,,,

@@ -1,177 +1,89 @@
-# Análise da Acessibilidade Logística em Favelas por Meio de Redes Viárias
+# Acessibilidade Logística e Localização de Pontos de Retirada em Favelas por Meio de Redes Viárias
 
-Projeto desenvolvido para a disciplina **Ciência de Redes**, com o objetivo de analisar como a estrutura da rede viária de favelas e comunidades urbanas pode influenciar a acessibilidade logística, especialmente em operações de entrega.
-
-A proposta utiliza dados georreferenciados do **IBGE** para representar ruas, avenidas, becos, escadarias e demais vias como uma rede, permitindo posteriormente aplicar métricas e algoritmos de Ciência de Redes.
+Projeto da disciplina **XMCO09 — Ciência de Redes**, desenvolvido segundo a metodologia CRISP-NET.
 
 ## Objetivo
 
-O principal objetivo do projeto é construir e analisar uma rede viária de uma comunidade urbana, investigando fatores que podem dificultar ou facilitar a circulação logística.
+Analisar como a estrutura da rede viária do **Aglomerado da Serra** (Belo Horizonte, MG) afeta a acessibilidade logística dos moradores, e onde instalar pontos de retirada de encomendas de modo que o acesso seja curto, mesmo quando a rede sofre interdições.
 
-A análise pretende considerar aspectos como:
+O estudo responde a quatro questões de pesquisa (QP1 a QP4) e testa as hipóteses H1a, H1b, H2, H3, H4a e H4b:
 
-- conectividade da rede;
-- quantidade de nós e arestas;
-- grau dos vértices;
-- densidade;
-- componentes conexos;
-- possíveis gargalos;
-- distância entre pontos;
-- tipos de vias;
-- acessibilidade a estabelecimentos;
-- caminhos de menor custo.
+- **Estrutura da rede** (H1a, H1b, H2): comparação do núcleo com cinco modelos de referência (Erdős-Rényi, Watts-Strogatz, Barabási-Albert, configuração e grafo geométrico aleatório).
+- **Robustez e elementos críticos** (H3): cinco cenários de remoção, cruzamentos e pontes críticos.
+- **Localização dos pontos de retirada** (H4a, H4b): p-mediana e máxima cobertura, com comparação a localizações de referência e a cenários de interrupção.
 
-## Fonte dos Dados
+## Área de estudo e rede
 
-Os dados utilizados são disponibilizados pelo **Instituto Brasileiro de Geografia e Estatística - IBGE**.
+- **Núcleo:** união de nove polígonos de favelas do IBGE (2022) que formam o Aglomerado da Serra, com 1,754 km².
+- **Rede:** malha de pedestres do OpenStreetMap (`walk`) sobre o núcleo acrescido de uma faixa de 500 m, com 964 cruzamentos e 1.347 trechos.
+- **Dados do IBGE:** as faces de logradouros e o CNEFE são integrados às arestas do OSM e representam a **demanda** (domicílios, endereços e comércios), nunca o custo do caminho. A rede de faces do IBGE, sozinha, é fragmentada, o que justifica o uso do OSM como estrutura (Módulo 6 do `area_e_grafo_serra`).
+- **Declividade:** obtida de um modelo de elevação interpolado a partir das curvas de nível da Prefeitura de Belo Horizonte e usada no tempo de caminhada de Tobler, em análises de sensibilidade.
 
-### Base de Faces de Logradouros do Brasil
+## Dados
 
-Contém informações georreferenciadas da malha viária brasileira.
+A pasta `data/` **não é versionada** (cerca de 950 MB). Para executar os notebooks, baixe os arquivos abaixo e coloque-os nos caminhos indicados:
 
-Os arquivos possuem geometrias do tipo `LineString`, representando trechos de vias.
+| Arquivo esperado | O que é | Fonte |
+|---|---|---|
+| `data/MG/3106200_faces_de_logradouros_2022.json` | Faces de logradouros de Belo Horizonte (município `3106200`) | [IBGE — Base de Faces de Logradouros](https://www.ibge.gov.br/geociencias/organizacao-do-territorio/malhas-territoriais/28971-base-de-faces-de-logradouros-do-brasil.html) |
+| `data/3106200_BELO_HORIZONTE.csv` | CNEFE de Belo Horizonte (separador `;`) | [IBGE — CNEFE](https://www.ibge.gov.br/estatisticas/sociais/populacao/38734-cadastro-nacional-de-enderecos-para-fins-estatisticos.html) |
+| `data/ibge_fcu/qg_2022_670_fcu_agreg.shp` (e arquivos `.dbf`, `.shx`, `.prj`, `.cpg`) | Favelas e Comunidades Urbanas, agregados de 2022 | IBGE |
+| `data/mde/curva_nivel_mestra_ano-2015.shp` (e arquivos associados) | Curvas de nível mestras de 2015 | Prefeitura de Belo Horizonte |
 
-Alguns dos principais atributos disponíveis são:
+O raster `data/mde/mde_serra_5m.tif` não precisa ser baixado: o notebook `area_e_grafo_serra` o gera a partir das curvas de nível quando ele não existe. Dos arquivos de faces do IBGE, apenas o de Belo Horizonte é usado.
 
-- `CD_SETOR` - código do setor censitário;
-- `CD_QUADRA` - código da quadra;
-- `CD_FACE` - código da face;
-- `NM_TIP_LOG` - tipo do logradouro;
-- `NM_TIT_LOG` - título do logradouro;
-- `NM_LOG` - nome do logradouro;
-- `TOT_RES` - total de endereços residenciais;
-- `TOT_GERAL` - total geral de endereços.
+## Notebooks
 
-Fonte:
+Todos ficam em `notebooks/` e devem ser executados a partir dessa pasta.
 
-https://www.ibge.gov.br/geociencias/organizacao-do-territorio/malhas-territoriais/28971-base-de-faces-de-logradouros-do-brasil.html
+| Notebook | O que faz |
+|---|---|
+| `exploracao_dados` | Exploração das bases do IBGE |
+| `qualidade_dados` | Verificações de qualidade das bases, em Belo Horizonte e na área da Serra |
+| `area_e_grafo_serra` | Define a área, constrói e salva o grafo (OSM + IBGE + declividade) e diagnostica a rede de faces do IBGE na Serra |
+| `modelos_de_rede` | Caracterização do núcleo e comparação com os modelos de referência (H1a, H1b, H2) |
+| `robustez_rede` | Percolação, elementos críticos e sensibilidade à declividade (H3) |
+| `localizacao_hubs` | Pontos de retirada: p-mediana, máxima cobertura e versão robusta (H4a, H4b) |
 
-### Cadastro Nacional de Endereços para Fins Estatísticos - CNEFE
+Ordem: `area_e_grafo_serra` primeiro (o `qualidade_dados` também precisa do `area_e_grafo_serra`, por causa dos polígonos do núcleo); depois `modelos_de_rede`, `robustez_rede` e `localizacao_hubs`, que são independentes entre si.
 
-O CNEFE poderá ser utilizado para identificar endereços, estabelecimentos comerciais e outros pontos de interesse dentro da área analisada.
+## Como executar
 
-Fonte:
-
-https://www.ibge.gov.br/estatisticas/sociais/populacao/38734-cadastro-nacional-de-enderecos-para-fins-estatisticos.html
-
-## Representação da Rede
-
-A proposta inicial é transformar a malha viária em um grafo.
-
-### Nós
-
-Os nós poderão representar:
-
-- cruzamentos;
-- interseções;
-- entradas da comunidade;
-- pontos de interesse;
-- estabelecimentos.
-
-### Arestas
-
-As arestas representam os segmentos viários existentes entre os nós.
-
-Cada aresta poderá possuir atributos como:
-
-- distância;
-- tipo da via;
-- nome do logradouro;
-- quantidade de endereços;
-- custo de deslocamento.
-
-Posteriormente, poderá ser utilizado um peso associado ao tipo da via.
-
-Exemplo:
-
-```text
-Rua        -> peso 1
-Viela      -> peso 2
-Escadaria  -> peso 4
-```
-
-Dessa forma, uma rota mais curta geograficamente não necessariamente será a rota de menor custo logístico.
-
-## Tecnologias Utilizadas
-
-O projeto está sendo desenvolvido em Python.
-
-Principais bibliotecas:
-
-- Pandas
-- GeoPandas
-- NumPy
-- Matplotlib
-- NetworkX
-- Shapely
-- Fiona
-- OSMnx
-
-## Ambiente Atual
-
-O ambiente utilizado atualmente possui:
-
-```text
-Python 3.8
-GeoPandas 0.13.2
-Fiona 1.9.6
-```
-
-A versão do Fiona foi fixada em `1.9.6` para manter compatibilidade com o GeoPandas utilizado no Python 3.8.
-
-## Instalação
-
-Para instalar as principais dependências:
+Python 3.8, com versões fixadas por compatibilidade:
 
 ```bash
-python -m pip install pandas numpy matplotlib networkx shapely osmnx jupyter
+python -m pip install pandas numpy matplotlib networkx shapely osmnx jupyter "scipy>=1.9,<1.11" "scikit-learn<1.4" "rasterio<1.4"
 python -m pip install "geopandas==0.13.2"
 python -m pip install "fiona==1.9.6"
 ```
 
-## Estrutura Inicial do Projeto
+```bash
+cd notebooks
+jupyter nbconvert --to notebook --execute --inplace area_e_grafo_serra.ipynb
+jupyter nbconvert --to notebook --execute --inplace qualidade_dados.ipynb
+jupyter nbconvert --to notebook --execute --inplace modelos_de_rede.ipynb
+jupyter nbconvert --to notebook --execute --inplace robustez_rede.ipynb
+jupyter nbconvert --to notebook --execute --inplace localizacao_hubs.ipynb
+```
+
+O download do OSM só ocorre na primeira execução do `area_e_grafo_serra`; nas seguintes, o arquivo salvo em `outputs/` é lido. Se o Overpass responder 502, basta tentar novamente.
+
+## Estrutura do repositório
 
 ```text
 redes/
-│
-├── data/
-│
-├── notebooks/
-│   ├── 01_exploracao_dados.ipynb
-│   ├── 02_qualidade_dados.ipynb
-│   ├── 03_construcao_rede.ipynb
-│   └── 04_analise_rede.ipynb
-│
-│
-└── README.md
+├── config.py              parâmetros compartilhados
+├── config/seeds.json      sementes (random.org) e faixas de índices por experimento
+├── src/                   funções compartilhadas (redes.py, mde.py)
+├── notebooks/             01, 02, 03b, 05, 06 e 07
+├── data/                  dados brutos
+├── outputs/               grafo salvo, resultados.json, tabelas/ e figuras/
+├── CODIGOS.md             documentação detalhada de cada notebook e módulo
+└── CLAUDE.md              orientações para o Claude Code
 ```
 
-## Hipótese Inicial
+Todo número citado no artigo é gravado em `outputs/resultados.json` ou em `outputs/tabelas/`. A documentação completa dos códigos está em [`CODIGOS.md`](CODIGOS.md).
 
-Uma hipótese a ser investigada é que a distância geográfica entre dois pontos não representa necessariamente o custo real de deslocamento.
+## Repositório
 
-Características como tipo de via, acessibilidade e conectividade podem fazer com que trajetos geograficamente curtos apresentem maior dificuldade logística.
-
-## Etapas do Projeto
-
-1. Coleta dos dados;
-2. análise exploratória;
-3. avaliação da qualidade dos dados;
-4. definição do recorte espacial;
-5. preparação dos dados;
-6. construção da rede baseline;
-7. análise estrutural da rede;
-8. aplicação de métricas de Ciência de Redes;
-9. análise de acessibilidade logística;
-10. elaboração dos resultados para o artigo.
-
-## Status
-
-Projeto em fase de **Entendimento dos Dados**, correspondente à Fase 2 da metodologia CRISP-NET.
-
-Atualmente estão sendo realizados:
-
-- configuração do ambiente Python;
-- leitura dos dados georreferenciados;
-- inspeção inicial das bases;
-- definição da comunidade que será utilizada como estudo de caso.
+https://github.com/PedroJSilveira/redes-viarias
