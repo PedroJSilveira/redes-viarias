@@ -4,13 +4,14 @@ import os
 RAIZ = os.path.dirname(os.path.abspath(__file__))
 DATA = os.path.join(RAIZ, "data")
 OUT = os.path.join(RAIZ, "outputs")
+DATASET = os.environ.get("DATASET_GPKG", os.path.join(RAIZ, "dataset", "serra_integrado.gpkg"))
+DATASET_MDE = os.environ.get("DATASET_MDE", os.path.join(RAIZ, "dataset", "mde_serra_5m.tif"))
 
 NOME_FAVELA_FILTRO = "Serra"
 MUNICIPIO_IBGE = 3106200
 BUFFER_ENTORNO_M = 500
 BUFFER_CANDIDATOS_M = 100
-NETWORK_TYPE = "walk"
-SIMPLIFY = True
+MARGEM_FACES_M = 50
 CD_FCU_SERRA = [31062000204, 31062000266, 31062000336, 31062000166, 31062000337, 31062000063, 31062000051, 31062000072, 31062000045]
 DIST_MAX_PARTE_M = 500
 CRS_METRICO_MDE = 31983

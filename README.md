@@ -30,7 +30,7 @@ A pasta `data/` **não é versionada** (cerca de 950 MB). Para executar os noteb
 | `data/ibge_fcu/qg_2022_670_fcu_agreg.shp` (e arquivos `.dbf`, `.shx`, `.prj`, `.cpg`) | Favelas e Comunidades Urbanas, agregados de 2022 | IBGE |
 | `data/mde/curva_nivel_mestra_ano-2015.shp` (e arquivos associados) | Curvas de nível mestras de 2015 | Prefeitura de Belo Horizonte |
 
-O raster `data/mde/mde_serra_5m.tif` não precisa ser baixado: o notebook `area_e_grafo_serra` o gera a partir das curvas de nível quando ele não existe. Dos arquivos de faces do IBGE, apenas o de Belo Horizonte é usado.
+O raster `data/mde/mde_serra_5m.tif` não precisa ser baixado: o notebook `integracao_bases` o gera a partir das curvas de nível quando ele não existe. Dos arquivos de faces do IBGE, apenas o de Belo Horizonte é usado.
 
 ## Notebooks
 
@@ -39,13 +39,14 @@ Todos ficam em `notebooks/` e devem ser executados a partir dessa pasta.
 | Notebook | O que faz |
 |---|---|
 | `exploracao_dados` | Exploração das bases do IBGE |
+| `integracao_bases` | Une as quatro bases brutas no dataset `dataset/serra_integrado.gpkg` (e gera o MDE) |
 | `qualidade_dados` | Verificações de qualidade das bases, em Belo Horizonte e na área da Serra |
-| `area_e_grafo_serra` | Define a área, constrói e salva o grafo (OSM + IBGE + declividade) e diagnostica a rede de faces do IBGE na Serra |
+| `area_e_grafo_serra` | Lê só o dataset, baixa o OSM, constrói e salva o grafo (OSM + IBGE + declividade) e diagnostica a rede de faces do IBGE na Serra |
 | `modelos_de_rede` | Caracterização do núcleo e comparação com os modelos de referência (H1a, H1b, H2) |
 | `robustez_rede` | Percolação, elementos críticos e sensibilidade à declividade (H3) |
 | `localizacao_hubs` | Pontos de retirada: p-mediana, máxima cobertura e versão robusta (H4a, H4b) |
 
-Ordem: `area_e_grafo_serra` primeiro (o `qualidade_dados` também precisa do `area_e_grafo_serra`, por causa dos polígonos do núcleo); depois `modelos_de_rede`, `robustez_rede` e `localizacao_hubs`, que são independentes entre si.
+Ordem: `exploracao_dados`, `integracao_bases`, `qualidade_dados` (o Módulo 9 lê as vilas do dataset) e `area_e_grafo_serra`; depois `modelos_de_rede`, `robustez_rede` e `localizacao_hubs`, que são independentes entre si.
 
 ## Como executar
 
@@ -59,12 +60,17 @@ python -m pip install "fiona==1.9.6"
 
 ```bash
 cd notebooks
+jupyter nbconvert --to notebook --execute --inplace integracao_bases.ipynb
 jupyter nbconvert --to notebook --execute --inplace area_e_grafo_serra.ipynb
 jupyter nbconvert --to notebook --execute --inplace qualidade_dados.ipynb
 jupyter nbconvert --to notebook --execute --inplace modelos_de_rede.ipynb
 jupyter nbconvert --to notebook --execute --inplace robustez_rede.ipynb
 jupyter nbconvert --to notebook --execute --inplace localizacao_hubs.ipynb
 ```
+
+### Dataset integrado, sem baixar os dados brutos
+
+A pasta [`dataset/`](dataset/README.md) (versionada, poucos MB) traz as quatro bases já unidas em `serra_integrado.gpkg`, com dicionário de dados e taxas de vinculação, mais o MDE e um `exemplo_minimo.gpkg`. Quem só quer reproduzir a construção do grafo e as análises **não precisa baixar os cerca de 950 MB de `data/`**: basta rodar `area_e_grafo_serra` e os demais. Para testar com outros dados, monte um dataset com o mesmo formato e aponte `DATASET_GPKG=meu.gpkg DATASET_MDE=meu_mde.tif`; `ler_dataset` lista todos os problemas de uma vez.
 
 O download do OSM só ocorre na primeira execução do `area_e_grafo_serra`; nas seguintes, o arquivo salvo em `outputs/` é lido. Se o Overpass responder 502, basta tentar novamente.
 
@@ -74,8 +80,9 @@ O download do OSM só ocorre na primeira execução do `area_e_grafo_serra`; nas
 redes/
 ├── config.py              parâmetros compartilhados
 ├── config/seeds.json      sementes (random.org) e faixas de índices por experimento
-├── src/                   funções compartilhadas (redes.py, mde.py)
-├── notebooks/             01, 02, 03b, 05, 06 e 07
+├── src/                   funções compartilhadas (redes.py, mde.py, integracao.py)
+├── notebooks/             exploracao_dados, integracao_bases, qualidade_dados, area_e_grafo_serra e análises
+├── dataset/               dataset integrado (GeoPackage + MDE + ficha) e exemplo_minimo.gpkg
 ├── data/                  dados brutos
 ├── outputs/               grafo salvo, resultados.json, tabelas/ e figuras/
 ├── CODIGOS.md             documentação detalhada de cada notebook e módulo
